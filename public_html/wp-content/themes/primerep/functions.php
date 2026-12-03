@@ -10,14 +10,15 @@
  * inc/content.php   — данные для шаблонов (услуги, кейсы, отзывы, вопросы)
  * inc/schema.php    — JSON-LD, которого нет в AIOSEO (Service, FAQPage)
  * inc/lead.php      — приём заявок с форм
+ * inc/analytics.php — счётчик Яндекс Метрики (цели — в assets/main.js)
  */
 
 defined('ABSPATH') || exit;
 
 define('PR_DIR', get_template_directory());
 define('PR_URI', get_template_directory_uri());
-define('PR_VER', '1.0.0');
+define('PR_VER', '1.0.1');
 
-foreach (['setup', 'helpers', 'typograph', 'defaults', 'fields', 'content', 'schema', 'lead'] as $f) {
+foreach (['setup', 'helpers', 'typograph', 'defaults', 'fields', 'content', 'schema', 'lead', 'analytics'] as $f) {
 	require PR_DIR . "/inc/$f.php";
 }

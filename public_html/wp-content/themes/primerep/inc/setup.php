@@ -89,3 +89,18 @@ add_action('pre_get_posts', function ($q) {
 	if (is_admin() || !$q->is_main_query()) return;
 	if ($q->is_search()) $q->set('post_type', 'post');
 });
+
+// ——— robots.txt (его собирает AIOSEO; тема только дополняет) ———
+// Disallow: /wp-content/themes/ закрывает от роботов шрифты, 3D-модель и svg темы — открываем папку assets.
+// Clean-param: Яндекс склеивает адреса с utm-метками (из RSS, рассылок, рекламы) с основными.
+add_filter('robots_txt', function ($txt) {
+	$allow = 'Allow: /wp-content/themes/primerep/assets/';
+	if (!str_contains($txt, $allow)) {
+		$txt = preg_replace('~^Disallow: /wp-content/themes/[ \t\r]*$~m', "$0\n$allow", $txt, 1, $n);
+		if (!$n) $txt = preg_replace('~^User-agent: \*[ \t\r]*$~m', "$0\n$allow", $txt, 1);
+	}
+	$clean = 'Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term';
+	if (!str_contains($txt, 'utm_source')) $txt = preg_replace('~^Clean-param: etext[ \t\r]*$~m', "$0\n$clean", $txt, 1, $c) ?: $txt;
+	if (!str_contains($txt, 'utm_source')) $txt = rtrim($txt) . "\n$clean\n";
+	return $txt;
+}, PHP_INT_MAX);

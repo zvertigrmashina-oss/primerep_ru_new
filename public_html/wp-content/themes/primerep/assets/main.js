@@ -5,6 +5,18 @@ const VER = new URL(import.meta.url).search;
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
+// ——— Яндекс Метрика: цели (счётчик — inc/analytics.php) ———
+// lead_sent — заявка ушла; tg_click — переход в Telegram; service_click — переход на страницу услуги.
+// Откуда пришли на услугу, запоминаем на время сессии: заявка потом показывает, какая статья её привела.
+const YM_ID = 98498523;
+const goal = (name, params) => { try { window.ym?.(YM_ID, 'reachGoal', name, params); } catch { /* счётчик заблокирован */ } };
+const SRC_KEY = 'pr-service-src';
+const leadSource = () => { try { return JSON.parse(sessionStorage.getItem(SRC_KEY) || 'null'); } catch { return null; } };
+const leadSent = (form) => {
+  const src = leadSource();
+  goal('lead_sent', { 'Заявка': { [form]: { [location.pathname]: src ? `${src.from} → ${src.place}` : 'без перехода на услугу' } } });
+};
+
 // Типографика (неразрывные пробелы) — на сервере, фильтр темы inc/typograph.php
 
 
@@ -172,6 +184,7 @@ if (form) {
       const json = await res.json().catch(() => ({}));
       if (!res.ok || !json.success) throw new Error(json.data || 'fail');
       body.hidden = true; done.hidden = false; done.focus();
+      leadSent('форма внизу страницы');
       status.textContent = 'Заявка принята. Ответим в течение 15 минут.';
     } catch {
       fail.hidden = false;
@@ -326,6 +339,7 @@ if (lead) {
       const json = await res.json().catch(() => ({}));
       if (!res.ok || !json.success) throw new Error(json.data || 'fail');
       body.hidden = true; done.hidden = false; done.focus();
+      leadSent('всплывающая форма');
       status.textContent = 'Благодарим! Мы вскоре с вами свяжемся.';
     } catch {
       fail.hidden = false;
@@ -502,3 +516,24 @@ if (progressBar && prose) {
   };
   addEventListener('scroll', onRead, { passive: true }); onRead();
 }
+
+// ——— Метрика: клики в Telegram и переходы на услуги — с местом на странице ———
+const PLACES = [
+  ['.inline-svc', 'блок услуг в статье'], ['.prose', 'ссылка в тексте'], ['.case-sum', 'карточка кейса'], ['.post-cta', 'карточка в ленте'],
+  ['.cta-band', 'призыв'], ['.svc-card, .svc-cards', 'карточка услуги'], ['.price-card', 'цена'],
+  ['.hero', 'первый экран'], ['.site-head, #menu', 'шапка'], ['[data-dock]', 'нижняя панель'],
+  ['#tg-card, [data-tg-fab]', 'виджет Telegram'], ['.lead', 'форма'], ['.site-foot', 'подвал'],
+];
+const placeOf = (el) => (PLACES.find(([sel]) => el.closest(sel)) || [, el.closest('section[class]')?.classList[0] || 'страница'])[1];
+document.addEventListener('click', (e) => {
+  const a = e.target.closest?.('a[href]');
+  if (!a) return;
+  let url;
+  try { url = new URL(a.href, location.href); } catch { return; }
+  const place = placeOf(a);
+  if (url.hostname === 't.me') { goal('tg_click', { 'Telegram': { [place]: location.pathname } }); return; }
+  const ours = url.hostname === location.hostname || url.hostname.endsWith('primerep.ru');
+  if (!ours || !url.pathname.startsWith('/services/') || url.pathname === location.pathname) return;
+  goal('service_click', { 'Переход на услугу': { [url.pathname]: { [location.pathname]: place } } });
+  try { sessionStorage.setItem(SRC_KEY, JSON.stringify({ from: location.pathname, place })); } catch { /* приватный режим */ }
+}, { capture: true });
