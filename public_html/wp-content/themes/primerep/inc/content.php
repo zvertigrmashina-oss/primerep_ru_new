@@ -30,6 +30,12 @@ function pr_services(): array {
 	}
 	return $list;
 }
+// Короткое название услуги для меню и подвала: «Удаление ссылки из Яндекс выдачи» → «Удаление из Яндекса»
+function pr_service_short(string $name): string {
+	$short = preg_replace('/^Удаление (?:ссылки |информации )?(из|с) (?:различных )?(.+?)(?: выдачи)?$/u', 'Удаление $1 $2', $name);
+	return preg_replace('/ Яндекс$/u', ' Яндекса', $short);
+}
+
 function pr_service(string $key): ?array {
 	foreach (pr_services() as $s) if ($s['key'] === $key || $s['slug'] === $key) return $s;
 	return null;
@@ -127,7 +133,7 @@ function pr_exhibit(array $order, string $title, string $lede): void {
 	</div>
 	<div class="exhibit" data-exhibit>
 		<figure class="exhibit__stage">
-			<button class="exhibit__open" type="button" data-zoom aria-label="Открыть скриншот крупно">
+			<button class="exhibit__open" type="button" data-zoom aria-label="Открыть скриншот крупно" style="aspect-ratio: <?= (int) $first['w'] ?> / <?= (int) $first['h'] ?>">
 				<img src="<?= esc_url($src($first)) ?>" srcset="<?= esc_url($src($first)) ?> 800w, <?= esc_url($src($first, true)) ?> 1600w" sizes="(min-width: 1021px) 62vw, 100vw" alt="<?= esc_attr($first['alt']) ?>" width="<?= (int) $first['w'] ?>" height="<?= (int) $first['h'] ?>" data-exhibit-img>
 			</button>
 		</figure>

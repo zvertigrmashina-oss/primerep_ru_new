@@ -103,6 +103,12 @@ if (ex) {
       img.srcset = `${b.dataset.src}-800.jpg 800w, ${b.dataset.src}.jpg 1600w`;
       img.src = `${b.dataset.src}-800.jpg`;
       img.width = +b.dataset.w; img.height = +b.dataset.h;
+      // рамка повторяет пропорции скриншота; высота плавно перетекает к новой
+      const frame = img.closest('.exhibit__open');
+      const from = frame.offsetHeight;
+      frame.style.aspectRatio = `${b.dataset.w} / ${b.dataset.h}`;
+      const to = frame.offsetHeight;
+      if (!reduce && Math.abs(to - from) > 1) frame.animate([{ height: `${from}px` }, { height: `${to}px` }], { duration: 450, easing: 'cubic-bezier(.16,1,.3,1)' });
       img.alt = b.dataset.alt;
       img.classList.remove('is-swapping');
     });
@@ -217,15 +223,131 @@ if (dock && hero && contactSec) {
   if (footEl) new IntersectionObserver(([e]) => { e.isIntersecting ? near.add(footEl) : near.delete(footEl); atContact = near.size > 0; sync(); }, { threshold: 0 }).observe(footEl);
 }
 
-// ——— Меню: закрываем после перехода по якорю ———
-const menu = $('#menu');
-const menuBtn = $('.menu-btn');
-menu?.addEventListener('click', (e) => { if (e.target.closest('a')) menu.hidePopover(); });
-menu?.addEventListener('toggle', (e) => {
-  const open = e.newState === 'open';
-  menuBtn?.setAttribute('aria-expanded', String(open));
-  menuBtn?.querySelector('.sr-only') && (menuBtn.querySelector('.sr-only').textContent = open ? 'Закрыть меню' : 'Меню');
-  document.documentElement.style.overflow = open ? 'hidden' : '';
+// ——— Шторки шапки (меню и поиск): выезжают из-под шапки, шапка и шторка — одна панель ———
+const head = $('.site-head');
+const headRow = $('.site-head__row');
+const drawers = $$('.drawer');
+const placeDrawers = () => {
+  if (!headRow) return;
+  const r = headRow.getBoundingClientRect();
+  const root = document.documentElement.style;
+  root.setProperty('--drawer-top', `${Math.round(r.bottom)}px`);
+  root.setProperty('--drawer-left', `${Math.round(r.left)}px`);
+  root.setProperty('--drawer-w', `${Math.round(r.width)}px`);
+};
+let placeRaf = 0;
+const replace = () => { cancelAnimationFrame(placeRaf); placeRaf = requestAnimationFrame(() => {
+  placeDrawers();
+  // на десктопе шапка уезжает вместе со страницей — шторку поиска закрываем, когда шапки уже не видно
+  if (headRow && headRow.getBoundingClientRect().bottom < 0) drawers.forEach((d) => d.matches(':popover-open') && d.hidePopover());
+}); };
+drawers.forEach((d) => {
+  const btn = $(`[popovertarget="${d.id}"]`);
+  d.addEventListener('beforetoggle', (e) => { if (e.newState === 'open') placeDrawers(); });
+  d.addEventListener('toggle', (e) => {
+    const open = e.newState === 'open';
+    btn?.setAttribute('aria-expanded', String(open));
+    const sr = btn?.querySelector('.sr-only');
+    if (sr) sr.textContent = open ? 'Закрыть меню' : 'Меню';
+    head?.classList.toggle('is-open', drawers.some((x) => x.matches(':popover-open')));
+    if (d.id === 'menu') document.documentElement.style.overflow = open ? 'hidden' : '';
+    if (open && d.id === 'search') setTimeout(() => $('.sbox__input', d)?.focus(), 60);
+    if (open) { addEventListener('scroll', replace, { passive: true }); addEventListener('resize', replace); }
+    else if (!drawers.some((x) => x.matches(':popover-open'))) { removeEventListener('scroll', replace); removeEventListener('resize', replace); }
+  });
+  // переход по ссылке (в том числе по якорю на этой же странице) закрывает шторку
+  d.addEventListener('click', (e) => { if (e.target.closest('a[href]')) d.hidePopover(); });
+});
+// «/» открывает поиск (если не печатаем в поле)
+addEventListener('keydown', (e) => {
+  if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey || e.target.closest?.('input, textarea, [contenteditable]')) return;
+  const search = $('#search');
+  const btn = $('.head-search');
+  if (!search || !btn || !btn.offsetParent) return; // на телефоне поиск — внутри меню
+  e.preventDefault(); search.showPopover();
+});
+
+// ——— Живой поиск: услуги, кейсы, статьи (inc/search.php) ———
+const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const markRoots = (title, roots) => {
+  let html = esc(title);
+  (roots || []).forEach((r) => {
+    if (!r) return;
+    const re = new RegExp(`(${esc(r).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[\\p{L}\\p{N}]*)`, 'giu');
+    html = html.replace(re, '<mark>$1</mark>');
+  });
+  return html;
+};
+$$('[data-sbox]').forEach((box, bi) => {
+  const input = $('.sbox__input', box);
+  const clear = $('.sbox__clear', box);
+  const list = $('[data-sbox-list]', box);
+  const hint = $('[data-sbox-hint]', box);
+  const status = $('[data-sbox-status]', box);
+  const inMenu = box.closest('.menu');
+  const suggest = list.innerHTML;
+  let ctrl = null, timer = 0, sel = -1, lastQ = '';
+  const options = () => $$('.sres', list);
+  const select = (i) => {
+    const o = options();
+    sel = o.length ? (i + o.length) % o.length : -1;
+    o.forEach((el, k) => el.setAttribute('aria-selected', String(k === sel)));
+    if (sel >= 0) { input.setAttribute('aria-activedescendant', o[sel].id); o[sel].scrollIntoView({ block: 'nearest' }); }
+    else input.removeAttribute('aria-activedescendant');
+  };
+  const reset = () => {
+    list.innerHTML = suggest; hint.hidden = false; sel = -1; lastQ = '';
+    input.removeAttribute('aria-activedescendant'); input.setAttribute('aria-expanded', 'false');
+    inMenu?.classList.remove('is-searching'); box.removeAttribute('aria-busy');
+  };
+  const render = (q, data) => {
+    const items = data.items || [];
+    hint.hidden = true; sel = -1;
+    if (!items.length) {
+      list.innerHTML = `<p class="sbox__empty">По запросу «${esc(q)}» ничего не нашли. <a href="${esc(box.dataset.tg)}" rel="noopener">Напишите нам в Telegram</a> — подскажем, удаляется ли ваш случай.</p>`;
+      status.textContent = 'Ничего не найдено';
+      input.setAttribute('aria-expanded', 'false');
+      return;
+    }
+    list.innerHTML = items.map((it, i) => `<a class="sres sres--${esc(it.type)}" role="option" id="sbox${bi}-r${i}" href="${esc(it.url)}" data-type="${esc(it.label)}">`
+      + `<span class="sres__type sres__type--${esc(it.type)}">${esc(it.label)}</span>`
+      + `<span class="sres__t">${markRoots(it.title, data.roots)}</span>`
+      + `<span class="sres__meta${it.type === 'service' ? ' num' : ''}">${esc(it.meta || '')}</span></a>`).join('')
+      + (items.some((it) => it.type !== 'service') ? `<a class="sbox__all" href="${esc(data.all)}">Все статьи по запросу «${esc(q)}» →</a>` : '');
+    status.textContent = `Найдено: ${items.length}`;
+    input.setAttribute('aria-expanded', 'true');
+  };
+  const run = async () => {
+    const q = input.value.trim();
+    clear.hidden = !input.value;
+    if (q.length < 2) { ctrl?.abort(); reset(); return; }
+    if (q === lastQ) return;
+    lastQ = q;
+    inMenu?.classList.add('is-searching');
+    ctrl?.abort(); ctrl = new AbortController();
+    box.setAttribute('aria-busy', 'true');
+    try {
+      const url = new URL(box.dataset.endpoint, location.href); url.searchParams.set('q', q);
+      const res = await fetch(url, { signal: ctrl.signal, headers: { Accept: 'application/json' } });
+      if (!res.ok) throw new Error(res.status);
+      render(q, await res.json());
+    } catch (err) {
+      if (err.name === 'AbortError') return;
+      hint.hidden = true;
+      list.innerHTML = `<p class="sbox__empty">Поиск не ответил. <a href="${esc(new URL('/?s=' + encodeURIComponent(q), location.href).href)}">Открыть результаты на отдельной странице</a></p>`;
+    } finally { box.removeAttribute('aria-busy'); }
+  };
+  input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 180); clear.hidden = !input.value; });
+  input.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowDown') { e.preventDefault(); select(sel + 1); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); select(sel - 1); }
+    else if (e.key === 'Enter' && sel >= 0) { e.preventDefault(); options()[sel]?.click(); }
+  });
+  clear.addEventListener('click', () => { input.value = ''; clear.hidden = true; ctrl?.abort(); reset(); input.focus(); });
+  list.addEventListener('click', (e) => {
+    const a = e.target.closest('.sres');
+    if (a && input.value.trim()) goal('search_click', { 'Поиск': { [a.dataset.type || 'Услуга']: input.value.trim().toLowerCase() } });
+  });
 });
 
 // ——— Отзывы: лента со стрелками и счётчиком ———
@@ -407,14 +529,19 @@ function trace(btn) {
   svg.appendChild(path); btn.appendChild(svg);
   function geom() {
     const w = btn.offsetWidth, h = btn.offsetHeight, o = TRACE_W / 2;
-    // линия идёт по самой кнопке, по её краю изнутри
+    // линия идёт по самой кнопке, по её краю изнутри, повторяя скругление углов
     const rw = w - TRACE_W, rh = h - TRACE_W;
+    const r = Math.max(0, Math.min(parseFloat(getComputedStyle(btn).borderTopLeftRadius) - o, rw / 2, rh / 2));
     svg.style.left = `${-btn.clientLeft}px`; svg.style.top = `${-btn.clientTop}px`;
     svg.setAttribute('width', w); svg.setAttribute('height', h);
-    path.setAttribute('d', `M${o} ${o}H${rw + o}V${rh + o}H${o}Z`);
+    const x0 = o, y0 = o, x1 = o + rw, y1 = o + rh, a = (x, y) => `A${r} ${r} 0 0 1 ${x} ${y}`;
+    path.setAttribute('d', `M${x0 + r} ${y0}H${x1 - r}${a(x1, y0 + r)}V${y1 - r}${a(x1 - r, y1)}H${x0 + r}${a(x0, y1 - r)}V${y0 + r}${a(x0 + r, y0)}Z`);
     path.style.strokeWidth = TRACE_W;
-    const P = 2 * (rw + rh), L = h; // в углу остаётся: половина высоты вверх + столько же влево
-    const end = rw + rh - L / 2;    // начало отрезка на контуре (от левого верхнего угла по часовой)
+    const arc = (Math.PI * r) / 2;
+    const P = 2 * (rw + rh) - 8 * r + 4 * arc;
+    const L = h;                       // в углу остаётся отрезок длиной в высоту кнопки, по центру — скруглённый угол
+    const corner = (rw - 2 * r) + arc + (rh - 2 * r) + arc / 2; // от начала контура до середины правого нижнего угла
+    const end = corner - L / 2;
     path.style.strokeDasharray = `${L} ${P - L}`;
     return { P, end };
   }
@@ -425,10 +552,19 @@ function trace(btn) {
     { opacity: 1, offset: 0.08 },
     { strokeDashoffset: -end, opacity: 1 },
   ], { duration: 1700, easing: 'cubic-bezier(.6,0,.2,1)', fill: 'forwards' });
-  new ResizeObserver(() => { ({ P, end } = geom()); path.getAnimations().forEach((a) => a.finish()); path.style.strokeDashoffset = -end; }).observe(btn);
+  // пересчёт только при настоящем изменении размера кнопки (первый вызов наблюдателя приходит сразу — его пропускаем,
+  // иначе анимация мгновенно перескакивает в конец и виден только уголок)
+  let size = `${btn.offsetWidth}x${btn.offsetHeight}`;
+  new ResizeObserver(() => {
+    const now = `${btn.offsetWidth}x${btn.offsetHeight}`;
+    if (now === size) return;
+    size = now;
+    ({ P, end } = geom()); path.getAnimations().forEach((a) => a.finish()); path.style.strokeDashoffset = -end;
+  }).observe(btn);
 }
-// в стеклянных плашках (меню, липкая панель) уголок не рисуем: он выпадает за скруглённый край
-const leadBtns = $$('[data-lead-open]').filter((b) => !b.closest('.menu, .dock') && parseFloat(getComputedStyle(b).borderTopLeftRadius) === 0);
+// все главные кнопки сайта (светлые: заявка, отправка формы, Telegram в карточке) — при первом появлении в кадре,
+// в том числе в меню, нижней панели, подвале, карточках и попапе
+const leadBtns = $$('.btn--solid, .btn[data-lead-open]');
 const tio = new IntersectionObserver((es) => es.forEach((e) => {
   if (!e.isIntersecting) return;
   if (e.target.closest('.dock[inert]')) return;   // панель ещё не появилась
@@ -521,7 +657,7 @@ if (progressBar && prose) {
 const PLACES = [
   ['.inline-svc', 'блок услуг в статье'], ['.prose', 'ссылка в тексте'], ['.case-sum', 'карточка кейса'], ['.post-cta', 'карточка в ленте'],
   ['.cta-band', 'призыв'], ['.svc-card, .svc-cards', 'карточка услуги'], ['.price-card', 'цена'],
-  ['.hero', 'первый экран'], ['.site-head, #menu', 'шапка'], ['[data-dock]', 'нижняя панель'],
+  ['.hero', 'первый экран'], ['#menu', 'меню'], ['.site-head', 'шапка'], ['[data-dock]', 'нижняя панель'],
   ['#tg-card, [data-tg-fab]', 'виджет Telegram'], ['.lead', 'форма'], ['.site-foot', 'подвал'],
 ];
 const placeOf = (el) => (PLACES.find(([sel]) => el.closest(sel)) || [, el.closest('section[class]')?.classList[0] || 'страница'])[1];

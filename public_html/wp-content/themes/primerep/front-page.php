@@ -159,7 +159,7 @@ get_header();
 				<dl class="stats">
 					<div><dt>клиентов за последние 5&nbsp;лет</dt><dd><span class="num" data-count="1350">1350</span></dd></div>
 					<div><dt>задач решаем без&nbsp;суда</dt><dd><span class="num" data-count="85">85</span>%</dd></div>
-					<div><dt>гарантия на удаление контента</dt><dd>∞<small>пожизненная</small></dd></div>
+					<div class="stats__wide"><dt>гарантия на удаление контента</dt><dd><span class="stats__inf">∞</span><small>пожизненная</small></dd></div>
 				</dl>
 				<p class="platforms"><span>Площадки</span><?= pr_html($h['about_platforms']) ?></p>
 				<div class="also">
