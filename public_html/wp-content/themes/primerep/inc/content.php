@@ -210,7 +210,7 @@ function pr_final(string $room = 'final'): void {
 				<form class="form" action="<?= esc_url(admin_url('admin-ajax.php')) ?>" method="post" novalidate data-form>
 					<input type="hidden" name="action" value="primerep_lead">
 					<input type="hidden" name="form" value="audit">
-					<div class="pr-hp" aria-hidden="true"><label>Не заполняйте <input name="company" tabindex="-1" autocomplete="off"></label></div>
+					<div class="pr-hp" aria-hidden="true" hidden><label>Оставьте пустым <input name="pr_trap" tabindex="-1" autocomplete="off"></label></div>
 					<div class="form__body">
 						<label class="field"><span>Как к вам обращаться <i>можно не указывать</i></span><input name="name" autocomplete="name"></label>
 						<label class="field"><span>Телефон или Telegram</span><input name="contact" required placeholder="+7 900 000-00-00 или @username" aria-describedby="contact-err"><em class="field__err" id="contact-err"></em></label>

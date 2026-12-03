@@ -90,7 +90,7 @@ $contact = !empty($GLOBALS['pr_has_contact']) ? '#contact' : home_url('/') . '#c
 	<form class="lead__form" action="<?= esc_url(admin_url('admin-ajax.php')) ?>" method="post" novalidate data-lead-form>
 		<input type="hidden" name="action" value="primerep_lead">
 		<input type="hidden" name="form" value="popup">
-		<div class="pr-hp" aria-hidden="true"><label>Не заполняйте <input name="company" tabindex="-1" autocomplete="off"></label></div>
+		<div class="pr-hp" aria-hidden="true" hidden><label>Оставьте пустым <input name="pr_trap" tabindex="-1" autocomplete="off"></label></div>
 		<div class="lead__body">
 			<p class="lead__kicker">Бесплатный аудит · NDA с первого дня</p>
 			<h2 class="lead__title" id="lead-title">Заполните форму <span>и мы свяжемся с вами</span></h2>

@@ -102,5 +102,7 @@ add_filter('robots_txt', function ($txt) {
 	$clean = 'Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term';
 	if (!str_contains($txt, 'utm_source')) $txt = preg_replace('~^Clean-param: etext[ \t\r]*$~m', "$0\n$clean", $txt, 1, $c) ?: $txt;
 	if (!str_contains($txt, 'utm_source')) $txt = rtrim($txt) . "\n$clean\n";
+	// AI-ассистентам: краткое описание сайта и услуг в Markdown
+	if (!str_contains($txt, 'llms.txt')) $txt = rtrim($txt) . "\n\n# LLM: " . home_url('/llms.txt') . "\n";
 	return $txt;
 }, PHP_INT_MAX);

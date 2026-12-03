@@ -12,6 +12,7 @@
  * inc/lead.php      — приём заявок с форм
  * inc/analytics.php — счётчик Яндекс Метрики (цели — в assets/main.js)
  * inc/search.php    — живой поиск: услуги, кейсы, статьи (REST primerep/v1/search)
+ * inc/llms.php      — /llms.txt и /llms-full.txt для AI-агентов
  */
 
 defined('ABSPATH') || exit;
@@ -20,6 +21,6 @@ define('PR_DIR', get_template_directory());
 define('PR_URI', get_template_directory_uri());
 define('PR_VER', '1.1.0');
 
-foreach (['setup', 'helpers', 'typograph', 'defaults', 'fields', 'content', 'schema', 'lead', 'analytics', 'search'] as $f) {
+foreach (['setup', 'helpers', 'typograph', 'defaults', 'fields', 'content', 'schema', 'lead', 'analytics', 'search', 'llms'] as $f) {
 	require PR_DIR . "/inc/$f.php";
 }

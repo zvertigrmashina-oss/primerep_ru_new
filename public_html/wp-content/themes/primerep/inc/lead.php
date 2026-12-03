@@ -21,7 +21,7 @@ add_action('wp_ajax_nopriv_primerep_lead', 'pr_lead_handle');
 function pr_lead_handle() {
 	$in = fn($k) => trim(sanitize_textarea_field(wp_unslash($_POST[$k] ?? '')));
 	// ловушка для ботов: скрытое поле должно быть пустым
-	if ($in('company') !== '') wp_send_json_success();
+	if ($in('pr_trap') !== '') wp_send_json_success();
 
 	// не чаще 5 заявок в 10 минут с одного адреса
 	$ip = preg_replace('/[^0-9a-f.:]/i', '', $_SERVER['REMOTE_ADDR'] ?? '');

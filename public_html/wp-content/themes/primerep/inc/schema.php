@@ -76,7 +76,11 @@ add_filter('aioseo_schema_output', function (array $graph): array {
 	foreach ($graph as &$node) {
 		$type = (array) ($node['@type'] ?? '');
 		// кто сделал сайт — как в подвале
-		if (in_array('WebSite', $type, true)) $node['creator'] = ['@type' => 'Organization', 'name' => 'ЮДЕВИ', 'url' => 'https://udevy.ru/'];
+		if (in_array('WebSite', $type, true)) {
+			$node['creator'] = ['@type' => 'Organization', 'name' => 'ЮДЕВИ', 'url' => 'https://udevy.ru/'];
+			// шаблон поиска по сайту — для агентов и поисковиков
+			$node['potentialAction'] = ['@type' => 'SearchAction', 'target' => ['@type' => 'EntryPoint', 'urlTemplate' => home_url('/') . '?s={search_term_string}'], 'query-input' => 'required name=search_term_string'];
+		}
 		if (in_array('Organization', $type, true)) {
 			$node['sameAs'] = array_values(array_unique(array_merge((array) ($node['sameAs'] ?? []), [pr_tg()])));
 			$node['areaServed'] = pr_ld_country();
