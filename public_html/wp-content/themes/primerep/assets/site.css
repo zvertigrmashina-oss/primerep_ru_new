@@ -187,9 +187,11 @@ main > section { scroll-margin-top: var(--head-h, 0px); }
 }
 .drawer:popover-open { clip-path: inset(0 -2px -40px -2px round 0 0 var(--r) var(--r)); }
 @starting-style { .drawer:popover-open { clip-path: inset(0 0 100% 0 round 0 0 var(--r) var(--r)); } }
-.drawer::backdrop { inset: var(--drawer-top, 0) 0 0 0; background: rgba(10, 10, 9, 0); transition: background .45s, display .45s allow-discrete, overlay .45s allow-discrete; }
-.drawer:popover-open::backdrop { background: rgba(10, 10, 9, 0.5); }
-@starting-style { .drawer:popover-open::backdrop { background: rgba(10, 10, 9, 0); } }
+/* затемнение страницы — под шапкой, а не поверх неё: шапка и шторка размывают одинаково затемнённый фон
+   и выглядят одним стеклом (::backdrop лежал бы только под шторкой, и она выходила темнее шапки) */
+.drawer::backdrop { background: none; }
+.site-head::after { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: rgba(10, 10, 9, 0); transition: background .45s var(--ease); }
+.site-head.is-open::after { background: rgba(10, 10, 9, 0.55); }
 .drawer > * { transition: opacity .4s var(--ease), translate .4s var(--ease); transition-delay: calc(60ms + var(--i, 0) * 40ms); }
 .drawer:not(:popover-open) > * { opacity: 0; translate: 0 -8px; }
 @starting-style { .drawer:popover-open > * { opacity: 0; translate: 0 -8px; } }
@@ -742,7 +744,7 @@ strong { font-weight: 650; color: var(--ink); }
 /* липкая панель — парящая стеклянная плашка */
 .dock {
   top: 12px; left: var(--float-x); right: var(--float-x);
-  padding: 7px 7px 7px 22px; border-radius: 20px; --glass-tint: rgba(24, 22, 20, 0.3);
+  padding: 7px 7px 7px 22px; border-radius: 20px; --glass-tint: rgba(24, 22, 20, 0.66); /* плотнее: над светлой бумагой светлый текст должен читаться */
 }
 .dock[inert] { translate: 0 calc(-100% - 24px); }
 /* Кнопки: одна форма на весь сайт — скругление --r-btn, высота --btn-h (компактная .btn--sm в липкой панели). */
@@ -805,10 +807,10 @@ strong { font-weight: 650; color: var(--ink); }
 .lead[open]::backdrop { background: rgba(10, 10, 9, 0.42); }
 .drawer { --glass-tint: rgba(24, 22, 20, 0.62); }
 /* открытая шапка и шторка — один фон: ровное стекло без диагонального блика (он считается по размеру блока и даёт разный тон на стыке) */
-.site-head.is-open .site-head__row, .drawer { background: linear-gradient(rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.05)), rgba(24, 22, 20, 0.62); }
+.site-head.is-open .site-head__row, .drawer { background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.04)), rgba(24, 22, 20, 0.78); }
 /* кромка шапки гаснет книзу — на стыке со шторкой нет светлой линии */
 .site-head.is-open .site-head__row::before { background: linear-gradient(to bottom, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0.1) 45%, rgba(255, 255, 255, 0) 100%); }
-.site-head__row { --glass-tint: rgba(24, 22, 20, 0.3); }
+.site-head__row { --glass-tint: rgba(24, 22, 20, 0.66); } /* над светлыми разделами логотип и меню должны читаться (контраст ≥ 4,5:1) */
 /* подвал — большая стеклянная панель над сценой со статуей */
 .site-foot { background: transparent; padding: clamp(16px, 2.2vw, 32px) var(--float-x) 12px; } /* сверху — воздух до последнего блока */
 .site-foot > .wrap { position: relative; max-width: none; padding: 0 clamp(20px, 3.4vw, 48px); border-radius: 28px; --glass-tint: rgba(20, 19, 17, 0.42); }

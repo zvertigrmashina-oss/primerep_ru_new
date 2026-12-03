@@ -258,6 +258,8 @@ drawers.forEach((d) => {
   // переход по ссылке (в том числе по якорю на этой же странице) закрывает шторку
   d.addEventListener('click', (e) => { if (e.target.closest('a[href]')) d.hidePopover(); });
 });
+// мобильное меню на десктопной ширине не нужно: закрываем при расширении окна (поворот планшета и т. п.)
+matchMedia("(min-width: 1021px)").addEventListener("change", (e) => { if (e.matches) $("#menu")?.matches(":popover-open") && $("#menu").hidePopover(); });
 // «/» открывает поиск (если не печатаем в поле)
 addEventListener('keydown', (e) => {
   if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey || e.target.closest?.('input, textarea, [contenteditable]')) return;
@@ -559,7 +561,8 @@ function trace(btn) {
     const now = `${btn.offsetWidth}x${btn.offsetHeight}`;
     if (now === size) return;
     size = now;
-    ({ P, end } = geom()); path.getAnimations().forEach((a) => a.finish()); path.style.strokeDashoffset = -end;
+    // анимацию отменяем, а не доигрываем: её конечный кадр посчитан под старый размер и перекрыл бы новое положение
+    ({ P, end } = geom()); path.getAnimations().forEach((a) => a.cancel()); path.style.strokeDashoffset = -end; path.style.opacity = 1;
   }).observe(btn);
 }
 // все главные кнопки сайта (светлые: заявка, отправка формы, Telegram в карточке) — при первом появлении в кадре,
