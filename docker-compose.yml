@@ -1,0 +1,71 @@
+name: primerep
+
+services:
+  db:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: wordpress
+      MYSQL_USER: wordpress
+      MYSQL_PASSWORD: wordpress
+      MYSQL_ROOT_PASSWORD: root
+    command: ["--max_allowed_packet=256M", "--innodb_buffer_pool_size=512M"]
+    volumes:
+      - db_data:/var/lib/mysql
+      # Дамп импортируется автоматически при первом запуске (пустой том db_data)
+      - ./zdsarsbi_wp1.sql:/docker-entrypoint-initdb.d/01-dump.sql:ro
+    ports:
+      - "127.0.0.1:3307:3306"
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-proot"]
+      interval: 5s
+      timeout: 5s
+      retries: 120
+
+  wordpress:
+    image: wordpress:php8.3-apache
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8080:80"
+    volumes: &wp_volumes
+      - ./public_html:/var/www/html
+      # Локальные подмены (оригинальные файлы в public_html не трогаются)
+      - ./docker/wp-config.php:/var/www/html/wp-config.php:ro
+      - ./docker/htaccess:/var/www/html/.htaccess:ro
+      - ./docker/stub.php:/var/www/html/wp-content/db.php:ro
+      - ./docker/stub.php:/var/www/html/wp-content/object-cache.php:ro
+      - ./docker/stub.php:/var/www/html/wp-content/advanced-cache.php:ro
+      - ./docker/mu-plugins:/var/www/html/wp-content/mu-plugins:ro
+      - ./docker/php.ini:/usr/local/etc/php/conf.d/zz-local.ini:ro
+      - ./docker/init-site.sh:/usr/local/bin/init-site.sh:ro
+
+  wpcli:
+    image: wordpress:cli-php8.3
+    profiles: ["tools"]
+    user: "33:33"
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes: *wp_volumes
+    environment:
+      HOME: /tmp
+
+  phpmyadmin:
+    image: phpmyadmin:5.2
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PMA_HOST: db
+      PMA_USER: root
+      PMA_PASSWORD: root
+      UPLOAD_LIMIT: 512M
+    ports:
+      - "127.0.0.1:8081:80"
+
+volumes:
+  db_data:

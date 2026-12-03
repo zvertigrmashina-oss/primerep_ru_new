@@ -1,0 +1,28 @@
+# WordPress целиком не храним: только тема primerep
+/public_html/*
+!/public_html/wp-content/
+/public_html/wp-content/*
+!/public_html/wp-content/themes/
+/public_html/wp-content/themes/*
+!/public_html/wp-content/themes/primerep/
+
+# дампы базы, бэкапы, локальный конфиг с ключами
+/backups/
+/*.sql
+*.sql.gz
+/docker/wp-config.php
+
+# референсы клиента и тяжёлые выгрузки
+/Primerep примеры сайта/
+/reports/*.zip
+
+# служебное
+.DS_Store
+__MACOSX/
+node_modules/
+.claude/settings.local.json
+
+# исходники 3D-сканов и генераций (тяжёлые; готовые версии лежат в теме)
+/assets/3d/source/
+/assets/generated/
+*.stl

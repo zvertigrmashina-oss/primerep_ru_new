@@ -1,0 +1,23 @@
+<?php
+/**
+ * Тема Primerep.
+ *
+ * inc/setup.php     — поддержка темы, стили и скрипты, чистка <head>
+ * inc/helpers.php   — общие функции вывода (крошки, карточки, даты)
+ * inc/typograph.php — неразрывные пробелы на сервере
+ * inc/defaults.php  — тексты по умолчанию (из согласованных макетов)
+ * inc/fields.php    — поля в админке: страницы и «Общие блоки»
+ * inc/content.php   — данные для шаблонов (услуги, кейсы, отзывы, вопросы)
+ * inc/schema.php    — JSON-LD, которого нет в AIOSEO (Service, FAQPage)
+ * inc/lead.php      — приём заявок с форм
+ */
+
+defined('ABSPATH') || exit;
+
+define('PR_DIR', get_template_directory());
+define('PR_URI', get_template_directory_uri());
+define('PR_VER', '1.0.0');
+
+foreach (['setup', 'helpers', 'typograph', 'defaults', 'fields', 'content', 'schema', 'lead'] as $f) {
+	require PR_DIR . "/inc/$f.php";
+}

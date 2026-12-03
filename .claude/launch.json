@@ -1,0 +1,16 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "statue-prototype",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["prototypes/serve.mjs", ".", "8090"],
+      "port": 8090
+    },
+    {
+      "name": "wordpress-local",
+      "url": "http://localhost:8080",
+      "port": 8080
+    }
+  ]
+}

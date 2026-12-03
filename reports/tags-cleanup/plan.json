@@ -1,0 +1,5528 @@
+{
+ "targets": [
+  {
+   "key": "reputation",
+   "name": "Защита репутации",
+   "slug": "zashhita-reputaczii",
+   "term_id": 76,
+   "old_name": "защита репутации"
+  },
+  {
+   "key": "hr",
+   "name": "HR-репутация",
+   "slug": "hr-reputacziya",
+   "term_id": 619,
+   "old_name": "HR-репутация"
+  },
+  {
+   "key": "orm",
+   "name": "Управление репутацией",
+   "slug": "upravlenie-reputacziej",
+   "term_id": 109,
+   "old_name": "управление репутацией"
+  },
+  {
+   "key": "business",
+   "name": "Деловая репутация",
+   "slug": "delovaya-reputacziya",
+   "term_id": 69,
+   "old_name": "деловая репутация"
+  },
+  {
+   "key": "removal",
+   "name": "Удаление информации",
+   "slug": "udalenie-informaczii",
+   "term_id": 193,
+   "old_name": "удаление информации (статьи)"
+  },
+  {
+   "key": "articles",
+   "name": "Удаление статей из СМИ",
+   "slug": "udalenie-statej",
+   "term_id": 349,
+   "old_name": "удаление статей из интернета"
+  },
+  {
+   "key": "kompromat",
+   "name": "Удаление компромата",
+   "slug": "udalenie-kompromata",
+   "term_id": 111,
+   "old_name": "удаление компромата из сети"
+  },
+  {
+   "key": "reviews",
+   "name": "Удаление отзывов и негатива",
+   "slug": "udalenie-otzyvov",
+   "term_id": 238,
+   "old_name": "удаление отзывов"
+  },
+  {
+   "key": "serp",
+   "name": "Удаление из поисковой выдачи",
+   "slug": "deindeksacziya",
+   "term_id": 266,
+   "old_name": "деиндексация"
+  },
+  {
+   "key": "forgotten",
+   "name": "Право на забвение",
+   "slug": "pravo-na-zabvenie",
+   "term_id": 269,
+   "old_name": "право на забвение"
+  },
+  {
+   "key": "pd",
+   "name": "Персональные данные",
+   "slug": "personalnye-dannye",
+   "term_id": 363,
+   "old_name": "персональные данные"
+  },
+  {
+   "key": "consent",
+   "name": "Отзыв согласия на обработку ПДн",
+   "slug": "otzyv-soglasiya-na-obrabotku-personalnyh-dannyh",
+   "term_id": 739,
+   "old_name": "отзыв согласия на обработку персональных данных"
+  },
+  {
+   "key": "self",
+   "name": "Удалить данные о себе",
+   "slug": "udalit-dannye-o-sebe",
+   "term_id": 715,
+   "old_name": "удалить данные о себе"
+  },
+  {
+   "key": "media",
+   "name": "Фото и видео без согласия",
+   "slug": "foto-i-video-bez-soglasiya",
+   "term_id": null,
+   "old_name": null
+  },
+  {
+   "key": "security",
+   "name": "Информационная безопасность",
+   "slug": "informaczionnaya-bezopasnost",
+   "term_id": 257,
+   "old_name": "информационная безопасность"
+  },
+  {
+   "key": "attacks",
+   "name": "Информационные атаки",
+   "slug": "informaczionnye-ataki",
+   "term_id": 369,
+   "old_name": "информационные атаки"
+  },
+  {
+   "key": "legal",
+   "name": "Юридическая защита",
+   "slug": "yuridicheskaya-zashhita",
+   "term_id": 450,
+   "old_name": "юридическая защита"
+  },
+  {
+   "key": "messengers",
+   "name": "Мессенджеры и соцсети",
+   "slug": "messendzhery",
+   "term_id": 433,
+   "old_name": "мессенджеры"
+  },
+  {
+   "key": "bellingcat",
+   "name": "bellingcat удаление информации",
+   "slug": "bellingcat-udalenie-informaczii",
+   "term_id": 867,
+   "old_name": "bellingcat удаление информации"
+  }
+ ],
+ "merge": [
+  {
+   "term_id": 49,
+   "name": "Удаление информации",
+   "target": "removal"
+  },
+  {
+   "term_id": 872,
+   "name": "удаление статьи",
+   "target": "articles"
+  },
+  {
+   "term_id": 305,
+   "name": "удалить данные",
+   "target": "self"
+  },
+  {
+   "term_id": 50,
+   "name": "Удаление компромата",
+   "target": "kompromat"
+  },
+  {
+   "term_id": 253,
+   "name": "удаление персональных данных",
+   "target": "pd"
+  },
+  {
+   "term_id": 134,
+   "name": "удалить информацию",
+   "target": "removal"
+  },
+  {
+   "term_id": 712,
+   "name": "удаление информации из интернета",
+   "target": "removal"
+  },
+  {
+   "term_id": 341,
+   "name": "без суда",
+   "target": "legal"
+  },
+  {
+   "term_id": 776,
+   "name": "запрос на удаление персональных данных",
+   "target": "pd"
+  },
+  {
+   "term_id": 95,
+   "name": "защита персональных данных",
+   "target": "pd"
+  },
+  {
+   "term_id": 224,
+   "name": "защитить репутацию",
+   "target": "reputation"
+  },
+  {
+   "term_id": 944,
+   "name": "как удалить отзыв",
+   "target": "reviews"
+  },
+  {
+   "term_id": 318,
+   "name": "репутационные риски",
+   "target": "reputation"
+  },
+  {
+   "term_id": 344,
+   "name": "удаление ссылок",
+   "target": "serp"
+  },
+  {
+   "term_id": 733,
+   "name": "уничтожение персональных данных",
+   "target": "pd"
+  },
+  {
+   "term_id": 304,
+   "name": "утечка данных",
+   "target": "security"
+  },
+  {
+   "term_id": 894,
+   "name": "юридическая помощь",
+   "target": "legal"
+  },
+  {
+   "term_id": 528,
+   "name": "robots.txt",
+   "target": "serp"
+  },
+  {
+   "term_id": 174,
+   "name": "защита данных",
+   "target": "security"
+  },
+  {
+   "term_id": 430,
+   "name": "заявление в Яндекс",
+   "target": "serp"
+  },
+  {
+   "term_id": 744,
+   "name": "заявление на отзыв персональных данных",
+   "target": "consent"
+  },
+  {
+   "term_id": 756,
+   "name": "как удалить статью в телеграф",
+   "target": "articles"
+  },
+  {
+   "term_id": 354,
+   "name": "личные данные",
+   "target": "pd"
+  },
+  {
+   "term_id": 427,
+   "name": "негатив",
+   "target": "reviews"
+  },
+  {
+   "term_id": 108,
+   "name": "негативные отзывы",
+   "target": "reviews"
+  },
+  {
+   "term_id": 943,
+   "name": "негативный отзыв",
+   "target": "reviews"
+  },
+  {
+   "term_id": 53,
+   "name": "Удаление статей",
+   "target": "articles"
+  },
+  {
+   "term_id": 725,
+   "name": "удалить все данные о себе из интернета",
+   "target": "self"
+  },
+  {
+   "term_id": 60,
+   "name": "удалить компромат",
+   "target": "kompromat"
+  },
+  {
+   "term_id": 869,
+   "name": "удалить новость",
+   "target": "articles"
+  },
+  {
+   "term_id": 178,
+   "name": "serm",
+   "target": "orm"
+  },
+  {
+   "term_id": 748,
+   "name": "выложил видео без согласия",
+   "target": "media"
+  },
+  {
+   "term_id": 887,
+   "name": "газета ру удалить статью",
+   "target": "articles"
+  },
+  {
+   "term_id": 65,
+   "name": "где публикуют компромат",
+   "target": "kompromat"
+  },
+  {
+   "term_id": 823,
+   "name": "защита деловой репутации",
+   "target": "business"
+  },
+  {
+   "term_id": 792,
+   "name": "защита имиджа",
+   "target": "orm"
+  },
+  {
+   "term_id": 524,
+   "name": "индексация",
+   "target": "serp"
+  },
+  {
+   "term_id": 759,
+   "name": "как убрать сайт из поиска яндекс",
+   "target": "serp"
+  },
+  {
+   "term_id": 641,
+   "name": "клевета",
+   "target": "attacks"
+  },
+  {
+   "term_id": 775,
+   "name": "можно ли выложить фото без согласия",
+   "target": "media"
+  },
+  {
+   "term_id": 375,
+   "name": "правовая защита",
+   "target": "legal"
+  },
+  {
+   "term_id": 347,
+   "name": "правовые механизмы",
+   "target": "legal"
+  },
+  {
+   "term_id": 355,
+   "name": "приватность",
+   "target": "security"
+  },
+  {
+   "term_id": 441,
+   "name": "репутационный менеджмент",
+   "target": "orm"
+  },
+  {
+   "term_id": 479,
+   "name": "судебная практика",
+   "target": "legal"
+  },
+  {
+   "term_id": 353,
+   "name": "убрать статью",
+   "target": "articles"
+  },
+  {
+   "term_id": 730,
+   "name": "удаление данных из интернета",
+   "target": "self"
+  },
+  {
+   "term_id": 713,
+   "name": "удаление информации из поисковиков",
+   "target": "serp"
+  },
+  {
+   "term_id": 883,
+   "name": "удаление негатива",
+   "target": "reviews"
+  },
+  {
+   "term_id": 434,
+   "name": "удаление публикаций",
+   "target": "articles"
+  },
+  {
+   "term_id": 729,
+   "name": "удалить все данные о себе",
+   "target": "self"
+  },
+  {
+   "term_id": 721,
+   "name": "удалить данные о себе в интернете",
+   "target": "self"
+  },
+  {
+   "term_id": 714,
+   "name": "удалить информацию о себе",
+   "target": "self"
+  },
+  {
+   "term_id": 254,
+   "name": "удалить персональные данные",
+   "target": "pd"
+  },
+  {
+   "term_id": 921,
+   "name": "удалить ссылку",
+   "target": "serp"
+  },
+  {
+   "term_id": 54,
+   "name": "Удалить статью",
+   "target": "articles"
+  },
+  {
+   "term_id": 496,
+   "name": "API Google",
+   "target": "serp"
+  },
+  {
+   "term_id": 113,
+   "name": "Big Data защита данных",
+   "target": "security"
+  },
+  {
+   "term_id": 662,
+   "name": "GDPR",
+   "target": "pd"
+  },
+  {
+   "term_id": 523,
+   "name": "SEO",
+   "target": "serp"
+  },
+  {
+   "term_id": 202,
+   "name": "seo атака",
+   "target": "attacks"
+  },
+  {
+   "term_id": 432,
+   "name": "Telegram",
+   "target": "messengers"
+  },
+  {
+   "term_id": 605,
+   "name": "авторские права",
+   "target": "legal"
+  },
+  {
+   "term_id": 422,
+   "name": "авторское право",
+   "target": "legal"
+  },
+  {
+   "term_id": 570,
+   "name": "антиотмывочное законодательство",
+   "target": "legal"
+  },
+  {
+   "term_id": 901,
+   "name": "бизнес онлайн удалить статью",
+   "target": "articles"
+  },
+  {
+   "term_id": 196,
+   "name": "борьба с фейками",
+   "target": "attacks"
+  },
+  {
+   "term_id": 467,
+   "name": "бывшие сотрудники",
+   "target": "hr"
+  },
+  {
+   "term_id": 683,
+   "name": "восстановление репутации",
+   "target": "reputation"
+  },
+  {
+   "term_id": 749,
+   "name": "выложение видео без согласия",
+   "target": "media"
+  },
+  {
+   "term_id": 826,
+   "name": "выложены фотографии без согласия",
+   "target": "media"
+  },
+  {
+   "term_id": 747,
+   "name": "выложили фотографию в интернет без согласия",
+   "target": "media"
+  },
+  {
+   "term_id": 630,
+   "name": "государственные реестры",
+   "target": "legal"
+  },
+  {
+   "term_id": 640,
+   "name": "досудебная претензия",
+   "target": "legal"
+  },
+  {
+   "term_id": 379,
+   "name": "досудебное урегулирование",
+   "target": "legal"
+  },
+  {
+   "term_id": 664,
+   "name": "европейские серверы",
+   "target": "security"
+  },
+  {
+   "term_id": 370,
+   "name": "защита бизнеса",
+   "target": "business"
+  },
+  {
+   "term_id": 346,
+   "name": "защита бренда",
+   "target": "business"
+  },
+  {
+   "term_id": 745,
+   "name": "заявление на отзыв согласия на обработку ПДн",
+   "target": "consent"
+  },
+  {
+   "term_id": 405,
+   "name": "интернет-архивы",
+   "target": "serp"
+  },
+  {
+   "term_id": 131,
+   "name": "информационная атака",
+   "target": "attacks"
+  },
+  {
+   "term_id": 791,
+   "name": "как заблокировать видео в телеграмме",
+   "target": "media"
+  },
+  {
+   "term_id": 850,
+   "name": "как удалить видео",
+   "target": "media"
+  },
+  {
+   "term_id": 802,
+   "name": "как удалить информацию из яндекса",
+   "target": "serp"
+  },
+  {
+   "term_id": 63,
+   "name": "как удалить компромат",
+   "target": "kompromat"
+  },
+  {
+   "term_id": 818,
+   "name": "как удалить себя из интернета полностью навсегда",
+   "target": "self"
+  },
+  {
+   "term_id": 765,
+   "name": "как удалить фото из интернета полностью",
+   "target": "media"
+  },
+  {
+   "term_id": 757,
+   "name": "как удалить чужое видео",
+   "target": "media"
+  },
+  {
+   "term_id": 261,
+   "name": "кибербуллинг",
+   "target": "attacks"
+  },
+  {
+   "term_id": 418,
+   "name": "контент",
+   "target": "removal"
+  },
+  {
+   "term_id": 397,
+   "name": "конфиденциальность",
+   "target": "security"
+  },
+  {
+   "term_id": 660,
+   "name": "кризисный PR",
+   "target": "attacks"
+  },
+  {
+   "term_id": 978,
+   "name": "модерация",
+   "target": "messengers"
+  },
+  {
+   "term_id": 772,
+   "name": "можно ли выкладывать видео без согласия",
+   "target": "media"
+  },
+  {
+   "term_id": 233,
+   "name": "мониторинг репутации",
+   "target": "orm"
+  },
+  {
+   "term_id": 399,
+   "name": "онлайн-репутация",
+   "target": "orm"
+  },
+  {
+   "term_id": 813,
+   "name": "опровержение в сми",
+   "target": "articles"
+  },
+  {
+   "term_id": 746,
+   "name": "отзыв персональных данных",
+   "target": "consent"
+  },
+  {
+   "term_id": 742,
+   "name": "отзыв согласия на обработку персональных данных образец",
+   "target": "consent"
+  },
+  {
+   "term_id": 356,
+   "name": "открытые источники",
+   "target": "security"
+  },
+  {
+   "term_id": 965,
+   "name": "очистить цифровой след",
+   "target": "self"
+  },
+  {
+   "term_id": 339,
+   "name": "поисковая выдача",
+   "target": "serp"
+  },
+  {
+   "term_id": 343,
+   "name": "поисковые системы",
+   "target": "serp"
+  },
+  {
+   "term_id": 367,
+   "name": "полное удаление",
+   "target": "removal"
+  },
+  {
+   "term_id": 784,
+   "name": "прекращение обработки персональных данных",
+   "target": "pd"
+  },
+  {
+   "term_id": 381,
+   "name": "претензионная работа",
+   "target": "legal"
+  },
+  {
+   "term_id": 774,
+   "name": "публикация в интернете без согласия",
+   "target": "articles"
+  },
+  {
+   "term_id": 771,
+   "name": "размещение видео в интернете без согласия",
+   "target": "media"
+  },
+  {
+   "term_id": 751,
+   "name": "распространение личной информации без согласия",
+   "target": "removal"
+  },
+  {
+   "term_id": 348,
+   "name": "репутация в интернете",
+   "target": "orm"
+  },
+  {
+   "term_id": 478,
+   "name": "родительский контроль",
+   "target": "security"
+  },
+  {
+   "term_id": 123,
+   "name": "смарт-контракты",
+   "target": "legal"
+  },
+  {
+   "term_id": 250,
+   "name": "удаление аккаунта",
+   "target": "self"
+  },
+  {
+   "term_id": 222,
+   "name": "удаление данных",
+   "target": "self"
+  },
+  {
+   "term_id": 71,
+   "name": "удаление из кэша",
+   "target": "serp"
+  },
+  {
+   "term_id": 79,
+   "name": "удаление из подкастов",
+   "target": "removal"
+  },
+  {
+   "term_id": 144,
+   "name": "удаление из поиска",
+   "target": "serp"
+  },
+  {
+   "term_id": 760,
+   "name": "удаление из поиска яндекс",
+   "target": "serp"
+  },
+  {
+   "term_id": 267,
+   "name": "удаление из яндекс",
+   "target": "serp"
+  },
+  {
+   "term_id": 104,
+   "name": "удаление комментариев",
+   "target": "reviews"
+  },
+  {
+   "term_id": 380,
+   "name": "удаление контента",
+   "target": "removal"
+  },
+  {
+   "term_id": 143,
+   "name": "удаление личной информации",
+   "target": "removal"
+  },
+  {
+   "term_id": 716,
+   "name": "удаление личной информации в интернете",
+   "target": "removal"
+  },
+  {
+   "term_id": 884,
+   "name": "удаление упоминаний",
+   "target": "removal"
+  },
+  {
+   "term_id": 357,
+   "name": "удаление фото",
+   "target": "media"
+  },
+  {
+   "term_id": 817,
+   "name": "удаления информации в сети интернет",
+   "target": "removal"
+  },
+  {
+   "term_id": 724,
+   "name": "удалить все записи с яндекса",
+   "target": "serp"
+  },
+  {
+   "term_id": 731,
+   "name": "удалить данные из интернета",
+   "target": "self"
+  },
+  {
+   "term_id": 726,
+   "name": "удалить данные из интернета о себе",
+   "target": "self"
+  },
+  {
+   "term_id": 720,
+   "name": "удалить данные о себе из интернета",
+   "target": "self"
+  },
+  {
+   "term_id": 737,
+   "name": "удалить данные с сайта",
+   "target": "self"
+  },
+  {
+   "term_id": 190,
+   "name": "удалить из википедии",
+   "target": "articles"
+  },
+  {
+   "term_id": 761,
+   "name": "удалить из поиска яндекса информацию",
+   "target": "serp"
+  },
+  {
+   "term_id": 766,
+   "name": "удалить информацию из интернета яндекс",
+   "target": "serp"
+  },
+  {
+   "term_id": 327,
+   "name": "удалить информацию о компании",
+   "target": "business"
+  },
+  {
+   "term_id": 728,
+   "name": "удалить информацию о себе в интернете",
+   "target": "self"
+  },
+  {
+   "term_id": 718,
+   "name": "удалить информацию о себе из интернета",
+   "target": "self"
+  },
+  {
+   "term_id": 881,
+   "name": "удалить пост",
+   "target": "messengers"
+  },
+  {
+   "term_id": 796,
+   "name": "управление репутацией в интернете",
+   "target": "orm"
+  },
+  {
+   "term_id": 795,
+   "name": "управление репутацией в сети",
+   "target": "orm"
+  },
+  {
+   "term_id": 197,
+   "name": "фейковые новости",
+   "target": "attacks"
+  },
+  {
+   "term_id": 471,
+   "name": "финансовая репутация",
+   "target": "business"
+  },
+  {
+   "term_id": 437,
+   "name": "хостинг-провайдеры",
+   "target": "removal"
+  },
+  {
+   "term_id": 366,
+   "name": "цифровой след",
+   "target": "self"
+  },
+  {
+   "term_id": 220,
+   "name": "черный PR",
+   "target": "attacks"
+  },
+  {
+   "term_id": 533,
+   "name": "шифрование данных",
+   "target": "security"
+  },
+  {
+   "term_id": 879,
+   "name": "юридические меры",
+   "target": "legal"
+  },
+  {
+   "term_id": 865,
+   "name": "юридические основания",
+   "target": "legal"
+  },
+  {
+   "term_id": 856,
+   "name": "юридические услуги",
+   "target": "legal"
+  },
+  {
+   "term_id": 566,
+   "name": "115-ФЗ",
+   "target": "legal"
+  },
+  {
+   "term_id": 648,
+   "name": "152-ФЗ",
+   "target": "pd"
+  },
+  {
+   "term_id": 517,
+   "name": "301 редирект",
+   "target": "serp"
+  },
+  {
+   "term_id": 498,
+   "name": "API Yandex",
+   "target": "serp"
+  },
+  {
+   "term_id": 489,
+   "name": "B2B-базы",
+   "target": "business"
+  },
+  {
+   "term_id": 902,
+   "name": "business gazeta ru",
+   "target": "articles"
+  },
+  {
+   "term_id": 669,
+   "name": "canonical-тег",
+   "target": "serp"
+  },
+  {
+   "term_id": 419,
+   "name": "Content ID",
+   "target": "media"
+  },
+  {
+   "term_id": 615,
+   "name": "COPPA",
+   "target": "pd"
+  },
+  {
+   "term_id": 891,
+   "name": "crimerussia",
+   "target": "articles"
+  },
+  {
+   "term_id": 301,
+   "name": "deepfake атаки",
+   "target": "media"
+  },
+  {
+   "term_id": 302,
+   "name": "Deepfake технологии",
+   "target": "media"
+  },
+  {
+   "term_id": 622,
+   "name": "DMCA-жалобы",
+   "target": "legal"
+  },
+  {
+   "term_id": 564,
+   "name": "due diligence",
+   "target": "business"
+  },
+  {
+   "term_id": 162,
+   "name": "end-to-end шифрование",
+   "target": "security"
+  },
+  {
+   "term_id": 893,
+   "name": "forbes russia",
+   "target": "articles"
+  },
+  {
+   "term_id": 888,
+   "name": "gazeta ru удаление новостей",
+   "target": "articles"
+  },
+  {
+   "term_id": 584,
+   "name": "Google",
+   "target": "serp"
+  },
+  {
+   "term_id": 949,
+   "name": "Google Maps",
+   "target": "reviews"
+  },
+  {
+   "term_id": 929,
+   "name": "Google Search Console",
+   "target": "serp"
+  },
+  {
+   "term_id": 282,
+   "name": "hh отзывы",
+   "target": "hr"
+  },
+  {
+   "term_id": 626,
+   "name": "htaccess",
+   "target": "serp"
+  },
+  {
+   "term_id": 170,
+   "name": "IoT-устройства",
+   "target": "security"
+  },
+  {
+   "term_id": 886,
+   "name": "kommersant ru",
+   "target": "articles"
+  },
+  {
+   "term_id": 878,
+   "name": "kompromat1",
+   "target": "kompromat"
+  },
+  {
+   "term_id": 909,
+   "name": "lenta ru",
+   "target": "articles"
+  },
+  {
+   "term_id": 870,
+   "name": "meduza",
+   "target": "articles"
+  },
+  {
+   "term_id": 899,
+   "name": "mk.ru",
+   "target": "articles"
+  },
+  {
+   "term_id": 580,
+   "name": "nofollow",
+   "target": "serp"
+  },
+  {
+   "term_id": 579,
+   "name": "noindex",
+   "target": "serp"
+  },
+  {
+   "term_id": 977,
+   "name": "otzovik",
+   "target": "reviews"
+  },
+  {
+   "term_id": 325,
+   "name": "qkd",
+   "target": "security"
+  },
+  {
+   "term_id": 649,
+   "name": "Search Console",
+   "target": "serp"
+  },
+  {
+   "term_id": 679,
+   "name": "SEO-оптимизация",
+   "target": "serp"
+  },
+  {
+   "term_id": 858,
+   "name": "the insider",
+   "target": "articles"
+  },
+  {
+   "term_id": 895,
+   "name": "ura ru",
+   "target": "articles"
+  },
+  {
+   "term_id": 877,
+   "name": "versia ru",
+   "target": "articles"
+  },
+  {
+   "term_id": 494,
+   "name": "Viber",
+   "target": "messengers"
+  },
+  {
+   "term_id": 841,
+   "name": "vk слили видео",
+   "target": "media"
+  },
+  {
+   "term_id": 634,
+   "name": "Wayback Machine",
+   "target": "serp"
+  },
+  {
+   "term_id": 493,
+   "name": "WhatsApp",
+   "target": "messengers"
+  },
+  {
+   "term_id": 188,
+   "name": "Wikipedia удалить",
+   "target": "articles"
+  },
+  {
+   "term_id": 421,
+   "name": "YouTube",
+   "target": "media"
+  },
+  {
+   "term_id": 234,
+   "name": "автоматизированый мониторинг",
+   "target": "orm"
+  },
+  {
+   "term_id": 591,
+   "name": "автоудаление сообщений",
+   "target": "removal"
+  },
+  {
+   "term_id": 292,
+   "name": "академическая репутация",
+   "target": "reputation"
+  },
+  {
+   "term_id": 443,
+   "name": "аккаунты-двойники",
+   "target": "self"
+  },
+  {
+   "term_id": 777,
+   "name": "акт об уничтожении персональных данных субъектов",
+   "target": "pd"
+  },
+  {
+   "term_id": 778,
+   "name": "акт уничтожения персональных данных",
+   "target": "pd"
+  },
+  {
+   "term_id": 577,
+   "name": "алгоритмы модерации",
+   "target": "messengers"
+  },
+  {
+   "term_id": 428,
+   "name": "альтернативы DMCA",
+   "target": "legal"
+  },
+  {
+   "term_id": 448,
+   "name": "антикризисные коммуникации",
+   "target": "attacks"
+  },
+  {
+   "term_id": 480,
+   "name": "архивная информация",
+   "target": "serp"
+  },
+  {
+   "term_id": 656,
+   "name": "архивные данные",
+   "target": "serp"
+  },
+  {
+   "term_id": 470,
+   "name": "банкротство",
+   "target": "business"
+  },
+  {
+   "term_id": 531,
+   "name": "безопасное удаление данных",
+   "target": "self"
+  },
+  {
+   "term_id": 485,
+   "name": "безопасность данных",
+   "target": "security"
+  },
+  {
+   "term_id": 950,
+   "name": "бизнес",
+   "target": "business"
+  },
+  {
+   "term_id": 459,
+   "name": "бизнес-данные",
+   "target": "business"
+  },
+  {
+   "term_id": 844,
+   "name": "блокировка видео",
+   "target": "media"
+  },
+  {
+   "term_id": 677,
+   "name": "блокировка страниц",
+   "target": "removal"
+  },
+  {
+   "term_id": 571,
+   "name": "блокировка счетов",
+   "target": "removal"
+  },
+  {
+   "term_id": 623,
+   "name": "блокировка трекеров",
+   "target": "removal"
+  },
+  {
+   "term_id": 235,
+   "name": "бороться с клеветой",
+   "target": "attacks"
+  },
+  {
+   "term_id": 273,
+   "name": "бороться с фейками",
+   "target": "attacks"
+  },
+  {
+   "term_id": 300,
+   "name": "борьба с атаками через deepfake",
+   "target": "media"
+  },
+  {
+   "term_id": 237,
+   "name": "борьба с клеветой в сети",
+   "target": "attacks"
+  },
+  {
+   "term_id": 221,
+   "name": "борьба с черным PR",
+   "target": "attacks"
+  },
+  {
+   "term_id": 975,
+   "name": "быстрый удаление отзыва",
+   "target": "reviews"
+  },
+  {
+   "term_id": 666,
+   "name": "веб-архивы",
+   "target": "serp"
+  },
+  {
+   "term_id": 423,
+   "name": "видео",
+   "target": "media"
+  },
+  {
+   "term_id": 767,
+   "name": "видео выложено без согласия",
+   "target": "media"
+  },
+  {
+   "term_id": 638,
+   "name": "видеоконтент",
+   "target": "media"
+  },
+  {
+   "term_id": 644,
+   "name": "визуальный контент",
+   "target": "removal"
+  },
+  {
+   "term_id": 811,
+   "name": "воровство контента",
+   "target": "removal"
+  },
+  {
+   "term_id": 830,
+   "name": "воровство контента и опровержение в СМИ",
+   "target": "articles"
+  },
+  {
+   "term_id": 130,
+   "name": "восстановить репутацию",
+   "target": "reputation"
+  },
+  {
+   "term_id": 558,
+   "name": "восстановление деловой репутации",
+   "target": "business"
+  },
+  {
+   "term_id": 133,
+   "name": "восстановление репутации компании",
+   "target": "business"
+  },
+  {
+   "term_id": 855,
+   "name": "выложение видео",
+   "target": "media"
+  },
+  {
+   "term_id": 838,
+   "name": "выложено в интернет видео без согласия",
+   "target": "media"
+  },
+  {
+   "term_id": 936,
+   "name": "выложили фото без согласия",
+   "target": "media"
+  },
+  {
+   "term_id": 486,
+   "name": "геймерские аккаунты",
+   "target": "self"
+  },
+  {
+   "term_id": 504,
+   "name": "даркнет",
+   "target": "security"
+  },
+  {
+   "term_id": 474,
+   "name": "дезинформация",
+   "target": "attacks"
+  },
+  {
+   "term_id": 73,
+   "name": "деиндекс",
+   "target": "serp"
+  },
+  {
+   "term_id": 723,
+   "name": "деиндексация в поиске",
+   "target": "serp"
+  },
+  {
+   "term_id": 682,
+   "name": "деиндексация контента",
+   "target": "serp"
+  },
+  {
+   "term_id": 526,
+   "name": "деиндексация сайта",
+   "target": "serp"
+  },
+  {
+   "term_id": 958,
+   "name": "деиндексация страницы",
+   "target": "serp"
+  },
+  {
+   "term_id": 522,
+   "name": "Деиндексация через DNS",
+   "target": "serp"
+  },
+  {
+   "term_id": 553,
+   "name": "деиндексация через суд",
+   "target": "serp"
+  },
+  {
+   "term_id": 488,
+   "name": "детская безопасность",
+   "target": "security"
+  },
+  {
+   "term_id": 521,
+   "name": "доходы сотрудников",
+   "target": "hr"
+  },
+  {
+   "term_id": 516,
+   "name": "дубли контента",
+   "target": "removal"
+  },
+  {
+   "term_id": 670,
+   "name": "дублирующий контент",
+   "target": "removal"
+  },
+  {
+   "term_id": 948,
+   "name": "жалоба",
+   "target": "legal"
+  },
+  {
+   "term_id": 989,
+   "name": "жалоба на видео",
+   "target": "media"
+  },
+  {
+   "term_id": 456,
+   "name": "заказные отзывы",
+   "target": "reviews"
+  },
+  {
+   "term_id": 364,
+   "name": "закон",
+   "target": "legal"
+  },
+  {
+   "term_id": 510,
+   "name": "закон о персональных данных",
+   "target": "pd"
+  },
+  {
+   "term_id": 854,
+   "name": "закон о сми",
+   "target": "articles"
+  },
+  {
+   "term_id": 686,
+   "name": "законные возможности",
+   "target": "legal"
+  },
+  {
+   "term_id": 352,
+   "name": "законные методы",
+   "target": "legal"
+  },
+  {
+   "term_id": 337,
+   "name": "законодательсвто рф",
+   "target": "legal"
+  },
+  {
+   "term_id": 482,
+   "name": "законодательство",
+   "target": "legal"
+  },
+  {
+   "term_id": 628,
+   "name": "запрет индексации",
+   "target": "serp"
+  },
+  {
+   "term_id": 329,
+   "name": "защита аторских прав",
+   "target": "legal"
+  },
+  {
+   "term_id": 96,
+   "name": "защита данных в облачных сервисах",
+   "target": "security"
+  },
+  {
+   "term_id": 245,
+   "name": "защита данных в сети",
+   "target": "security"
+  },
+  {
+   "term_id": 321,
+   "name": "защита данных пациентов",
+   "target": "security"
+  },
+  {
+   "term_id": 833,
+   "name": "защита деловой репутации юр лица",
+   "target": "business"
+  },
+  {
+   "term_id": 359,
+   "name": "защита изображений",
+   "target": "media"
+  },
+  {
+   "term_id": 507,
+   "name": "защита информации",
+   "target": "removal"
+  },
+  {
+   "term_id": 600,
+   "name": "защита корпоративной информации",
+   "target": "business"
+  },
+  {
+   "term_id": 735,
+   "name": "защита личной информации онлайн.",
+   "target": "removal"
+  },
+  {
+   "term_id": 195,
+   "name": "защита онлайн-репутации",
+   "target": "orm"
+  },
+  {
+   "term_id": 982,
+   "name": "защита от seo атак",
+   "target": "attacks"
+  },
+  {
+   "term_id": 361,
+   "name": "защита от клеветы",
+   "target": "attacks"
+  },
+  {
+   "term_id": 198,
+   "name": "защита от фейков",
+   "target": "attacks"
+  },
+  {
+   "term_id": 199,
+   "name": "защита от фишинга",
+   "target": "security"
+  },
+  {
+   "term_id": 768,
+   "name": "защита персональных данных от утечки",
+   "target": "pd"
+  },
+  {
+   "term_id": 938,
+   "name": "защита прав",
+   "target": "legal"
+  },
+  {
+   "term_id": 544,
+   "name": "защита приватности",
+   "target": "security"
+  },
+  {
+   "term_id": 172,
+   "name": "защита репутации IoT-устройств",
+   "target": "security"
+  },
+  {
+   "term_id": 82,
+   "name": "защита репутации VR",
+   "target": "reputation"
+  },
+  {
+   "term_id": 207,
+   "name": "защита репутации бренда",
+   "target": "business"
+  },
+  {
+   "term_id": 278,
+   "name": "защита репутации в ВК",
+   "target": "reputation"
+  },
+  {
+   "term_id": 126,
+   "name": "защита репутации в облачных сервисах",
+   "target": "reputation"
+  },
+  {
+   "term_id": 138,
+   "name": "защита репутации компании",
+   "target": "business"
+  },
+  {
+   "term_id": 208,
+   "name": "защита репутации магазина",
+   "target": "reputation"
+  },
+  {
+   "term_id": 206,
+   "name": "защита репутации онлайн",
+   "target": "reputation"
+  },
+  {
+   "term_id": 114,
+   "name": "защита репутации при использовании ИИ",
+   "target": "reputation"
+  },
+  {
+   "term_id": 121,
+   "name": "защита репутации с помощью блокчейн",
+   "target": "reputation"
+  },
+  {
+   "term_id": 316,
+   "name": "защита репутиации киберспорт",
+   "target": "security"
+  },
+  {
+   "term_id": 231,
+   "name": "защитить конфиденциальную информацию",
+   "target": "security"
+  },
+  {
+   "term_id": 317,
+   "name": "защитить репутацию киберспортсмена",
+   "target": "security"
+  },
+  {
+   "term_id": 140,
+   "name": "защитить репутацию компании",
+   "target": "business"
+  },
+  {
+   "term_id": 303,
+   "name": "защитить репутацию крмпании",
+   "target": "reputation"
+  },
+  {
+   "term_id": 216,
+   "name": "защитить репутацию на маркет плейсах",
+   "target": "reputation"
+  },
+  {
+   "term_id": 200,
+   "name": "защитить репутацию от фишинга",
+   "target": "security"
+  },
+  {
+   "term_id": 707,
+   "name": "защититься от утечек",
+   "target": "security"
+  },
+  {
+   "term_id": 139,
+   "name": "защиты репутации компании",
+   "target": "business"
+  },
+  {
+   "term_id": 158,
+   "name": "ИИ в бизнесе",
+   "target": "business"
+  },
+  {
+   "term_id": 333,
+   "name": "ИИ в компании",
+   "target": "business"
+  },
+  {
+   "term_id": 550,
+   "name": "индекс потребительских цен",
+   "target": "serp"
+  },
+  {
+   "term_id": 931,
+   "name": "интернет-репутация",
+   "target": "reputation"
+  },
+  {
+   "term_id": 415,
+   "name": "интимные",
+   "target": "media"
+  },
+  {
+   "term_id": 249,
+   "name": "информаци о судимости",
+   "target": "legal"
+  },
+  {
+   "term_id": 706,
+   "name": "информационная защита",
+   "target": "removal"
+  },
+  {
+   "term_id": 698,
+   "name": "информационные провокации",
+   "target": "attacks"
+  },
+  {
+   "term_id": 394,
+   "name": "информация о судимости",
+   "target": "legal"
+  },
+  {
+   "term_id": 84,
+   "name": "иски для репутации при использовании AR и VR",
+   "target": "reputation"
+  },
+  {
+   "term_id": 161,
+   "name": "искусственный интеллект для бизнеса",
+   "target": "business"
+  },
+  {
+   "term_id": 159,
+   "name": "использование ИИ в бизнесе",
+   "target": "business"
+  },
+  {
+   "term_id": 332,
+   "name": "использование нейросетей в бизнесе",
+   "target": "business"
+  },
+  {
+   "term_id": 520,
+   "name": "кадровая аналитика",
+   "target": "hr"
+  },
+  {
+   "term_id": 618,
+   "name": "кадровые порталы",
+   "target": "hr"
+  },
+  {
+   "term_id": 810,
+   "name": "как заблокировать видео",
+   "target": "media"
+  },
+  {
+   "term_id": 842,
+   "name": "как заблокировать видео в тик ток",
+   "target": "media"
+  },
+  {
+   "term_id": 822,
+   "name": "как заблокировать видео вк",
+   "target": "media"
+  },
+  {
+   "term_id": 843,
+   "name": "как избавиться от видео в дзене",
+   "target": "media"
+  },
+  {
+   "term_id": 834,
+   "name": "как убрать информацию из поиска Яндекса",
+   "target": "serp"
+  },
+  {
+   "term_id": 754,
+   "name": "как убрать номер из интернета",
+   "target": "removal"
+  },
+  {
+   "term_id": 773,
+   "name": "как убрать сайт из поиска Яндекса",
+   "target": "serp"
+  },
+  {
+   "term_id": 987,
+   "name": "как удалить видео youtube",
+   "target": "media"
+  },
+  {
+   "term_id": 770,
+   "name": "как удалить видео с канала на ютубе",
+   "target": "media"
+  },
+  {
+   "term_id": 919,
+   "name": "как удалить из поиска google",
+   "target": "serp"
+  },
+  {
+   "term_id": 957,
+   "name": "как удалить клевету",
+   "target": "attacks"
+  },
+  {
+   "term_id": 961,
+   "name": "как удалить кэш",
+   "target": "serp"
+  },
+  {
+   "term_id": 930,
+   "name": "как удалить личные данные",
+   "target": "pd"
+  },
+  {
+   "term_id": 934,
+   "name": "как удалить номер телефона",
+   "target": "removal"
+  },
+  {
+   "term_id": 764,
+   "name": "как удалить номера из аккаунта google",
+   "target": "self"
+  },
+  {
+   "term_id": 805,
+   "name": "как удалить свои данные из интернета полностью",
+   "target": "self"
+  },
+  {
+   "term_id": 750,
+   "name": "как удалить свой номер из интернета",
+   "target": "removal"
+  },
+  {
+   "term_id": 790,
+   "name": "как удалить свой номер телефона из интернета",
+   "target": "removal"
+  },
+  {
+   "term_id": 752,
+   "name": "как удалить себя из интернета навсегда",
+   "target": "self"
+  },
+  {
+   "term_id": 758,
+   "name": "как удалить старый канал на ютуб",
+   "target": "removal"
+  },
+  {
+   "term_id": 925,
+   "name": "как удалить статью",
+   "target": "articles"
+  },
+  {
+   "term_id": 972,
+   "name": "как удалить фото вк",
+   "target": "media"
+  },
+  {
+   "term_id": 769,
+   "name": "как удалить чужое видео в вк",
+   "target": "media"
+  },
+  {
+   "term_id": 324,
+   "name": "квантовая криптография",
+   "target": "security"
+  },
+  {
+   "term_id": 483,
+   "name": "кеширование",
+   "target": "serp"
+  },
+  {
+   "term_id": 373,
+   "name": "кибербезопасность",
+   "target": "security"
+  },
+  {
+   "term_id": 505,
+   "name": "киберпреступники",
+   "target": "security"
+  },
+  {
+   "term_id": 236,
+   "name": "клевета в интернете",
+   "target": "attacks"
+  },
+  {
+   "term_id": 828,
+   "name": "клевета и оскорбление личности",
+   "target": "attacks"
+  },
+  {
+   "term_id": 338,
+   "name": "Ключевые слова: удаление отзывов",
+   "target": "reviews"
+  },
+  {
+   "term_id": 885,
+   "name": "коммерсант",
+   "target": "articles"
+  },
+  {
+   "term_id": 295,
+   "name": "компания и защита окружающей среды",
+   "target": "business"
+  },
+  {
+   "term_id": 320,
+   "name": "конфиденциальность нейроинтерфейсов",
+   "target": "security"
+  },
+  {
+   "term_id": 705,
+   "name": "конфиденциальные документы",
+   "target": "security"
+  },
+  {
+   "term_id": 398,
+   "name": "корпоративная защита",
+   "target": "business"
+  },
+  {
+   "term_id": 699,
+   "name": "корпоративные конфликты",
+   "target": "business"
+  },
+  {
+   "term_id": 476,
+   "name": "корпоративные события",
+   "target": "business"
+  },
+  {
+   "term_id": 490,
+   "name": "корпоративные справочники",
+   "target": "business"
+  },
+  {
+   "term_id": 655,
+   "name": "кредитная история",
+   "target": "business"
+  },
+  {
+   "term_id": 562,
+   "name": "кредитные рейтинги",
+   "target": "business"
+  },
+  {
+   "term_id": 700,
+   "name": "кризисные коммуникации",
+   "target": "attacks"
+  },
+  {
+   "term_id": 659,
+   "name": "кэш поисковика",
+   "target": "serp"
+  },
+  {
+   "term_id": 492,
+   "name": "кэш приложений",
+   "target": "serp"
+  },
+  {
+   "term_id": 962,
+   "name": "кэш страницы",
+   "target": "serp"
+  },
+  {
+   "term_id": 112,
+   "name": "личная репутация",
+   "target": "reputation"
+  },
+  {
+   "term_id": 676,
+   "name": "личные изображения",
+   "target": "media"
+  },
+  {
+   "term_id": 688,
+   "name": "личный бренд",
+   "target": "business"
+  },
+  {
+   "term_id": 578,
+   "name": "ложные отзывы",
+   "target": "reviews"
+  },
+  {
+   "term_id": 693,
+   "name": "малый бизнес",
+   "target": "business"
+  },
+  {
+   "term_id": 593,
+   "name": "массовое удаление сообщений",
+   "target": "removal"
+  },
+  {
+   "term_id": 539,
+   "name": "медиаагрегаторы",
+   "target": "articles"
+  },
+  {
+   "term_id": 642,
+   "name": "медиация конфликта",
+   "target": "articles"
+  },
+  {
+   "term_id": 697,
+   "name": "международное право",
+   "target": "legal"
+  },
+  {
+   "term_id": 643,
+   "name": "метаданные изображений",
+   "target": "media"
+  },
+  {
+   "term_id": 360,
+   "name": "методы защиты от клеветы",
+   "target": "attacks"
+  },
+  {
+   "term_id": 125,
+   "name": "методы защиты репутации",
+   "target": "reputation"
+  },
+  {
+   "term_id": 495,
+   "name": "мобильная безопасность",
+   "target": "security"
+  },
+  {
+   "term_id": 514,
+   "name": "модерация контента",
+   "target": "messengers"
+  },
+  {
+   "term_id": 449,
+   "name": "мониторинг",
+   "target": "orm"
+  },
+  {
+   "term_id": 599,
+   "name": "мониторинг активности",
+   "target": "orm"
+  },
+  {
+   "term_id": 508,
+   "name": "мониторинг даркнета",
+   "target": "security"
+  },
+  {
+   "term_id": 840,
+   "name": "негатив в социальных сетях",
+   "target": "messengers"
+  },
+  {
+   "term_id": 75,
+   "name": "негативная информация",
+   "target": "reviews"
+  },
+  {
+   "term_id": 264,
+   "name": "негативная информация в сети",
+   "target": "reviews"
+  },
+  {
+   "term_id": 900,
+   "name": "негативная публикация",
+   "target": "reviews"
+  },
+  {
+   "term_id": 203,
+   "name": "негативные SEO-атаки",
+   "target": "reviews"
+  },
+  {
+   "term_id": 466,
+   "name": "негативные материалы",
+   "target": "reviews"
+  },
+  {
+   "term_id": 439,
+   "name": "негативные публикации",
+   "target": "reviews"
+  },
+  {
+   "term_id": 447,
+   "name": "негативный PR",
+   "target": "reviews"
+  },
+  {
+   "term_id": 907,
+   "name": "негативный контент",
+   "target": "reviews"
+  },
+  {
+   "term_id": 853,
+   "name": "недостоверная информация",
+   "target": "removal"
+  },
+  {
+   "term_id": 358,
+   "name": "нежелательные фото",
+   "target": "media"
+  },
+  {
+   "term_id": 863,
+   "name": "нова газета европа",
+   "target": "articles"
+  },
+  {
+   "term_id": 860,
+   "name": "новая газета",
+   "target": "articles"
+  },
+  {
+   "term_id": 783,
+   "name": "обработка ПДн после отзыва согласия",
+   "target": "consent"
+  },
+  {
+   "term_id": 66,
+   "name": "образец претензии защита чести и достоинства",
+   "target": "legal"
+  },
+  {
+   "term_id": 70,
+   "name": "образец претензии скачать",
+   "target": "legal"
+  },
+  {
+   "term_id": 645,
+   "name": "обратная индексация",
+   "target": "serp"
+  },
+  {
+   "term_id": 673,
+   "name": "обращение в РКН",
+   "target": "legal"
+  },
+  {
+   "term_id": 592,
+   "name": "обращение к администраторам Telegram-канала",
+   "target": "messengers"
+  },
+  {
+   "term_id": 410,
+   "name": "опровержение",
+   "target": "articles"
+  },
+  {
+   "term_id": 540,
+   "name": "опровержение информации",
+   "target": "articles"
+  },
+  {
+   "term_id": 814,
+   "name": "опровержение порочащей информации",
+   "target": "articles"
+  },
+  {
+   "term_id": 832,
+   "name": "опровержение порочащих сведений",
+   "target": "articles"
+  },
+  {
+   "term_id": 852,
+   "name": "опровержение сведений",
+   "target": "articles"
+  },
+  {
+   "term_id": 793,
+   "name": "опровержение сведений в сми",
+   "target": "articles"
+  },
+  {
+   "term_id": 782,
+   "name": "отзыв и прекращение обработки ПДн",
+   "target": "pd"
+  },
+  {
+   "term_id": 779,
+   "name": "отзыв на обработку персональных данных",
+   "target": "pd"
+  },
+  {
+   "term_id": 743,
+   "name": "отзыв на согласие на обработку персональных данных образец",
+   "target": "consent"
+  },
+  {
+   "term_id": 979,
+   "name": "отзыв о работодателе",
+   "target": "hr"
+  },
+  {
+   "term_id": 780,
+   "name": "отзыв обработки персональных данных",
+   "target": "pd"
+  },
+  {
+   "term_id": 781,
+   "name": "отзыв разрешения на обработку ПДн",
+   "target": "pd"
+  },
+  {
+   "term_id": 740,
+   "name": "отзыв разрешения на обработку персональных данных",
+   "target": "pd"
+  },
+  {
+   "term_id": 786,
+   "name": "отзыв согласия на обработку ПДн при увольнении",
+   "target": "consent"
+  },
+  {
+   "term_id": 738,
+   "name": "отзыв согласия на передачу ПДн третьим лицам",
+   "target": "consent"
+  },
+  {
+   "term_id": 951,
+   "name": "отзывы",
+   "target": "reviews"
+  },
+  {
+   "term_id": 785,
+   "name": "отказ от обработки персональных данных",
+   "target": "pd"
+  },
+  {
+   "term_id": 387,
+   "name": "оценка репутации",
+   "target": "reputation"
+  },
+  {
+   "term_id": 128,
+   "name": "очистить кэш",
+   "target": "serp"
+  },
+  {
+   "term_id": 429,
+   "name": "очистить поисковую выдачу",
+   "target": "serp"
+  },
+  {
+   "term_id": 275,
+   "name": "очистить репутацию",
+   "target": "reputation"
+  },
+  {
+   "term_id": 964,
+   "name": "очистка кэша",
+   "target": "serp"
+  },
+  {
+   "term_id": 594,
+   "name": "очистка кэша Telegram",
+   "target": "messengers"
+  },
+  {
+   "term_id": 681,
+   "name": "очистка поисковой выдачи",
+   "target": "serp"
+  },
+  {
+   "term_id": 651,
+   "name": "ошибки индексации",
+   "target": "serp"
+  },
+  {
+   "term_id": 639,
+   "name": "платформенные правила",
+   "target": "legal"
+  },
+  {
+   "term_id": 674,
+   "name": "порочащая информация",
+   "target": "removal"
+  },
+  {
+   "term_id": 709,
+   "name": "после удаления",
+   "target": "removal"
+  },
+  {
+   "term_id": 880,
+   "name": "права на забвение",
+   "target": "forgotten"
+  },
+  {
+   "term_id": 876,
+   "name": "права на контент",
+   "target": "legal"
+  },
+  {
+   "term_id": 703,
+   "name": "право на изображение",
+   "target": "media"
+  },
+  {
+   "term_id": 536,
+   "name": "правовая ответственность",
+   "target": "legal"
+  },
+  {
+   "term_id": 511,
+   "name": "правовое удаление",
+   "target": "legal"
+  },
+  {
+   "term_id": 424,
+   "name": "правовые аспекты",
+   "target": "legal"
+  },
+  {
+   "term_id": 395,
+   "name": "правовые возможности",
+   "target": "legal"
+  },
+  {
+   "term_id": 587,
+   "name": "правовые основания для удаления информации",
+   "target": "legal"
+  },
+  {
+   "term_id": 453,
+   "name": "правовые основы",
+   "target": "legal"
+  },
+  {
+   "term_id": 691,
+   "name": "правовые особенности",
+   "target": "legal"
+  },
+  {
+   "term_id": 107,
+   "name": "практические рекомендации по удалению комментариев",
+   "target": "reviews"
+  },
+  {
+   "term_id": 403,
+   "name": "претензия",
+   "target": "legal"
+  },
+  {
+   "term_id": 368,
+   "name": "приватность в интернете",
+   "target": "security"
+  },
+  {
+   "term_id": 413,
+   "name": "противодействие вымогательству",
+   "target": "attacks"
+  },
+  {
+   "term_id": 263,
+   "name": "психологическое влияние информации",
+   "target": "removal"
+  },
+  {
+   "term_id": 897,
+   "name": "публикация",
+   "target": "articles"
+  },
+  {
+   "term_id": 809,
+   "name": "публикация без согласия и удаление статей",
+   "target": "articles"
+  },
+  {
+   "term_id": 981,
+   "name": "работа с СМИ",
+   "target": "articles"
+  },
+  {
+   "term_id": 827,
+   "name": "размещение видео без согласия",
+   "target": "media"
+  },
+  {
+   "term_id": 866,
+   "name": "расследование bellingcat",
+   "target": "bellingcat"
+  },
+  {
+   "term_id": 547,
+   "name": "расчёт индексации",
+   "target": "serp"
+  },
+  {
+   "term_id": 452,
+   "name": "региональные СМИ",
+   "target": "articles"
+  },
+  {
+   "term_id": 192,
+   "name": "репутации при утечке данных",
+   "target": "security"
+  },
+  {
+   "term_id": 289,
+   "name": "репутационне риски",
+   "target": "reputation"
+  },
+  {
+   "term_id": 299,
+   "name": "репутационные атаки",
+   "target": "attacks"
+  },
+  {
+   "term_id": 927,
+   "name": "репутационные потери",
+   "target": "reputation"
+  },
+  {
+   "term_id": 89,
+   "name": "репутационные стратегии в образовании",
+   "target": "reputation"
+  },
+  {
+   "term_id": 463,
+   "name": "репутационный аудит",
+   "target": "reputation"
+  },
+  {
+   "term_id": 874,
+   "name": "репутационный ущерб",
+   "target": "reputation"
+  },
+  {
+   "term_id": 411,
+   "name": "репутационный шантаж",
+   "target": "attacks"
+  },
+  {
+   "term_id": 372,
+   "name": "репутация",
+   "target": "reputation"
+  },
+  {
+   "term_id": 976,
+   "name": "репутация бизнеса",
+   "target": "business"
+  },
+  {
+   "term_id": 279,
+   "name": "репутация в соц. сетях",
+   "target": "reputation"
+  },
+  {
+   "term_id": 177,
+   "name": "репутация в цифровой экономике",
+   "target": "reputation"
+  },
+  {
+   "term_id": 156,
+   "name": "репутация врача",
+   "target": "reputation"
+  },
+  {
+   "term_id": 294,
+   "name": "репутация и экология",
+   "target": "reputation"
+  },
+  {
+   "term_id": 117,
+   "name": "репутация компании",
+   "target": "business"
+  },
+  {
+   "term_id": 91,
+   "name": "репутация на tripadviser",
+   "target": "reputation"
+  },
+  {
+   "term_id": 214,
+   "name": "репутация на вайлдберис",
+   "target": "reputation"
+  },
+  {
+   "term_id": 215,
+   "name": "репутация на озон",
+   "target": "reputation"
+  },
+  {
+   "term_id": 226,
+   "name": "репутация стартапов",
+   "target": "reputation"
+  },
+  {
+   "term_id": 150,
+   "name": "ретракции статей",
+   "target": "articles"
+  },
+  {
+   "term_id": 905,
+   "name": "риа новости",
+   "target": "articles"
+  },
+  {
+   "term_id": 559,
+   "name": "риски бизнеса",
+   "target": "business"
+  },
+  {
+   "term_id": 290,
+   "name": "риски репутации",
+   "target": "reputation"
+  },
+  {
+   "term_id": 473,
+   "name": "российское законодательство",
+   "target": "legal"
+  },
+  {
+   "term_id": 574,
+   "name": "Росфинмониторинг",
+   "target": "legal"
+  },
+  {
+   "term_id": 248,
+   "name": "сведения о судимости",
+   "target": "legal"
+  },
+  {
+   "term_id": 543,
+   "name": "семейное право",
+   "target": "legal"
+  },
+  {
+   "term_id": 201,
+   "name": "сео-атаки",
+   "target": "attacks"
+  },
+  {
+   "term_id": 499,
+   "name": "скрипты удаления",
+   "target": "removal"
+  },
+  {
+   "term_id": 824,
+   "name": "слив интим фотографии",
+   "target": "media"
+  },
+  {
+   "term_id": 839,
+   "name": "слив интимных фото",
+   "target": "media"
+  },
+  {
+   "term_id": 968,
+   "name": "слили фото",
+   "target": "media"
+  },
+  {
+   "term_id": 816,
+   "name": "слитое фото vk",
+   "target": "media"
+  },
+  {
+   "term_id": 815,
+   "name": "слитые интим фотографии",
+   "target": "media"
+  },
+  {
+   "term_id": 351,
+   "name": "сми",
+   "target": "articles"
+  },
+  {
+   "term_id": 690,
+   "name": "социальные сети",
+   "target": "messengers"
+  },
+  {
+   "term_id": 973,
+   "name": "соцсети",
+   "target": "messengers"
+  },
+  {
+   "term_id": 280,
+   "name": "способы защиты репутации",
+   "target": "reputation"
+  },
+  {
+   "term_id": 105,
+   "name": "способы удаления комментариев",
+   "target": "reviews"
+  },
+  {
+   "term_id": 512,
+   "name": "справедливость Википедии",
+   "target": "articles"
+  },
+  {
+   "term_id": 137,
+   "name": "стереть личные данные",
+   "target": "pd"
+  },
+  {
+   "term_id": 862,
+   "name": "стереть упоминания",
+   "target": "removal"
+  },
+  {
+   "term_id": 124,
+   "name": "стратегии управления репутацией",
+   "target": "orm"
+  },
+  {
+   "term_id": 451,
+   "name": "Стратегия защиты бренда",
+   "target": "business"
+  },
+  {
+   "term_id": 513,
+   "name": "судебная защита",
+   "target": "legal"
+  },
+  {
+   "term_id": 481,
+   "name": "судебные дела",
+   "target": "legal"
+  },
+  {
+   "term_id": 939,
+   "name": "судебные разбирательства",
+   "target": "legal"
+  },
+  {
+   "term_id": 654,
+   "name": "судебный иск",
+   "target": "legal"
+  },
+  {
+   "term_id": 812,
+   "name": "требование об удалении персональных данных",
+   "target": "pd"
+  },
+  {
+   "term_id": 864,
+   "name": "убирание негатива",
+   "target": "reviews"
+  },
+  {
+   "term_id": 873,
+   "name": "убирание упоминания",
+   "target": "removal"
+  },
+  {
+   "term_id": 831,
+   "name": "убрать из поисковых систем",
+   "target": "serp"
+  },
+  {
+   "term_id": 803,
+   "name": "убрать информацию из интернета",
+   "target": "removal"
+  },
+  {
+   "term_id": 871,
+   "name": "убрать негатив",
+   "target": "reviews"
+  },
+  {
+   "term_id": 889,
+   "name": "убрать негатив газета ру",
+   "target": "reviews"
+  },
+  {
+   "term_id": 926,
+   "name": "убрать ссылку",
+   "target": "serp"
+  },
+  {
+   "term_id": 922,
+   "name": "убрать ссылку из google",
+   "target": "serp"
+  },
+  {
+   "term_id": 920,
+   "name": "убрать ссылку из яндекс",
+   "target": "serp"
+  },
+  {
+   "term_id": 650,
+   "name": "удаление URL",
+   "target": "removal"
+  },
+  {
+   "term_id": 251,
+   "name": "удаление аккаунта в вотсап",
+   "target": "self"
+  },
+  {
+   "term_id": 252,
+   "name": "удаление аккаунта в телеграмм",
+   "target": "self"
+  },
+  {
+   "term_id": 217,
+   "name": "удаление аккаунтов умерших",
+   "target": "self"
+  },
+  {
+   "term_id": 445,
+   "name": "Удаление аккаунтов-двойников",
+   "target": "self"
+  },
+  {
+   "term_id": 229,
+   "name": "удаление ботов",
+   "target": "attacks"
+  },
+  {
+   "term_id": 798,
+   "name": "удаление видео с YouTube-канала",
+   "target": "media"
+  },
+  {
+   "term_id": 789,
+   "name": "удаление и уничтожение ПДн",
+   "target": "pd"
+  },
+  {
+   "term_id": 787,
+   "name": "удаление и уничтожение персональных данных разница",
+   "target": "pd"
+  },
+  {
+   "term_id": 85,
+   "name": "удаление из bing",
+   "target": "removal"
+  },
+  {
+   "term_id": 175,
+   "name": "удаление из crm",
+   "target": "removal"
+  },
+  {
+   "term_id": 94,
+   "name": "удаление из e-mail",
+   "target": "removal"
+  },
+  {
+   "term_id": 892,
+   "name": "удаление из forbes",
+   "target": "articles"
+  },
+  {
+   "term_id": 345,
+   "name": "удаление из google",
+   "target": "serp"
+  },
+  {
+   "term_id": 189,
+   "name": "удаление из Wikipedia",
+   "target": "articles"
+  },
+  {
+   "term_id": 309,
+   "name": "удаление из аудиокниг",
+   "target": "removal"
+  },
+  {
+   "term_id": 80,
+   "name": "удаление из аудиоконтента",
+   "target": "removal"
+  },
+  {
+   "term_id": 209,
+   "name": "удаление из блогов",
+   "target": "removal"
+  },
+  {
+   "term_id": 259,
+   "name": "удаление из вики",
+   "target": "removal"
+  },
+  {
+   "term_id": 515,
+   "name": "удаление из википедии",
+   "target": "articles"
+  },
+  {
+   "term_id": 74,
+   "name": "удаление из выдачи",
+   "target": "serp"
+  },
+  {
+   "term_id": 268,
+   "name": "удаление из гугл",
+   "target": "serp"
+  },
+  {
+   "term_id": 204,
+   "name": "удаление из даркнета",
+   "target": "security"
+  },
+  {
+   "term_id": 632,
+   "name": "удаление из ЕГРЮЛ",
+   "target": "removal"
+  },
+  {
+   "term_id": 307,
+   "name": "удаление из ИИ",
+   "target": "removal"
+  },
+  {
+   "term_id": 77,
+   "name": "удаление из корпоративных сетей",
+   "target": "business"
+  },
+  {
+   "term_id": 148,
+   "name": "удаление из облачных хранилищ",
+   "target": "removal"
+  },
+  {
+   "term_id": 86,
+   "name": "удаление из поисковиков",
+   "target": "serp"
+  },
+  {
+   "term_id": 87,
+   "name": "Удаление из поисковой выдачи",
+   "target": "serp"
+  },
+  {
+   "term_id": 78,
+   "name": "удаление из сети",
+   "target": "removal"
+  },
+  {
+   "term_id": 313,
+   "name": "удаление из смарт контрактов",
+   "target": "removal"
+  },
+  {
+   "term_id": 288,
+   "name": "удаление из эдектронного документооборота",
+   "target": "removal"
+  },
+  {
+   "term_id": 118,
+   "name": "удаление из электронных СМИ",
+   "target": "articles"
+  },
+  {
+   "term_id": 851,
+   "name": "удаление из Яндекса",
+   "target": "serp"
+  },
+  {
+   "term_id": 414,
+   "name": "удаление интимных фото",
+   "target": "media"
+  },
+  {
+   "term_id": 98,
+   "name": "Удаление информации из CMS",
+   "target": "removal"
+  },
+  {
+   "term_id": 101,
+   "name": "удаление информации из Joomla",
+   "target": "removal"
+  },
+  {
+   "term_id": 590,
+   "name": "удаление информации из Telegram-канала",
+   "target": "messengers"
+  },
+  {
+   "term_id": 93,
+   "name": "удаление информации из архивов почты",
+   "target": "serp"
+  },
+  {
+   "term_id": 717,
+   "name": "удаление информации из интернета о себе",
+   "target": "self"
+  },
+  {
+   "term_id": 819,
+   "name": "удаление информации из Яндекса",
+   "target": "serp"
+  },
+  {
+   "term_id": 610,
+   "name": "Удаление информации о ДТП",
+   "target": "removal"
+  },
+  {
+   "term_id": 806,
+   "name": "Удаление информации с сайтов",
+   "target": "removal"
+  },
+  {
+   "term_id": 835,
+   "name": "удаление информации с сайтов и каналов",
+   "target": "removal"
+  },
+  {
+   "term_id": 106,
+   "name": "удаление комментариев на YouTube",
+   "target": "media"
+  },
+  {
+   "term_id": 340,
+   "name": "удаление компаромата",
+   "target": "removal"
+  },
+  {
+   "term_id": 99,
+   "name": "Удаление контента из WordPress",
+   "target": "removal"
+  },
+  {
+   "term_id": 625,
+   "name": "Удаление конфиденциальных документов",
+   "target": "security"
+  },
+  {
+   "term_id": 829,
+   "name": "удаление личной информации о себе",
+   "target": "self"
+  },
+  {
+   "term_id": 509,
+   "name": "удаление ложной информации",
+   "target": "removal"
+  },
+  {
+   "term_id": 633,
+   "name": "Удаление ложных сведений",
+   "target": "removal"
+  },
+  {
+   "term_id": 861,
+   "name": "удаление материалов",
+   "target": "removal"
+  },
+  {
+   "term_id": 81,
+   "name": "удаление негативной информации",
+   "target": "reviews"
+  },
+  {
+   "term_id": 110,
+   "name": "удаление негативных отзывов",
+   "target": "reviews"
+  },
+  {
+   "term_id": 722,
+   "name": "удаление негативных статей",
+   "target": "reviews"
+  },
+  {
+   "term_id": 875,
+   "name": "удаление новостей",
+   "target": "articles"
+  },
+  {
+   "term_id": 953,
+   "name": "удаление новости",
+   "target": "articles"
+  },
+  {
+   "term_id": 311,
+   "name": "удаление о голосовании",
+   "target": "removal"
+  },
+  {
+   "term_id": 283,
+   "name": "удаление отзывов о компании",
+   "target": "reviews"
+  },
+  {
+   "term_id": 120,
+   "name": "удаление отзывов с сайтов-агрегаторов",
+   "target": "reviews"
+  },
+  {
+   "term_id": 719,
+   "name": "удаление персональных данных из интернета",
+   "target": "pd"
+  },
+  {
+   "term_id": 617,
+   "name": "удаление персональных данных из сети",
+   "target": "pd"
+  },
+  {
+   "term_id": 836,
+   "name": "удаление персональных данных по запросу",
+   "target": "pd"
+  },
+  {
+   "term_id": 692,
+   "name": "удаление постов",
+   "target": "removal"
+  },
+  {
+   "term_id": 624,
+   "name": "удаление с торретов",
+   "target": "removal"
+  },
+  {
+   "term_id": 211,
+   "name": "удаление с форумов",
+   "target": "removal"
+  },
+  {
+   "term_id": 247,
+   "name": "удаление сведений о судимости",
+   "target": "legal"
+  },
+  {
+   "term_id": 102,
+   "name": "Удаление следов CMS",
+   "target": "removal"
+  },
+  {
+   "term_id": 661,
+   "name": "Удаление слитых переписок",
+   "target": "removal"
+  },
+  {
+   "term_id": 589,
+   "name": "удаление сообщений Telegram",
+   "target": "messengers"
+  },
+  {
+   "term_id": 586,
+   "name": "удаление сообщений вручную",
+   "target": "removal"
+  },
+  {
+   "term_id": 588,
+   "name": "удаление сообщений по дате",
+   "target": "removal"
+  },
+  {
+   "term_id": 741,
+   "name": "удаление ссылок из поиска",
+   "target": "serp"
+  },
+  {
+   "term_id": 274,
+   "name": "удаление уданных",
+   "target": "removal"
+  },
+  {
+   "term_id": 807,
+   "name": "удаление уничтожение персональных данных",
+   "target": "pd"
+  },
+  {
+   "term_id": 532,
+   "name": "удаление файлов из облака",
+   "target": "removal"
+  },
+  {
+   "term_id": 227,
+   "name": "удаление фейков",
+   "target": "attacks"
+  },
+  {
+   "term_id": 228,
+   "name": "удаление фейковых аккаунтов",
+   "target": "self"
+  },
+  {
+   "term_id": 762,
+   "name": "удаление фото из Google Фото",
+   "target": "media"
+  },
+  {
+   "term_id": 820,
+   "name": "удаление фото из гугл фото",
+   "target": "media"
+  },
+  {
+   "term_id": 952,
+   "name": "удаление черного pr",
+   "target": "attacks"
+  },
+  {
+   "term_id": 797,
+   "name": "удаление чужих видео с YouTube",
+   "target": "media"
+  },
+  {
+   "term_id": 753,
+   "name": "удаление чужого видео из ВКонтакте",
+   "target": "media"
+  },
+  {
+   "term_id": 298,
+   "name": "удаления информации",
+   "target": "removal"
+  },
+  {
+   "term_id": 219,
+   "name": "удаления страницы умершего",
+   "target": "removal"
+  },
+  {
+   "term_id": 315,
+   "name": "удалить dapps",
+   "target": "removal"
+  },
+  {
+   "term_id": 270,
+   "name": "удалить аккаунт",
+   "target": "self"
+  },
+  {
+   "term_id": 218,
+   "name": "удалить аккаунт мертвого",
+   "target": "self"
+  },
+  {
+   "term_id": 323,
+   "name": "удалить в VR",
+   "target": "removal"
+  },
+  {
+   "term_id": 940,
+   "name": "удалить видео",
+   "target": "media"
+  },
+  {
+   "term_id": 986,
+   "name": "удалить видео youtube",
+   "target": "media"
+  },
+  {
+   "term_id": 988,
+   "name": "удалить видео youtube быстро",
+   "target": "media"
+  },
+  {
+   "term_id": 941,
+   "name": "удалить видео без согласия",
+   "target": "media"
+  },
+  {
+   "term_id": 56,
+   "name": "удалить видео из интернета",
+   "target": "media"
+  },
+  {
+   "term_id": 966,
+   "name": "удалить все данные",
+   "target": "self"
+  },
+  {
+   "term_id": 732,
+   "name": "удалить все данные из интернета о себе",
+   "target": "self"
+  },
+  {
+   "term_id": 176,
+   "name": "удалить данные из crm",
+   "target": "self"
+  },
+  {
+   "term_id": 141,
+   "name": "удалить данные из гугл",
+   "target": "self"
+  },
+  {
+   "term_id": 296,
+   "name": "удалить данные из такси",
+   "target": "self"
+  },
+  {
+   "term_id": 736,
+   "name": "удалить данные яндекс",
+   "target": "self"
+  },
+  {
+   "term_id": 918,
+   "name": "удалить из google",
+   "target": "serp"
+  },
+  {
+   "term_id": 166,
+   "name": "Удалить из Signal",
+   "target": "removal"
+  },
+  {
+   "term_id": 164,
+   "name": "Удалить из Telegram",
+   "target": "messengers"
+  },
+  {
+   "term_id": 163,
+   "name": "Удалить из WhatsApp",
+   "target": "messengers"
+  },
+  {
+   "term_id": 212,
+   "name": "удалить из блога",
+   "target": "removal"
+  },
+  {
+   "term_id": 297,
+   "name": "удалить из городских сервисов",
+   "target": "removal"
+  },
+  {
+   "term_id": 205,
+   "name": "удалить из даркнета",
+   "target": "security"
+  },
+  {
+   "term_id": 152,
+   "name": "удалить из журнала",
+   "target": "removal"
+  },
+  {
+   "term_id": 183,
+   "name": "удалить из инстаграмм",
+   "target": "messengers"
+  },
+  {
+   "term_id": 145,
+   "name": "удалить из облака",
+   "target": "removal"
+  },
+  {
+   "term_id": 146,
+   "name": "удалить из обласных хранилищ",
+   "target": "removal"
+  },
+  {
+   "term_id": 147,
+   "name": "удалить из облачных сервисов",
+   "target": "removal"
+  },
+  {
+   "term_id": 308,
+   "name": "удалить из подкаста",
+   "target": "removal"
+  },
+  {
+   "term_id": 185,
+   "name": "удалить из подкастов",
+   "target": "removal"
+  },
+  {
+   "term_id": 928,
+   "name": "удалить из поиска",
+   "target": "serp"
+  },
+  {
+   "term_id": 917,
+   "name": "удалить из поиска google",
+   "target": "serp"
+  },
+  {
+   "term_id": 151,
+   "name": "удалить из публикаций",
+   "target": "articles"
+  },
+  {
+   "term_id": 180,
+   "name": "удалить из социальных сетей",
+   "target": "messengers"
+  },
+  {
+   "term_id": 184,
+   "name": "удалить из тикток",
+   "target": "messengers"
+  },
+  {
+   "term_id": 182,
+   "name": "удалить из фейсбук",
+   "target": "removal"
+  },
+  {
+   "term_id": 287,
+   "name": "удалить из ЭДО",
+   "target": "removal"
+  },
+  {
+   "term_id": 59,
+   "name": "удалить интимное видео",
+   "target": "media"
+  },
+  {
+   "term_id": 58,
+   "name": "удалить интимное фото",
+   "target": "media"
+  },
+  {
+   "term_id": 129,
+   "name": "удалить информацию из архива",
+   "target": "serp"
+  },
+  {
+   "term_id": 260,
+   "name": "удалить информацию из википедия",
+   "target": "articles"
+  },
+  {
+   "term_id": 808,
+   "name": "удалить информацию из гугл",
+   "target": "serp"
+  },
+  {
+   "term_id": 923,
+   "name": "удалить информацию из интернета",
+   "target": "removal"
+  },
+  {
+   "term_id": 801,
+   "name": "удалить информацию из поисковика яндекс",
+   "target": "serp"
+  },
+  {
+   "term_id": 955,
+   "name": "удалить клевету",
+   "target": "attacks"
+  },
+  {
+   "term_id": 956,
+   "name": "удалить клевету быстро",
+   "target": "attacks"
+  },
+  {
+   "term_id": 61,
+   "name": "удалить компромат самостоятельно",
+   "target": "kompromat"
+  },
+  {
+   "term_id": 127,
+   "name": "удалить кэш",
+   "target": "serp"
+  },
+  {
+   "term_id": 960,
+   "name": "удалить кэш страницы",
+   "target": "serp"
+  },
+  {
+   "term_id": 963,
+   "name": "удалить кэш страницы быстро",
+   "target": "serp"
+  },
+  {
+   "term_id": 135,
+   "name": "удалить личную информацию",
+   "target": "removal"
+  },
+  {
+   "term_id": 142,
+   "name": "удалить личную информацию из сети",
+   "target": "removal"
+  },
+  {
+   "term_id": 136,
+   "name": "удалить личные данные",
+   "target": "pd"
+  },
+  {
+   "term_id": 734,
+   "name": "удалить личные данные из интернета",
+   "target": "pd"
+  },
+  {
+   "term_id": 255,
+   "name": "удалить на госуслугах",
+   "target": "removal"
+  },
+  {
+   "term_id": 186,
+   "name": "удалить негатив",
+   "target": "reviews"
+  },
+  {
+   "term_id": 149,
+   "name": "удалить негативную информацю",
+   "target": "reviews"
+  },
+  {
+   "term_id": 393,
+   "name": "удалить негативные упоминания",
+   "target": "reviews"
+  },
+  {
+   "term_id": 187,
+   "name": "удалить негативные упоминания из аудио",
+   "target": "reviews"
+  },
+  {
+   "term_id": 946,
+   "name": "удалить негативный отзыв",
+   "target": "reviews"
+  },
+  {
+   "term_id": 932,
+   "name": "удалить номер телефона",
+   "target": "removal"
+  },
+  {
+   "term_id": 933,
+   "name": "удалить номер телефона быстро",
+   "target": "removal"
+  },
+  {
+   "term_id": 727,
+   "name": "удалить о себе информацию в интернете",
+   "target": "self"
+  },
+  {
+   "term_id": 328,
+   "name": "удалить отзыв",
+   "target": "reviews"
+  },
+  {
+   "term_id": 974,
+   "name": "удалить отзыв 2гис",
+   "target": "reviews"
+  },
+  {
+   "term_id": 281,
+   "name": "удалить отзыв hh",
+   "target": "hr"
+  },
+  {
+   "term_id": 945,
+   "name": "удалить отзыв о компании",
+   "target": "reviews"
+  },
+  {
+   "term_id": 243,
+   "name": "удалить отзывы карты",
+   "target": "reviews"
+  },
+  {
+   "term_id": 242,
+   "name": "удалить отзывы яндекс",
+   "target": "reviews"
+  },
+  {
+   "term_id": 271,
+   "name": "удалить профиль",
+   "target": "removal"
+  },
+  {
+   "term_id": 924,
+   "name": "удалить публикацию",
+   "target": "articles"
+  },
+  {
+   "term_id": 213,
+   "name": "удалить с форума",
+   "target": "removal"
+  },
+  {
+   "term_id": 165,
+   "name": "Удалить сообщения из Signal",
+   "target": "removal"
+  },
+  {
+   "term_id": 859,
+   "name": "удалить статью из интернета",
+   "target": "articles"
+  },
+  {
+   "term_id": 755,
+   "name": "удалить страницу из google",
+   "target": "serp"
+  },
+  {
+   "term_id": 55,
+   "name": "Удалить фото",
+   "target": "media"
+  },
+  {
+   "term_id": 971,
+   "name": "удалить фото вк",
+   "target": "media"
+  },
+  {
+   "term_id": 57,
+   "name": "удалить фото из интернета",
+   "target": "media"
+  },
+  {
+   "term_id": 800,
+   "name": "удалить фотографии из интернета",
+   "target": "media"
+  },
+  {
+   "term_id": 849,
+   "name": "украденные личные данные",
+   "target": "pd"
+  },
+  {
+   "term_id": 857,
+   "name": "улучшение репутации",
+   "target": "reputation"
+  },
+  {
+   "term_id": 794,
+   "name": "улучшение репутации в интернете",
+   "target": "orm"
+  },
+  {
+   "term_id": 788,
+   "name": "уничтожение персональных данных с 1 марта 2023",
+   "target": "pd"
+  },
+  {
+   "term_id": 88,
+   "name": "упарвление репутацией",
+   "target": "reputation"
+  },
+  {
+   "term_id": 92,
+   "name": "управление отзывами",
+   "target": "reviews"
+  },
+  {
+   "term_id": 153,
+   "name": "управление репутацией врачей",
+   "target": "orm"
+  },
+  {
+   "term_id": 821,
+   "name": "управление репутацией компании",
+   "target": "business"
+  },
+  {
+   "term_id": 825,
+   "name": "управление репутацией россия",
+   "target": "orm"
+  },
+  {
+   "term_id": 155,
+   "name": "управления репутацией врача",
+   "target": "orm"
+  },
+  {
+   "term_id": 154,
+   "name": "управления репутацией учреждений",
+   "target": "orm"
+  },
+  {
+   "term_id": 657,
+   "name": "ускоренная деиндексация",
+   "target": "serp"
+  },
+  {
+   "term_id": 763,
+   "name": "услуги по удалению данных",
+   "target": "self"
+  },
+  {
+   "term_id": 458,
+   "name": "устаревшая информация",
+   "target": "removal"
+  },
+  {
+   "term_id": 132,
+   "name": "ухудшение репутации",
+   "target": "reputation"
+  },
+  {
+   "term_id": 557,
+   "name": "федеральный закон 470-ФЗ",
+   "target": "legal"
+  },
+  {
+   "term_id": 538,
+   "name": "фейк-ньюс",
+   "target": "attacks"
+  },
+  {
+   "term_id": 653,
+   "name": "фейковые аккаунты",
+   "target": "self"
+  },
+  {
+   "term_id": 442,
+   "name": "фейковые профили",
+   "target": "attacks"
+  },
+  {
+   "term_id": 613,
+   "name": "фиктивные отзывы",
+   "target": "reviews"
+  },
+  {
+   "term_id": 711,
+   "name": "финансовая информация",
+   "target": "business"
+  },
+  {
+   "term_id": 572,
+   "name": "финансовый мониторинг",
+   "target": "business"
+  },
+  {
+   "term_id": 83,
+   "name": "формирование репутации",
+   "target": "reputation"
+  },
+  {
+   "term_id": 119,
+   "name": "формирование репутации в СМИ",
+   "target": "articles"
+  },
+  {
+   "term_id": 701,
+   "name": "фото с мероприятий",
+   "target": "media"
+  },
+  {
+   "term_id": 799,
+   "name": "фотографии выложены без согласия",
+   "target": "media"
+  },
+  {
+   "term_id": 416,
+   "name": "фотоместь",
+   "target": "media"
+  },
+  {
+   "term_id": 573,
+   "name": "Центробанк",
+   "target": "business"
+  },
+  {
+   "term_id": 502,
+   "name": "цифровая безопасность",
+   "target": "security"
+  },
+  {
+   "term_id": 390,
+   "name": "цифровое правосудие",
+   "target": "legal"
+  },
+  {
+   "term_id": 401,
+   "name": "частная информация",
+   "target": "removal"
+  },
+  {
+   "term_id": 620,
+   "name": "черные списки работодателей",
+   "target": "hr"
+  },
+  {
+   "term_id": 567,
+   "name": "чёрный список банков",
+   "target": "business"
+  },
+  {
+   "term_id": 51,
+   "name": "Чистка компромата",
+   "target": "kompromat"
+  },
+  {
+   "term_id": 64,
+   "name": "что такое компромат",
+   "target": "kompromat"
+  },
+  {
+   "term_id": 969,
+   "name": "шантаж",
+   "target": "attacks"
+  },
+  {
+   "term_id": 506,
+   "name": "шантаж и вымогательство",
+   "target": "attacks"
+  },
+  {
+   "term_id": 585,
+   "name": "экстремистские материалы в Telegram",
+   "target": "messengers"
+  },
+  {
+   "term_id": 194,
+   "name": "Этические аспекты удаления информации",
+   "target": "removal"
+  },
+  {
+   "term_id": 378,
+   "name": "юридичесакие основания",
+   "target": "legal"
+  },
+  {
+   "term_id": 431,
+   "name": "юридическая грамотность",
+   "target": "legal"
+  },
+  {
+   "term_id": 598,
+   "name": "юридическая ответственность",
+   "target": "legal"
+  },
+  {
+   "term_id": 409,
+   "name": "юридическая практика",
+   "target": "legal"
+  },
+  {
+   "term_id": 868,
+   "name": "юридические риски",
+   "target": "legal"
+  },
+  {
+   "term_id": 342,
+   "name": "юридические способы",
+   "target": "legal"
+  },
+  {
+   "term_id": 980,
+   "name": "юридические шаги",
+   "target": "legal"
+  },
+  {
+   "term_id": 581,
+   "name": "Яндекс",
+   "target": "serp"
+  },
+  {
+   "term_id": 908,
+   "name": "яндекс дзен",
+   "target": "serp"
+  },
+  {
+   "term_id": 947,
+   "name": "яндекс карты",
+   "target": "reviews"
+  },
+  {
+   "term_id": 541,
+   "name": "яндекс новости",
+   "target": "articles"
+  },
+  {
+   "term_id": 658,
+   "name": "Яндекс.Вебмастер",
+   "target": "serp"
+  },
+  {
+   "term_id": 646,
+   "name": "Яндекс.Картинок",
+   "target": "serp"
+  }
+ ],
+ "delete": [
+  {
+   "term_id": 330,
+   "name": "3Д печать"
+  },
+  {
+   "term_id": 527,
+   "name": "DNS-настройки"
+  },
+  {
+   "term_id": 582,
+   "name": "HTML"
+  },
+  {
+   "term_id": 525,
+   "name": "TXT-запись"
+  },
+  {
+   "term_id": 497,
+   "name": "автоматизация"
+  },
+  {
+   "term_id": 647,
+   "name": "агрегаторы данных"
+  },
+  {
+   "term_id": 436,
+   "name": "администрация сайтов"
+  },
+  {
+   "term_id": 438,
+   "name": "Администрирование сайтов"
+  },
+  {
+   "term_id": 460,
+   "name": "актуализация"
+  },
+  {
+   "term_id": 116,
+   "name": "алгоритмическая прозрачность ИИ"
+  },
+  {
+   "term_id": 984,
+   "name": "анализ логов"
+  },
+  {
+   "term_id": 465,
+   "name": "анализ рисков"
+  },
+  {
+   "term_id": 967,
+   "name": "анонимизация профилей"
+  },
+  {
+   "term_id": 665,
+   "name": "анонимные платформы"
+  },
+  {
+   "term_id": 551,
+   "name": "АПК РФ"
+  },
+  {
+   "term_id": 455,
+   "name": "астротурфинг"
+  },
+  {
+   "term_id": 597,
+   "name": "аудит доступа"
+  },
+  {
+   "term_id": 384,
+   "name": "беспилотный транспорт"
+  },
+  {
+   "term_id": 408,
+   "name": "блоги"
+  },
+  {
+   "term_id": 310,
+   "name": "блокчейн"
+  },
+  {
+   "term_id": 535,
+   "name": "блокчейн технологии"
+  },
+  {
+   "term_id": 417,
+   "name": "бывших"
+  },
+  {
+   "term_id": 959,
+   "name": "вебмастеры"
+  },
+  {
+   "term_id": 903,
+   "name": "ведомости"
+  },
+  {
+   "term_id": 406,
+   "name": "вечное хранение"
+  },
+  {
+   "term_id": 435,
+   "name": "взаимодействие"
+  },
+  {
+   "term_id": 668,
+   "name": "взаимодействие с редакцией"
+  },
+  {
+   "term_id": 565,
+   "name": "внутренняя проверка"
+  },
+  {
+   "term_id": 601,
+   "name": "врачебная тайна"
+  },
+  {
+   "term_id": 837,
+   "name": "выкладывать в интернет без согласия"
+  },
+  {
+   "term_id": 607,
+   "name": "ГИБДД"
+  },
+  {
+   "term_id": 545,
+   "name": "ГПК РФ"
+  },
+  {
+   "term_id": 97,
+   "name": "данные в облаке"
+  },
+  {
+   "term_id": 291,
+   "name": "данные при 5 g"
+  },
+  {
+   "term_id": 426,
+   "name": "демонетизация"
+  },
+  {
+   "term_id": 246,
+   "name": "дети в интернете"
+  },
+  {
+   "term_id": 614,
+   "name": "дети в сети"
+  },
+  {
+   "term_id": 420,
+   "name": "добросовестное использование"
+  },
+  {
+   "term_id": 667,
+   "name": "доказательная база"
+  },
+  {
+   "term_id": 970,
+   "name": "доказательства"
+  },
+  {
+   "term_id": 402,
+   "name": "доксинг"
+  },
+  {
+   "term_id": 694,
+   "name": "доступные стратегии"
+  },
+  {
+   "term_id": 672,
+   "name": "дубли страниц"
+  },
+  {
+   "term_id": 882,
+   "name": "живой журнал"
+  },
+  {
+   "term_id": 696,
+   "name": "зарубежные сайты"
+  },
+  {
+   "term_id": 412,
+   "name": "защита"
+  },
+  {
+   "term_id": 256,
+   "name": "защита бинеса"
+  },
+  {
+   "term_id": 462,
+   "name": "защита в сети"
+  },
+  {
+   "term_id": 444,
+   "name": "защита идентичности"
+  },
+  {
+   "term_id": 230,
+   "name": "защита кофиденциальных данных"
+  },
+  {
+   "term_id": 67,
+   "name": "защита чести и достоинства"
+  },
+  {
+   "term_id": 244,
+   "name": "защитить детей в интернете"
+  },
+  {
+   "term_id": 652,
+   "name": "идентификация личности"
+  },
+  {
+   "term_id": 896,
+   "name": "известия"
+  },
+  {
+   "term_id": 554,
+   "name": "ИИ-сервисы"
+  },
+  {
+   "term_id": 400,
+   "name": "инструменты контроля"
+  },
+  {
+   "term_id": 546,
+   "name": "инфляция"
+  },
+  {
+   "term_id": 548,
+   "name": "исполнительный лист"
+  },
+  {
+   "term_id": 385,
+   "name": "использование беспилотного транспорта"
+  },
+  {
+   "term_id": 631,
+   "name": "исправление ошибок"
+  },
+  {
+   "term_id": 552,
+   "name": "КАС РФ"
+  },
+  {
+   "term_id": 286,
+   "name": "квантовые технологии"
+  },
+  {
+   "term_id": 604,
+   "name": "клоны сайтов"
+  },
+  {
+   "term_id": 942,
+   "name": "компенсация"
+  },
+  {
+   "term_id": 937,
+   "name": "компенсация морального вреда"
+  },
+  {
+   "term_id": 695,
+   "name": "компрометирующие материалы"
+  },
+  {
+   "term_id": 258,
+   "name": "конкурентная разведка"
+  },
+  {
+   "term_id": 611,
+   "name": "конкурентные войны"
+  },
+  {
+   "term_id": 371,
+   "name": "конкуренты"
+  },
+  {
+   "term_id": 503,
+   "name": "контроль данных"
+  },
+  {
+   "term_id": 560,
+   "name": "легализация доходов"
+  },
+  {
+   "term_id": 542,
+   "name": "личная жизнь"
+  },
+  {
+   "term_id": 710,
+   "name": "ложные сведения"
+  },
+  {
+   "term_id": 454,
+   "name": "локальная пресса"
+  },
+  {
+   "term_id": 612,
+   "name": "маркетплейсы"
+  },
+  {
+   "term_id": 555,
+   "name": "машинное обучение"
+  },
+  {
+   "term_id": 472,
+   "name": "медицинские данные"
+  },
+  {
+   "term_id": 529,
+   "name": "мета-теги"
+  },
+  {
+   "term_id": 583,
+   "name": "метатег"
+  },
+  {
+   "term_id": 464,
+   "name": "методология"
+  },
+  {
+   "term_id": 487,
+   "name": "микротранзакции"
+  },
+  {
+   "term_id": 386,
+   "name": "минимизация рисков"
+  },
+  {
+   "term_id": 898,
+   "name": "московский комсомолец"
+  },
+  {
+   "term_id": 983,
+   "name": "мусорный трафик"
+  },
+  {
+   "term_id": 629,
+   "name": "налоговая отчетность"
+  },
+  {
+   "term_id": 477,
+   "name": "несовершеннолетние"
+  },
+  {
+   "term_id": 530,
+   "name": "облачные хранилища"
+  },
+  {
+   "term_id": 491,
+   "name": "обновление контактов"
+  },
+  {
+   "term_id": 563,
+   "name": "оспаривание решений"
+  },
+  {
+   "term_id": 556,
+   "name": "отказ в обслуживании"
+  },
+  {
+   "term_id": 702,
+   "name": "отсутствие согласия"
+  },
+  {
+   "term_id": 985,
+   "name": "очистка канала"
+  },
+  {
+   "term_id": 621,
+   "name": "пиринговые сети"
+  },
+  {
+   "term_id": 576,
+   "name": "площадки объявлений"
+  },
+  {
+   "term_id": 561,
+   "name": "подозрительные операции"
+  },
+  {
+   "term_id": 501,
+   "name": "политические взгляды"
+  },
+  {
+   "term_id": 500,
+   "name": "политические убеждения"
+  },
+  {
+   "term_id": 708,
+   "name": "положительный след"
+  },
+  {
+   "term_id": 484,
+   "name": "пользовательские скрипты"
+  },
+  {
+   "term_id": 377,
+   "name": "порочащие сведения"
+  },
+  {
+   "term_id": 684,
+   "name": "поэтапная стратегия"
+  },
+  {
+   "term_id": 365,
+   "name": "практика применения"
+  },
+  {
+   "term_id": 689,
+   "name": "практические советы"
+  },
+  {
+   "term_id": 890,
+   "name": "преступная россия"
+  },
+  {
+   "term_id": 549,
+   "name": "присуждённые суммы"
+  },
+  {
+   "term_id": 568,
+   "name": "проверка контрагентов"
+  },
+  {
+   "term_id": 122,
+   "name": "прозрачность транзакций"
+  },
+  {
+   "term_id": 457,
+   "name": "противодействие астротрфингу"
+  },
+  {
+   "term_id": 440,
+   "name": "публичные лица"
+  },
+  {
+   "term_id": 475,
+   "name": "публичные мероприятия"
+  },
+  {
+   "term_id": 954,
+   "name": "работа с редакцией"
+  },
+  {
+   "term_id": 804,
+   "name": "размещение данных в интернете без согласия"
+  },
+  {
+   "term_id": 537,
+   "name": "распределённые хранилища"
+  },
+  {
+   "term_id": 569,
+   "name": "расчётный счёт"
+  },
+  {
+   "term_id": 609,
+   "name": "реабилитация водителя"
+  },
+  {
+   "term_id": 534,
+   "name": "резервное копирование"
+  },
+  {
+   "term_id": 225,
+   "name": "риски для стартапов"
+  },
+  {
+   "term_id": 157,
+   "name": "риски при использовании ИИ"
+  },
+  {
+   "term_id": 606,
+   "name": "сайт-копия"
+  },
+  {
+   "term_id": 469,
+   "name": "сайты-отзовики"
+  },
+  {
+   "term_id": 687,
+   "name": "свежие примеры"
+  },
+  {
+   "term_id": 627,
+   "name": "серверная конфигурация"
+  },
+  {
+   "term_id": 392,
+   "name": "система умных городов"
+  },
+  {
+   "term_id": 595,
+   "name": "системы DLP"
+  },
+  {
+   "term_id": 322,
+   "name": "системы телемедицины"
+  },
+  {
+   "term_id": 336,
+   "name": "системы умного дома"
+  },
+  {
+   "term_id": 518,
+   "name": "сканирование сайта"
+  },
+  {
+   "term_id": 704,
+   "name": "слитые переписки"
+  },
+  {
+   "term_id": 596,
+   "name": "соглашение о неразглашении (NDA)"
+  },
+  {
+   "term_id": 404,
+   "name": "составление документов"
+  },
+  {
+   "term_id": 935,
+   "name": "спам-звонки"
+  },
+  {
+   "term_id": 383,
+   "name": "специфика работы"
+  },
+  {
+   "term_id": 396,
+   "name": "срок давности"
+  },
+  {
+   "term_id": 314,
+   "name": "стереть данные в смарт контракте"
+  },
+  {
+   "term_id": 312,
+   "name": "стереть данные о голосовании"
+  },
+  {
+   "term_id": 425,
+   "name": "страйки"
+  },
+  {
+   "term_id": 519,
+   "name": "страницы-дубли"
+  },
+  {
+   "term_id": 446,
+   "name": "стратегия"
+  },
+  {
+   "term_id": 608,
+   "name": "страховые случаи"
+  },
+  {
+   "term_id": 388,
+   "name": "сфера цифровых валют"
+  },
+  {
+   "term_id": 906,
+   "name": "тасс"
+  },
+  {
+   "term_id": 602,
+   "name": "телемедицина"
+  },
+  {
+   "term_id": 678,
+   "name": "техническая оптимизация"
+  },
+  {
+   "term_id": 382,
+   "name": "технические аспекты"
+  },
+  {
+   "term_id": 671,
+   "name": "технический аудит"
+  },
+  {
+   "term_id": 685,
+   "name": "трансграничная передача"
+  },
+  {
+   "term_id": 663,
+   "name": "трансграничные споры"
+  },
+  {
+   "term_id": 461,
+   "name": "троллинг"
+  },
+  {
+   "term_id": 468,
+   "name": "трудовые конфликты"
+  },
+  {
+   "term_id": 181,
+   "name": "удление из сц сетей"
+  },
+  {
+   "term_id": 169,
+   "name": "Умные дома"
+  },
+  {
+   "term_id": 173,
+   "name": "умные устройства"
+  },
+  {
+   "term_id": 391,
+   "name": "умный город"
+  },
+  {
+   "term_id": 374,
+   "name": "управление кризисами"
+  },
+  {
+   "term_id": 680,
+   "name": "устаревшие данные"
+  },
+  {
+   "term_id": 191,
+   "name": "утека данных"
+  },
+  {
+   "term_id": 407,
+   "name": "форумы"
+  },
+  {
+   "term_id": 179,
+   "name": "цифровая трасформация"
+  },
+  {
+   "term_id": 335,
+   "name": "цифровое завещание"
+  },
+  {
+   "term_id": 334,
+   "name": "цифровое наследие"
+  },
+  {
+   "term_id": 272,
+   "name": "цифровое неравенство"
+  },
+  {
+   "term_id": 389,
+   "name": "цифровые валюты"
+  },
+  {
+   "term_id": 326,
+   "name": "цифровые двойники"
+  },
+  {
+   "term_id": 293,
+   "name": "экологическая ответсвенность"
+  },
+  {
+   "term_id": 331,
+   "name": "экономика совместного потребления"
+  },
+  {
+   "term_id": 603,
+   "name": "электронные карты"
+  },
+  {
+   "term_id": 115,
+   "name": "этика искусственного интеллекта"
+  },
+  {
+   "term_id": 319,
+   "name": "этика нейроинтерфейсов"
+  },
+  {
+   "term_id": 362,
+   "name": "юредическая защита"
+  },
+  {
+   "term_id": 904,
+   "name": "юриспруденция"
+  },
+  {
+   "term_id": 10,
+   "name": "autumn"
+  },
+  {
+   "term_id": 1021,
+   "name": "B2B"
+  },
+  {
+   "term_id": 11,
+   "name": "bike"
+  },
+  {
+   "term_id": 12,
+   "name": "china"
+  },
+  {
+   "term_id": 13,
+   "name": "city"
+  },
+  {
+   "term_id": 14,
+   "name": "dead sea"
+  },
+  {
+   "term_id": 15,
+   "name": "desert"
+  },
+  {
+   "term_id": 16,
+   "name": "elements"
+  },
+  {
+   "term_id": 17,
+   "name": "facebook"
+  },
+  {
+   "term_id": 18,
+   "name": "forest"
+  },
+  {
+   "term_id": 19,
+   "name": "gallery"
+  },
+  {
+   "term_id": 616,
+   "name": "GDPR-K"
+  },
+  {
+   "term_id": 20,
+   "name": "italy"
+  },
+  {
+   "term_id": 21,
+   "name": "kuala lumpur"
+  },
+  {
+   "term_id": 22,
+   "name": "landscapes"
+  },
+  {
+   "term_id": 23,
+   "name": "lorem"
+  },
+  {
+   "term_id": 24,
+   "name": "malaysia"
+  },
+  {
+   "term_id": 25,
+   "name": "mountains"
+  },
+  {
+   "term_id": 26,
+   "name": "nature"
+  },
+  {
+   "term_id": 27,
+   "name": "paradise"
+  },
+  {
+   "term_id": 28,
+   "name": "renne"
+  },
+  {
+   "term_id": 29,
+   "name": "road"
+  },
+  {
+   "term_id": 30,
+   "name": "sample"
+  },
+  {
+   "term_id": 996,
+   "name": "SEO-статья"
+  },
+  {
+   "term_id": 31,
+   "name": "twitter"
+  },
+  {
+   "term_id": 32,
+   "name": "venice"
+  },
+  {
+   "term_id": 232,
+   "name": "vjybnjhbyu htgenfwbb"
+  },
+  {
+   "term_id": 1037,
+   "name": "анкорная ссылка"
+  },
+  {
+   "term_id": 1042,
+   "name": "арбитражный суд"
+  },
+  {
+   "term_id": 637,
+   "name": "базы МВД"
+  },
+  {
+   "term_id": 1007,
+   "name": "банк подал в суд"
+  },
+  {
+   "term_id": 1027,
+   "name": "банк россии"
+  },
+  {
+   "term_id": 1029,
+   "name": "банкротство граждан"
+  },
+  {
+   "term_id": 350,
+   "name": "брать статью"
+  },
+  {
+   "term_id": 1015,
+   "name": "бриф"
+  },
+  {
+   "term_id": 1041,
+   "name": "бриф для статьи"
+  },
+  {
+   "term_id": 1001,
+   "name": "взыскание долга"
+  },
+  {
+   "term_id": 1032,
+   "name": "возврат процентов"
+  },
+  {
+   "term_id": 1030,
+   "name": "возврат товара"
+  },
+  {
+   "term_id": 100,
+   "name": "даление информации из Joomla"
+  },
+  {
+   "term_id": 68,
+   "name": "деловая репутацию"
+  },
+  {
+   "term_id": 1003,
+   "name": "договор"
+  },
+  {
+   "term_id": 1025,
+   "name": "жалоба на банк"
+  },
+  {
+   "term_id": 847,
+   "name": "заблокировать видео"
+  },
+  {
+   "term_id": 1008,
+   "name": "защита должников"
+  },
+  {
+   "term_id": 262,
+   "name": "защита от буллинга"
+  },
+  {
+   "term_id": 999,
+   "name": "защита прав заемщика"
+  },
+  {
+   "term_id": 1010,
+   "name": "защита прав потребителей"
+  },
+  {
+   "term_id": 171,
+   "name": "защита репутации IoT-устройства"
+  },
+  {
+   "term_id": 167,
+   "name": "защита репутации и IoT-устройства"
+  },
+  {
+   "term_id": 675,
+   "name": "защита чести"
+  },
+  {
+   "term_id": 284,
+   "name": "защитить данные"
+  },
+  {
+   "term_id": 160,
+   "name": "искусственный интелект для бизнеса"
+  },
+  {
+   "term_id": 285,
+   "name": "квантовые компьютеры"
+  },
+  {
+   "term_id": 1016,
+   "name": "ключевые фразы"
+  },
+  {
+   "term_id": 1043,
+   "name": "коллекторы"
+  },
+  {
+   "term_id": 848,
+   "name": "компромат"
+  },
+  {
+   "term_id": 1028,
+   "name": "кредитные долги"
+  },
+  {
+   "term_id": 1009,
+   "name": "кредитные споры"
+  },
+  {
+   "term_id": 993,
+   "name": "кредитный договор"
+  },
+  {
+   "term_id": 992,
+   "name": "навязанная страховка"
+  },
+  {
+   "term_id": 1011,
+   "name": "навязанные услуги"
+  },
+  {
+   "term_id": 1006,
+   "name": "ответственность"
+  },
+  {
+   "term_id": 1039,
+   "name": "ошибки при защите прав"
+  },
+  {
+   "term_id": 1038,
+   "name": "помощь юриста"
+  },
+  {
+   "term_id": 376,
+   "name": "порочащие сведенья"
+  },
+  {
+   "term_id": 991,
+   "name": "потребительский кредит"
+  },
+  {
+   "term_id": 1014,
+   "name": "права должника"
+  },
+  {
+   "term_id": 1034,
+   "name": "права потребителей"
+  },
+  {
+   "term_id": 1033,
+   "name": "права потребителя"
+  },
+  {
+   "term_id": 265,
+   "name": "право на забвении"
+  },
+  {
+   "term_id": 1012,
+   "name": "претензия в банк"
+  },
+  {
+   "term_id": 1031,
+   "name": "расторжение договора"
+  },
+  {
+   "term_id": 635,
+   "name": "реабилитация"
+  },
+  {
+   "term_id": 90,
+   "name": "репутации на tripadviser"
+  },
+  {
+   "term_id": 277,
+   "name": "репутация в соц.сетях"
+  },
+  {
+   "term_id": 1004,
+   "name": "риски"
+  },
+  {
+   "term_id": 1022,
+   "name": "семейные споры"
+  },
+  {
+   "term_id": 1018,
+   "name": "спор с банком"
+  },
+  {
+   "term_id": 1000,
+   "name": "споры с банками"
+  },
+  {
+   "term_id": 990,
+   "name": "споры с банком"
+  },
+  {
+   "term_id": 1020,
+   "name": "споры с застройщиком"
+  },
+  {
+   "term_id": 240,
+   "name": "стереть отзывы"
+  },
+  {
+   "term_id": 1023,
+   "name": "структура статьи"
+  },
+  {
+   "term_id": 846,
+   "name": "суд"
+  },
+  {
+   "term_id": 1002,
+   "name": "судебный приказ"
+  },
+  {
+   "term_id": 1013,
+   "name": "судебный спор"
+  },
+  {
+   "term_id": 636,
+   "name": "судимость"
+  },
+  {
+   "term_id": 995,
+   "name": "техническое задание"
+  },
+  {
+   "term_id": 241,
+   "name": "убрать отзывы"
+  },
+  {
+   "term_id": 72,
+   "name": "удаление из архивов"
+  },
+  {
+   "term_id": 276,
+   "name": "удаление из социальных сетей"
+  },
+  {
+   "term_id": 306,
+   "name": "удаление изз ИИ"
+  },
+  {
+   "term_id": 103,
+   "name": "удаление коментариев"
+  },
+  {
+   "term_id": 223,
+   "name": "удаление неактуальных данных"
+  },
+  {
+   "term_id": 239,
+   "name": "удаление негатива из"
+  },
+  {
+   "term_id": 210,
+   "name": "удаление с орумов"
+  },
+  {
+   "term_id": 1024,
+   "name": "узкая тема"
+  },
+  {
+   "term_id": 168,
+   "name": "Узнайте"
+  },
+  {
+   "term_id": 575,
+   "name": "фейковые оценки"
+  },
+  {
+   "term_id": 1026,
+   "name": "финансовый уполномоченный"
+  },
+  {
+   "term_id": 1017,
+   "name": "экспертная статья"
+  },
+  {
+   "term_id": 1005,
+   "name": "юридическая проверка"
+  },
+  {
+   "term_id": 1036,
+   "name": "юридическая статья"
+  },
+  {
+   "term_id": 997,
+   "name": "юридический блог"
+  },
+  {
+   "term_id": 1040,
+   "name": "юридический контент"
+  },
+  {
+   "term_id": 845,
+   "name": "юрист"
+  },
+  {
+   "term_id": 1035,
+   "name": "юрист по банковским спорам"
+  },
+  {
+   "term_id": 1019,
+   "name": "юрист по спорам"
+  },
+  {
+   "term_id": 998,
+   "name": "юрист по спорам с банками"
+  },
+  {
+   "term_id": 994,
+   "name": "юрист по спорам с банком"
+  }
+ ],
+ "redirects": {
+  "удаление-информации": "udalenie-informaczii",
+  "udalenie-stati": "udalenie-statej",
+  "udalit-dannye": "udalit-dannye-o-sebe",
+  "удаление-компромата": "udalenie-kompromata",
+  "udalenie-personalnyh-dannyh": "personalnye-dannye",
+  "udalit-informacziyu": "udalenie-informaczii",
+  "udalenie-informaczii-iz-interneta": "udalenie-informaczii",
+  "bez-suda": "yuridicheskaya-zashhita",
+  "zapros-na-udalenie-personalnyh-dannyh-udalenie-personalnyh-dannyh-udalenie-informaczii-iz-interneta-uslugi": "personalnye-dannye",
+  "zashhita-personalnyh-dannyh": "personalnye-dannye",
+  "zashhitit-reputacziyu": "zashhita-reputaczii",
+  "kak-udalit-otzyv": "udalenie-otzyvov",
+  "reputaczionnye-riski": "zashhita-reputaczii",
+  "udalenie-ssylok": "deindeksacziya",
+  "unichtozhenie-personalnyh-dannyh": "personalnye-dannye",
+  "utechka-dannyh": "informaczionnaya-bezopasnost",
+  "yuridicheskaya-pomoshh": "yuridicheskaya-zashhita",
+  "robots-txt": "deindeksacziya",
+  "zashhita-dannyh": "informaczionnaya-bezopasnost",
+  "zayavlenie-v-yandeks": "deindeksacziya",
+  "zayavlenie-na-otzyv-personalnyh-dannyh": "otzyv-soglasiya-na-obrabotku-personalnyh-dannyh",
+  "kak-udalit-statyu-v-telegraf": "udalenie-statej",
+  "lichnye-dannye": "personalnye-dannye",
+  "negativ": "udalenie-otzyvov",
+  "negativnye-otzyvy": "udalenie-otzyvov",
+  "negativnyj-otzyv": "udalenie-otzyvov",
+  "удаление-статей": "udalenie-statej",
+  "udalit-vse-dannye-o-sebe-iz-interneta": "udalit-dannye-o-sebe",
+  "удалить-компромат": "udalenie-kompromata",
+  "udalit-novost": "udalenie-statej",
+  "serm": "upravlenie-reputacziej",
+  "vylozhil-video-bez-soglasiya": "foto-i-video-bez-soglasiya",
+  "gazeta-ru-udalit-statyu": "udalenie-statej",
+  "где-публикуют-компромат": "udalenie-kompromata",
+  "zashhita-delovoj-reputaczii": "delovaya-reputacziya",
+  "zashhita-imidzha": "upravlenie-reputacziej",
+  "indeksacziya": "deindeksacziya",
+  "kak-ubrat-sajt-iz-poiska-yandeks": "deindeksacziya",
+  "kleveta": "informaczionnye-ataki",
+  "mozhno-li-vylozhit-foto-bez-soglasiya": "foto-i-video-bez-soglasiya",
+  "pravovaya-zashhita": "yuridicheskaya-zashhita",
+  "pravovye-mehanizmy": "yuridicheskaya-zashhita",
+  "privatnost": "informaczionnaya-bezopasnost",
+  "reputaczionnyj-menedzhment": "upravlenie-reputacziej",
+  "sudebnaya-praktika": "yuridicheskaya-zashhita",
+  "ubrat-statyu": "udalenie-statej",
+  "udalenie-dannyh-iz-interneta": "udalit-dannye-o-sebe",
+  "udalenie-informaczii-iz-poiskovikov": "deindeksacziya",
+  "udalenie-negativa": "udalenie-otzyvov",
+  "udalenie-publikaczij": "udalenie-statej",
+  "udalit-vse-dannye-o-sebe": "udalit-dannye-o-sebe",
+  "udalit-dannye-o-sebe-v-internete": "udalit-dannye-o-sebe",
+  "udalit-informacziyu-o-sebe": "udalit-dannye-o-sebe",
+  "udalit-personalnye-dannye": "personalnye-dannye",
+  "udalit-ssylku": "deindeksacziya",
+  "удалить-статью": "udalenie-statej",
+  "api-google": "deindeksacziya",
+  "big-data-zashhita-dannyh": "informaczionnaya-bezopasnost",
+  "gdpr": "personalnye-dannye",
+  "seo": "deindeksacziya",
+  "seo-ataka": "informaczionnye-ataki",
+  "telegram": "messendzhery",
+  "avtorskie-prava": "yuridicheskaya-zashhita",
+  "avtorskoe-pravo": "yuridicheskaya-zashhita",
+  "antiotmyvochnoe-zakonodatelstvo": "yuridicheskaya-zashhita",
+  "biznes-onlajn-udalit-statyu": "udalenie-statej",
+  "borba-s-fejkami": "informaczionnye-ataki",
+  "byvshie-sotrudniki": "hr-reputacziya",
+  "vosstanovlenie-reputaczii": "zashhita-reputaczii",
+  "vylozhenie-video-bez-soglasiya": "foto-i-video-bez-soglasiya",
+  "vylozheny-fotografii-bez-soglasiya": "foto-i-video-bez-soglasiya",
+  "vylozhili-fotografiyu-v-internet-bez-soglasiya": "foto-i-video-bez-soglasiya",
+  "gosudarstvennye-reestry": "yuridicheskaya-zashhita",
+  "dosudebnaya-pretenziya": "yuridicheskaya-zashhita",
+  "dosudebnoe-uregulirovanie": "yuridicheskaya-zashhita",
+  "evropejskie-servery": "informaczionnaya-bezopasnost",
+  "zashhita-biznesa": "delovaya-reputacziya",
+  "zashhita-brenda": "delovaya-reputacziya",
+  "zayavlenie-na-otzyv-soglasiya-na-obrabotku-personalnyh-dannyh-obrazecz": "otzyv-soglasiya-na-obrabotku-personalnyh-dannyh",
+  "internet-arhivy": "deindeksacziya",
+  "informaczionnaya-ataka": "informaczionnye-ataki",
+  "kak-zablokirovat-video-v-telegramme": "foto-i-video-bez-soglasiya",
+  "kak-udalit-video": "foto-i-video-bez-soglasiya",
+  "kak-udalit-informacziyu-iz-yandeksa": "deindeksacziya",
+  "как-удалить-компромат": "udalenie-kompromata",
+  "kak-udalit-sebya-iz-interneta-polnostyu-navsegda": "udalit-dannye-o-sebe",
+  "kak-udalit-foto-iz-interneta-polnostyu": "foto-i-video-bez-soglasiya",
+  "kak-udalit-chuzhoe-video": "foto-i-video-bez-soglasiya",
+  "kiberbulling": "informaczionnye-ataki",
+  "kontent": "udalenie-informaczii",
+  "konfidenczialnost": "informaczionnaya-bezopasnost",
+  "krizisnyj-pr": "informaczionnye-ataki",
+  "moderacziya": "messendzhery",
+  "mozhno-li-vykladyvat-video-bez-soglasiya": "foto-i-video-bez-soglasiya",
+  "monitoring-reputaczii": "upravlenie-reputacziej",
+  "onlajn-reputacziya": "upravlenie-reputacziej",
+  "oproverzhenie-v-smi": "udalenie-statej",
+  "otzyv-personalnyh-dannyh": "otzyv-soglasiya-na-obrabotku-personalnyh-dannyh",
+  "otzyv-soglasiya-na-obrabotku-personalnyh-dannyh-obrazecz": "otzyv-soglasiya-na-obrabotku-personalnyh-dannyh",
+  "otkrytye-istochniki": "informaczionnaya-bezopasnost",
+  "ochistit-czifrovoj-sled": "udalit-dannye-o-sebe",
+  "poiskovaya-vydacha": "deindeksacziya",
+  "poiskovye-sistemy": "deindeksacziya",
+  "polnoe-udalenie": "udalenie-informaczii",
+  "prekrashhenie-obrabotki-personalnyh-dannyh": "personalnye-dannye",
+  "pretenzionnaya-rabota": "yuridicheskaya-zashhita",
+  "publikacziya-v-internete-bez-soglasiya": "udalenie-statej",
+  "razmeshhenie-video-v-internete-bez-soglasiya": "foto-i-video-bez-soglasiya",
+  "rasprostranenie-lichnoj-informaczii-bez-soglasiya": "udalenie-informaczii",
+  "reputacziya-v-internete": "upravlenie-reputacziej",
+  "roditelskij-kontrol": "informaczionnaya-bezopasnost",
+  "smart-kontrakty": "yuridicheskaya-zashhita",
+  "udalenie-akkaunta": "udalit-dannye-o-sebe",
+  "udalenie-dannyh": "udalit-dannye-o-sebe",
+  "udalenie-iz-kesha": "deindeksacziya",
+  "udalenie-iz-podkastov": "udalenie-informaczii",
+  "udalenie-iz-poiska": "deindeksacziya",
+  "udalenie-iz-poiska-yandeks": "deindeksacziya",
+  "udalenie-iz-yandeks": "deindeksacziya",
+  "udalenie-kommentariev": "udalenie-otzyvov",
+  "udalenie-kontenta": "udalenie-informaczii",
+  "udalenie-lichnoj-informaczii": "udalenie-informaczii",
+  "udalenie-lichnoj-informaczii-v-internete": "udalenie-informaczii",
+  "udalenie-upominanij": "udalenie-informaczii",
+  "udalenie-foto": "foto-i-video-bez-soglasiya",
+  "udaleniya-informaczii-v-seti-internet": "udalenie-informaczii",
+  "udalit-vse-zapisi-s-yandeksa": "deindeksacziya",
+  "udalit-dannye-iz-interneta": "udalit-dannye-o-sebe",
+  "udalit-dannye-iz-interneta-o-sebe": "udalit-dannye-o-sebe",
+  "udalit-dannye-o-sebe-iz-interneta": "udalit-dannye-o-sebe",
+  "udalit-dannye-s-sajta": "udalit-dannye-o-sebe",
+  "udalit-iz-vikipedii": "udalenie-statej",
+  "udalit-iz-poiska-yandeksa-informacziyu": "deindeksacziya",
+  "udalit-informacziyu-iz-interneta-yandeks": "deindeksacziya",
+  "udalit-informacziyu-o-kompanii": "delovaya-reputacziya",
+  "udalit-informacziyu-o-sebe-v-internete": "udalit-dannye-o-sebe",
+  "udalit-informacziyu-o-sebe-iz-interneta": "udalit-dannye-o-sebe",
+  "udalit-post": "messendzhery",
+  "upravlenie-reputacziej-v-internete": "upravlenie-reputacziej",
+  "upravlenie-reputacziej-v-seti": "upravlenie-reputacziej",
+  "fejkovye-novosti": "informaczionnye-ataki",
+  "finansovaya-reputacziya": "delovaya-reputacziya",
+  "hosting-provajdery": "udalenie-informaczii",
+  "czifrovoj-sled": "udalit-dannye-o-sebe",
+  "chernyj-pr": "informaczionnye-ataki",
+  "shifrovanie-dannyh": "informaczionnaya-bezopasnost",
+  "yuridicheskie-mery": "yuridicheskaya-zashhita",
+  "yuridicheskie-osnovaniya": "yuridicheskaya-zashhita",
+  "yuridicheskie-uslugi": "yuridicheskaya-zashhita",
+  "115-fz": "yuridicheskaya-zashhita",
+  "152-fz": "personalnye-dannye",
+  "301-redirekt": "deindeksacziya",
+  "api-yandex": "deindeksacziya",
+  "b2b-bazy": "delovaya-reputacziya",
+  "business-gazeta-ru": "udalenie-statej",
+  "canonical-teg": "deindeksacziya",
+  "content-id": "foto-i-video-bez-soglasiya",
+  "coppa": "personalnye-dannye",
+  "crimerussia": "udalenie-statej",
+  "deepfake-ataki": "foto-i-video-bez-soglasiya",
+  "deepfake-tehnologii": "foto-i-video-bez-soglasiya",
+  "dmca-zhaloby": "yuridicheskaya-zashhita",
+  "due-diligence": "delovaya-reputacziya",
+  "end-to-end-shifrovanie": "informaczionnaya-bezopasnost",
+  "forbes-russia": "udalenie-statej",
+  "gazeta-ru-udalenie-novostej": "udalenie-statej",
+  "google": "deindeksacziya",
+  "google-maps": "udalenie-otzyvov",
+  "google-search-console": "deindeksacziya",
+  "hh-otzyvy": "hr-reputacziya",
+  "htaccess": "deindeksacziya",
+  "iot-ustrojstva": "informaczionnaya-bezopasnost",
+  "kommersant-ru": "udalenie-statej",
+  "kompromat1": "udalenie-kompromata",
+  "lenta-ru": "udalenie-statej",
+  "meduza": "udalenie-statej",
+  "mk-ru": "udalenie-statej",
+  "nofollow": "deindeksacziya",
+  "noindex": "deindeksacziya",
+  "otzovik": "udalenie-otzyvov",
+  "qkd": "informaczionnaya-bezopasnost",
+  "search-console": "deindeksacziya",
+  "seo-optimizacziya": "deindeksacziya",
+  "the-insider": "udalenie-statej",
+  "ura-ru": "udalenie-statej",
+  "versia-ru": "udalenie-statej",
+  "viber": "messendzhery",
+  "vk-slili-video": "foto-i-video-bez-soglasiya",
+  "wayback-machine": "deindeksacziya",
+  "whatsapp": "messendzhery",
+  "wikipedia-udalit": "udalenie-statej",
+  "youtube": "foto-i-video-bez-soglasiya",
+  "avtomatizirovanyj-monitoring": "upravlenie-reputacziej",
+  "avtoudalenie-soobshhenij": "udalenie-informaczii",
+  "akademicheskaya-reputacziya": "zashhita-reputaczii",
+  "akkaunty-dvojniki": "udalit-dannye-o-sebe",
+  "akt-ob-unichtozhenii-personalnyh-dannyh-subektov-personalnyh-dannyh": "personalnye-dannye",
+  "akt-unichtozheniya-personalnyh-dannyh": "personalnye-dannye",
+  "algoritmy-moderaczii": "messendzhery",
+  "alternativy-dmca": "yuridicheskaya-zashhita",
+  "antikrizisnye-kommunikaczii": "informaczionnye-ataki",
+  "arhivnaya-informacziya": "deindeksacziya",
+  "arhivnye-dannye": "deindeksacziya",
+  "bankrotstvo": "delovaya-reputacziya",
+  "bezopasnoe-udalenie-dannyh": "udalit-dannye-o-sebe",
+  "bezopasnost-dannyh": "informaczionnaya-bezopasnost",
+  "biznes": "delovaya-reputacziya",
+  "biznes-dannye": "delovaya-reputacziya",
+  "blokirovka-video": "foto-i-video-bez-soglasiya",
+  "blokirovka-stranicz": "udalenie-informaczii",
+  "blokirovka-schetov": "udalenie-informaczii",
+  "blokirovka-trekerov": "udalenie-informaczii",
+  "borotsya-s-klevetoj": "informaczionnye-ataki",
+  "borotsya-s-fejkami": "informaczionnye-ataki",
+  "borba-s-atakami-cherez-deepfake": "foto-i-video-bez-soglasiya",
+  "borba-s-klevetoj-v-seti": "informaczionnye-ataki",
+  "borba-s-chernym-pr": "informaczionnye-ataki",
+  "bystryj-udalenie-otzyva": "udalenie-otzyvov",
+  "veb-arhivy": "deindeksacziya",
+  "video": "foto-i-video-bez-soglasiya",
+  "vylozheno-v-internet-video-bez-soglasiya-vylozhenie-video-bez-soglasiya-vylozheny-fotografii-bez-soglasiya": "foto-i-video-bez-soglasiya",
+  "videokontent": "foto-i-video-bez-soglasiya",
+  "vizualnyj-kontent": "udalenie-informaczii",
+  "vorovstvo-kontenta": "udalenie-informaczii",
+  "vorovstvo-kontenta-zapros-na-udalenie-personalnyh-dannyh-oproverzhenie-informaczii-v-smi": "udalenie-statej",
+  "vosstanovit-reputacziyu": "zashhita-reputaczii",
+  "vosstanovlenie-delovoj-reputaczii": "delovaya-reputacziya",
+  "vosstanovlenie-reputaczii-kompanii": "delovaya-reputacziya",
+  "vylozhenie-video": "foto-i-video-bez-soglasiya",
+  "vylozheno-v-internet-video-bez-soglasiya": "foto-i-video-bez-soglasiya",
+  "vylozhili-foto-bez-soglasiya": "foto-i-video-bez-soglasiya",
+  "gejmerskie-akkaunty": "udalit-dannye-o-sebe",
+  "darknet": "informaczionnaya-bezopasnost",
+  "dezinformacziya": "informaczionnye-ataki",
+  "deindeks": "deindeksacziya",
+  "deindeksacziya-v-poiske": "deindeksacziya",
+  "deindeksacziya-kontenta": "deindeksacziya",
+  "deindeksacziya-sajta": "deindeksacziya",
+  "deindeksacziya-straniczy": "deindeksacziya",
+  "deindeksacziya-cherez-dns": "deindeksacziya",
+  "deindeksacziya-cherez-sud": "deindeksacziya",
+  "detskaya-bezopasnost": "informaczionnaya-bezopasnost",
+  "dohody-sotrudnikov": "hr-reputacziya",
+  "dubli-kontenta": "udalenie-informaczii",
+  "dubliruyushhij-kontent": "udalenie-informaczii",
+  "zhaloba": "yuridicheskaya-zashhita",
+  "zhaloba-na-video": "foto-i-video-bez-soglasiya",
+  "zakaznye-otzyvy": "udalenie-otzyvov",
+  "zakon": "yuridicheskaya-zashhita",
+  "zakon-o-personalnyh-dannyh": "personalnye-dannye",
+  "zakon-o-smi": "udalenie-statej",
+  "zakonnye-vozmozhnosti": "yuridicheskaya-zashhita",
+  "zakonnye-metody": "yuridicheskaya-zashhita",
+  "zakonodatelsvto-rf": "yuridicheskaya-zashhita",
+  "zakonodatelstvo": "yuridicheskaya-zashhita",
+  "zapret-indeksaczii": "deindeksacziya",
+  "zashhita-atorskih-prav": "yuridicheskaya-zashhita",
+  "zashhita-dannyh-v-oblachnyh-servisah": "informaczionnaya-bezopasnost",
+  "zashhita-dannyh-v-seti": "informaczionnaya-bezopasnost",
+  "zashhita-dannyh-paczientov": "informaczionnaya-bezopasnost",
+  "zashhita-delovoj-reputaczii-yur-licza": "delovaya-reputacziya",
+  "zashhita-izobrazhenij": "foto-i-video-bez-soglasiya",
+  "zashhita-informaczii": "udalenie-informaczii",
+  "zashhita-korporativnoj-informaczii": "delovaya-reputacziya",
+  "zashhita-lichnoj-informaczii-onlajn": "udalenie-informaczii",
+  "zashhita-onlajn-reputaczii": "upravlenie-reputacziej",
+  "zashhita-ot-seo-atak": "informaczionnye-ataki",
+  "zashhita-ot-klevety": "informaczionnye-ataki",
+  "zashhita-ot-fejkov": "informaczionnye-ataki",
+  "zashhita-ot-fishinga": "informaczionnaya-bezopasnost",
+  "zashhita-personalnyh-dannyh-ot-utechki": "personalnye-dannye",
+  "zashhita-prav": "yuridicheskaya-zashhita",
+  "zashhita-privatnosti": "informaczionnaya-bezopasnost",
+  "zashhita-reputaczii-iot-ustrojstv": "informaczionnaya-bezopasnost",
+  "zashhita-reputaczii-vr": "zashhita-reputaczii",
+  "zashhita-reputaczii-brenda": "delovaya-reputacziya",
+  "zashhita-reputaczii-v-vk": "zashhita-reputaczii",
+  "zashhita-reputaczii-v-oblachnyh-servisah": "zashhita-reputaczii",
+  "zashhita-reputaczii-kompanii": "delovaya-reputacziya",
+  "zashhita-reputaczii-magazina": "zashhita-reputaczii",
+  "zashhita-reputaczii-onlajn": "zashhita-reputaczii",
+  "zashhita-reputaczii-pri-ispolzovanii-ii": "zashhita-reputaczii",
+  "zashhita-reputaczii-s-pomoshhyu-blokchejn": "zashhita-reputaczii",
+  "zashhita-reputiaczii-kibersport": "informaczionnaya-bezopasnost",
+  "zashhitit-konfidenczialnuyu-informacziyu": "informaczionnaya-bezopasnost",
+  "zashhitit-reputacziyu-kibersportsmena": "informaczionnaya-bezopasnost",
+  "zashhitit-reputacziyu-kompanii": "delovaya-reputacziya",
+  "zashhitit-reputacziyu-krmpanii": "zashhita-reputaczii",
+  "zashhitit-reputacziyu-na-market-plejsah": "zashhita-reputaczii",
+  "zashhitit-reputacziyu-ot-fishinga": "informaczionnaya-bezopasnost",
+  "zashhititsya-ot-utechek": "informaczionnaya-bezopasnost",
+  "zashhity-reputaczii-kompanii": "delovaya-reputacziya",
+  "ii-v-biznese": "delovaya-reputacziya",
+  "ii-v-kompanii": "delovaya-reputacziya",
+  "indeks-potrebitelskih-czen": "deindeksacziya",
+  "internet-reputacziya": "zashhita-reputaczii",
+  "intimnye": "foto-i-video-bez-soglasiya",
+  "informaczi-o-sudimosti": "yuridicheskaya-zashhita",
+  "informaczionnaya-zashhita": "udalenie-informaczii",
+  "informaczionnye-provokaczii": "informaczionnye-ataki",
+  "informacziya-o-sudimosti": "yuridicheskaya-zashhita",
+  "iski-dlya-reputaczii-pri-ispolzovanii-ar-i-vr": "zashhita-reputaczii",
+  "iskusstvennyj-intellekt-dlya-biznesa": "delovaya-reputacziya",
+  "ispolzovanie-ii-v-biznese": "delovaya-reputacziya",
+  "ispolzovanie-nejrosetej-v-biznese": "delovaya-reputacziya",
+  "kadrovaya-analitika": "hr-reputacziya",
+  "kadrovye-portaly": "hr-reputacziya",
+  "kak-zablokirovat-video": "foto-i-video-bez-soglasiya",
+  "kak-zablokirovat-video-v-tik-tok": "foto-i-video-bez-soglasiya",
+  "kak-zablokirovat-video-vk": "foto-i-video-bez-soglasiya",
+  "kak-izbavitsya-ot-video-v-dzene": "foto-i-video-bez-soglasiya",
+  "udalit-informacziyu-iz-poiskovika-yandeks-udalit-informacziyu-iz-poiskovika-yandeks-udalenie-iz-poiska-yandeks": "deindeksacziya",
+  "kak-ubrat-nomer-iz-interneta-kak-udalit-nomera-iz-akkaunta-google-udalenie-informaczii-iz-interneta-uslugi": "udalenie-informaczii",
+  "kak-ubrat-sajt-iz-poiska-yandeks-udalit-iz-poiska-yandeksa-informacziyu-kak-udalit-informacziyu-iz-yandeksa": "deindeksacziya",
+  "kak-udalit-video-youtube": "foto-i-video-bez-soglasiya",
+  "kak-udalit-video-s-kanala-na-yutube": "foto-i-video-bez-soglasiya",
+  "kak-udalit-iz-poiska-google": "deindeksacziya",
+  "kak-udalit-klevetu": "informaczionnye-ataki",
+  "kak-udalit-kesh": "deindeksacziya",
+  "kak-udalit-lichnye-dannye": "personalnye-dannye",
+  "kak-udalit-nomer-telefona": "udalenie-informaczii",
+  "kak-udalit-nomera-iz-akkaunta-google": "udalit-dannye-o-sebe",
+  "udalenie-personalnyh-dannyh-iz-interneta-kak-udalit-svoi-dannye-iz-interneta-polnostyu-udalenie-informaczii-iz-interneta-uslugi": "udalit-dannye-o-sebe",
+  "kak-udalit-svoj-nomer-iz-interneta": "udalenie-informaczii",
+  "kak-udalit-svoj-nomer-telefona-iz-interneta": "udalenie-informaczii",
+  "kak-udalit-sebya-iz-interneta-polnostyu-navsegda-oskorblenie-lichnosti-v-seti-kak-ubrat-nomer-iz-interneta": "udalit-dannye-o-sebe",
+  "kak-udalit-staryj-kanal-na-yutub-kak-udalit-sebya-iz-interneta-mozhno-li-vylozhit-foto-bez-soglasiya": "udalenie-informaczii",
+  "kak-udalit-statyu": "udalenie-statej",
+  "kak-udalit-foto-vk": "foto-i-video-bez-soglasiya",
+  "kak-udalit-chuzhoe-video-v-vk": "foto-i-video-bez-soglasiya",
+  "kvantovaya-kriptografiya": "informaczionnaya-bezopasnost",
+  "keshirovanie": "deindeksacziya",
+  "kiberbezopasnost": "informaczionnaya-bezopasnost",
+  "kiberprestupniki": "informaczionnaya-bezopasnost",
+  "kleveta-v-internete": "informaczionnye-ataki",
+  "kleveta-i-oskorblenie-lichnosti": "informaczionnye-ataki",
+  "klyuchevye-slova-udalenie-otzyvov": "udalenie-otzyvov",
+  "kommersant": "udalenie-statej",
+  "kompaniya-i-zashhita-okruzhayushhej-sredy": "delovaya-reputacziya",
+  "konfidenczialnost-nejrointerfejsov": "informaczionnaya-bezopasnost",
+  "konfidenczialnye-dokumenty": "informaczionnaya-bezopasnost",
+  "korporativnaya-zashhita": "delovaya-reputacziya",
+  "korporativnye-konflikty": "delovaya-reputacziya",
+  "korporativnye-sobytiya": "delovaya-reputacziya",
+  "korporativnye-spravochniki": "delovaya-reputacziya",
+  "kreditnaya-istoriya": "delovaya-reputacziya",
+  "kreditnye-rejtingi": "delovaya-reputacziya",
+  "krizisnye-kommunikaczii": "informaczionnye-ataki",
+  "kesh-poiskovika": "deindeksacziya",
+  "kesh-prilozhenij": "deindeksacziya",
+  "kesh-straniczy": "deindeksacziya",
+  "lichnaya-reputacziya": "zashhita-reputaczii",
+  "lichnye-izobrazheniya": "foto-i-video-bez-soglasiya",
+  "lichnyj-brend": "delovaya-reputacziya",
+  "lozhnye-otzyvy": "udalenie-otzyvov",
+  "malyj-biznes": "delovaya-reputacziya",
+  "massovoe-udalenie-soobshhenij": "udalenie-informaczii",
+  "mediaagregatory": "udalenie-statej",
+  "mediacziya-konflikta": "udalenie-statej",
+  "mezhdunarodnoe-pravo": "yuridicheskaya-zashhita",
+  "metadannye-izobrazhenij": "foto-i-video-bez-soglasiya",
+  "metody-zashhity-ot-klevety": "informaczionnye-ataki",
+  "metody-zashhity-reputaczii": "zashhita-reputaczii",
+  "mobilnaya-bezopasnost": "informaczionnaya-bezopasnost",
+  "moderacziya-kontenta": "messendzhery",
+  "monitoring": "upravlenie-reputacziej",
+  "monitoring-aktivnosti": "upravlenie-reputacziej",
+  "monitoring-darkneta": "informaczionnaya-bezopasnost",
+  "negativ-v-soczialnyh-setyah-udalit-straniczu-iz-google-kak-izbavitsya-ot-video-v-dzene": "messendzhery",
+  "negativnaya-informacziya": "udalenie-otzyvov",
+  "negativnaya-informacziya-v-seti": "udalenie-otzyvov",
+  "negativnaya-publikacziya": "udalenie-otzyvov",
+  "negativnye-seo-ataki": "udalenie-otzyvov",
+  "negativnye-materialy": "udalenie-otzyvov",
+  "negativnye-publikaczii": "udalenie-otzyvov",
+  "negativnyj-pr": "udalenie-otzyvov",
+  "negativnyj-kontent": "udalenie-otzyvov",
+  "nedostovernaya-informacziya": "udalenie-informaczii",
+  "nezhelatelnye-foto": "foto-i-video-bez-soglasiya",
+  "nova-gazeta-evropa": "udalenie-statej",
+  "novaya-gazeta": "udalenie-statej",
+  "soglasie-na-obrabotku-mozhet-byt-otozvano-a-obrabotka-personalnyh-dannyh-prodolzhena-bez-soglasiya": "otzyv-soglasiya-na-obrabotku-personalnyh-dannyh",
+  "образец-претензии-защита-чести-и-дост": "yuridicheskaya-zashhita",
+  "образец-претензии-скачать": "yuridicheskaya-zashhita",
+  "obratnaya-indeksacziya": "deindeksacziya",
+  "obrashhenie-v-rkn": "yuridicheskaya-zashhita",
+  "obrashhenie-k-administratoram-telegram-kanala": "messendzhery",
+  "oproverzhenie": "udalenie-statej",
+  "oproverzhenie-informaczii": "udalenie-statej",
+  "oproverzhenie-porochashhej-informaczii": "udalenie-statej",
+  "oproverzhenie-porochashhej-informaczii-oproverzhenie-informaczii-v-smi-oproverzhenie-nedostovernoj-informaczii": "udalenie-statej",
+  "oproverzhenie-svedenij": "udalenie-statej",
+  "oproverzhenie-svedenij-v-smi": "udalenie-statej",
+  "otzyv-obrabotki-personalnyh-dannyh-otzyv-soglasiya-na-obrabotku-personalnyh-dannyh-prekrashhenie-obrabotki-personalnyh-dannyh": "personalnye-dannye",
+  "otzyv-na-obrabotku-personalnyh-dannyh": "personalnye-dannye",
+  "otzyv-na-soglasie-na-obrabotku-personalnyh-dannyh-obrazecz": "otzyv-soglasiya-na-obrabotku-personalnyh-dannyh",
+  "otzyv-o-rabotodatele": "hr-reputacziya",
+  "otzyv-obrabotki-personalnyh-dannyh": "personalnye-dannye",
+  "otzyv-razresheniya-na-obrabotku-personalnyh-dannyh-otzyv-soglasiya-na-obrabotku-personalnyh-dannyh-otkaz-ot-predostavleniya-soglasiya-na-obrabotku-personalnyh-dannyh": "personalnye-dannye",
+  "otzyv-razresheniya-na-obrabotku-personalnyh-dannyh": "personalnye-dannye",
+  "otzyv-soglasiya-na-obrabotku-personalnyh-dannyh-pri-uvolnenii": "otzyv-soglasiya-na-obrabotku-personalnyh-dannyh",
+  "otzyv-soglasiya-na-peredachu-personalnyh-dannyh-tretim-liczam": "otzyv-soglasiya-na-obrabotku-personalnyh-dannyh",
+  "otzyvy": "udalenie-otzyvov",
+  "otkaz-ot-predostavleniya-soglasiya-na-obrabotku-personalnyh-dannyh-otzyv-soglasiya-na-obrabotku-personalnyh-dannyh-otkaz-ot-obrabotki-personalnyh-dannyh": "personalnye-dannye",
+  "oczenka-reputaczii": "zashhita-reputaczii",
+  "ochistit-kesh": "deindeksacziya",
+  "ochistit-poiskovuyu-vydachu": "deindeksacziya",
+  "ochistit-reputacziyu": "zashhita-reputaczii",
+  "ochistka-kesha": "deindeksacziya",
+  "ochistka-kesha-telegram": "messendzhery",
+  "ochistka-poiskovoj-vydachi": "deindeksacziya",
+  "oshibki-indeksaczii": "deindeksacziya",
+  "platformennye-pravila": "yuridicheskaya-zashhita",
+  "porochashhaya-informacziya": "udalenie-informaczii",
+  "posle-udaleniya": "udalenie-informaczii",
+  "prava-na-zabvenie": "pravo-na-zabvenie",
+  "prava-na-kontent": "yuridicheskaya-zashhita",
+  "pravo-na-izobrazhenie": "foto-i-video-bez-soglasiya",
+  "pravovaya-otvetstvennost": "yuridicheskaya-zashhita",
+  "pravovoe-udalenie": "yuridicheskaya-zashhita",
+  "pravovye-aspekty": "yuridicheskaya-zashhita",
+  "pravovye-vozmozhnosti": "yuridicheskaya-zashhita",
+  "pravovye-osnovaniya-dlya-udaleniya-informaczii": "yuridicheskaya-zashhita",
+  "pravovye-osnovy": "yuridicheskaya-zashhita",
+  "pravovye-osobennosti": "yuridicheskaya-zashhita",
+  "prakticheskie-rekomendaczii-po-udaleniyu-kommentariev": "udalenie-otzyvov",
+  "pretenziya": "yuridicheskaya-zashhita",
+  "privatnost-v-internete": "informaczionnaya-bezopasnost",
+  "protivodejstvie-vymogatelstvu": "informaczionnye-ataki",
+  "psihologicheskoe-vliyanie-informaczii": "udalenie-informaczii",
+  "publikacziya": "udalenie-statej",
+  "udalenie-statej-vykladyvat-v-internet-bez-soglasiya-kak-udalit-svoj-nomer-telefona-iz-interneta": "udalenie-statej",
+  "rabota-s-smi": "udalenie-statej",
+  "vylozhil-video-bez-soglasiya-razmeshhenie-video-v-internete-bez-soglasiya-vylozheny-fotografii-bez-soglasiya": "foto-i-video-bez-soglasiya",
+  "rassledovanie-bellingcat": "bellingcat-udalenie-informaczii",
+  "raschyot-indeksaczii": "deindeksacziya",
+  "regionalnye-smi": "udalenie-statej",
+  "reputaczii-pri-utechke-dannyh": "informaczionnaya-bezopasnost",
+  "reputaczionne-riski": "zashhita-reputaczii",
+  "reputaczionnye-ataki": "informaczionnye-ataki",
+  "reputaczionnye-poteri": "zashhita-reputaczii",
+  "reputaczionnye-strategii-v-obrazovanii": "zashhita-reputaczii",
+  "reputaczionnyj-audit": "zashhita-reputaczii",
+  "reputaczionnyj-ushherb": "zashhita-reputaczii",
+  "reputaczionnyj-shantazh": "informaczionnye-ataki",
+  "reputacziya": "zashhita-reputaczii",
+  "reputacziya-biznesa": "delovaya-reputacziya",
+  "reputacziya-v-socz-setyah-2": "zashhita-reputaczii",
+  "reputacziya-v-czifrovoj-ekonomike": "zashhita-reputaczii",
+  "reputacziya-vracha": "zashhita-reputaczii",
+  "reputacziya-i-ekologiya": "zashhita-reputaczii",
+  "reputacziya-kompanii": "delovaya-reputacziya",
+  "reputacziya-na-tripadviser": "zashhita-reputaczii",
+  "reputacziya-na-vajldberis": "zashhita-reputaczii",
+  "reputacziya-na-ozon": "zashhita-reputaczii",
+  "reputacziya-startapov": "zashhita-reputaczii",
+  "retrakczii-statej": "udalenie-statej",
+  "ria-novosti": "udalenie-statej",
+  "riski-biznesa": "delovaya-reputacziya",
+  "riski-reputaczii": "zashhita-reputaczii",
+  "rossijskoe-zakonodatelstvo": "yuridicheskaya-zashhita",
+  "rosfinmonitoring": "yuridicheskaya-zashhita",
+  "svedeniya-o-sudimosti": "yuridicheskaya-zashhita",
+  "semejnoe-pravo": "yuridicheskaya-zashhita",
+  "seo-ataki": "informaczionnye-ataki",
+  "skripty-udaleniya": "udalenie-informaczii",
+  "sliv-intim-fotografii-kak-ubrat-sajt-iz-poiska-yandeksa-kak-ubrat-nomer-iz-interneta": "foto-i-video-bez-soglasiya",
+  "slitye-intim-fotografii-udaleniya-informaczii-v-seti-internet-kak-udalit-nomera-iz-akkaunta-google": "foto-i-video-bez-soglasiya",
+  "slili-foto": "foto-i-video-bez-soglasiya",
+  "slitoe-foto-vk": "foto-i-video-bez-soglasiya",
+  "slitye-intim-fotografii": "foto-i-video-bez-soglasiya",
+  "smi": "udalenie-statej",
+  "soczialnye-seti": "messendzhery",
+  "soczseti": "messendzhery",
+  "sposoby-zashhity-reputaczii": "zashhita-reputaczii",
+  "sposoby-udaleniya-kommentariev": "udalenie-otzyvov",
+  "spravedlivost-vikipedii": "udalenie-statej",
+  "steret-lichnye-dannye": "personalnye-dannye",
+  "steret-upominaniya": "udalenie-informaczii",
+  "strategii-upravleniya-reputacziej": "upravlenie-reputacziej",
+  "strategiya-zashhity-brenda": "delovaya-reputacziya",
+  "sudebnaya-zashhita": "yuridicheskaya-zashhita",
+  "sudebnye-dela": "yuridicheskaya-zashhita",
+  "sudebnye-razbiratelstva": "yuridicheskaya-zashhita",
+  "sudebnyj-isk": "yuridicheskaya-zashhita",
+  "trebovanie-ob-udalenii-personalnyh-dannyh": "personalnye-dannye",
+  "ubiranie-negativa": "udalenie-otzyvov",
+  "ubiranie-upominaniya": "udalenie-informaczii",
+  "ubrat-iz-poiskovyh-sistem-kak-udalit-video-s-kanala-na-yutube-uluchshenie-reputaczii-v-internete": "deindeksacziya",
+  "ubrat-informacziyu-iz-interneta-kak-ubrat-foto-yandeks-foto-kak-udalit-sebya-iz-interneta": "udalenie-informaczii",
+  "ubrat-negativ": "udalenie-otzyvov",
+  "ubrat-negativ-gazeta-ru": "udalenie-otzyvov",
+  "ubrat-ssylku": "deindeksacziya",
+  "ubrat-ssylku-iz-google": "deindeksacziya",
+  "ubrat-ssylku-iz-yandeks": "deindeksacziya",
+  "udalenie-url": "udalenie-informaczii",
+  "udalenie-akkaunta-v-votsap": "udalit-dannye-o-sebe",
+  "udalenie-akkaunta-v-telegramm": "udalit-dannye-o-sebe",
+  "udalenie-akkauntov-umershih": "udalit-dannye-o-sebe",
+  "udalenie-akkauntov-dvojnikov": "udalit-dannye-o-sebe",
+  "udalenie-botov": "informaczionnye-ataki",
+  "kak-udalit-video-s-kanala-na-yutube-udalit-foto-iz-gugl-foto-kak-udalit-chuzhoe-video-s-yutuba": "foto-i-video-bez-soglasiya",
+  "udalenie-personalnyh-dannyh-udalenie-personalnyh-dannyh-unichtozhenie-personalnyh-dannyh": "personalnye-dannye",
+  "udalenie-i-unichtozhenie-personalnyh-dannyh-raznicza": "personalnye-dannye",
+  "udalenie-iz-bing": "udalenie-informaczii",
+  "udalenie-iz-crm": "udalenie-informaczii",
+  "udalenie-iz-e-mail": "udalenie-informaczii",
+  "udalenie-iz-forbes": "udalenie-statej",
+  "udalenie-iz-google": "deindeksacziya",
+  "udalenie-iz-wikipedia": "udalenie-statej",
+  "udalenie-iz-audioknig": "udalenie-informaczii",
+  "udalenie-iz-audiokontenta": "udalenie-informaczii",
+  "udalenie-iz-blogov": "udalenie-informaczii",
+  "udalenie-iz-viki": "udalenie-informaczii",
+  "udalenie-iz-vikipedii": "udalenie-statej",
+  "udalenie-iz-vydachi": "deindeksacziya",
+  "udalenie-iz-gugl": "deindeksacziya",
+  "udalenie-iz-darkneta": "informaczionnaya-bezopasnost",
+  "udalenie-iz-egryul": "udalenie-informaczii",
+  "udalenie-iz-ii": "udalenie-informaczii",
+  "udalenie-iz-korporativnyh-setej": "delovaya-reputacziya",
+  "udalenie-iz-oblachnyh-hranilishh": "udalenie-informaczii",
+  "udalenie-iz-poiskovikov": "deindeksacziya",
+  "udalenie-iz-poiskovoj-vydachi": "deindeksacziya",
+  "udalenie-iz-seti": "udalenie-informaczii",
+  "udalenie-iz-smart-kontraktov": "udalenie-informaczii",
+  "udalenie-iz-edektronnogo-dokumentooborota": "udalenie-informaczii",
+  "udalenie-iz-elektronnyh-smi": "udalenie-statej",
+  "yandeks-2": "deindeksacziya",
+  "udalenie-intimnyh-foto": "foto-i-video-bez-soglasiya",
+  "udalenie-informaczii-iz-cms": "udalenie-informaczii",
+  "udalenie-informaczii-iz-joomla": "udalenie-informaczii",
+  "udalenie-informaczii-iz-telegram-kanala": "messendzhery",
+  "udalenie-informaczii-iz-arhivov-pochty": "deindeksacziya",
+  "udalenie-informaczii-iz-interneta-o-sebe": "udalit-dannye-o-sebe",
+  "udalit-iz-poiska-yandeksa-informacziyu-udalit-informacziyu-iz-poiskovika-yandeks-udalenie-iz-poiska-yandeks": "deindeksacziya",
+  "udalenie-informaczii-o-dtp": "udalenie-informaczii",
+  "udalenie-informaczii-s-sajtov": "udalenie-informaczii",
+  "udalenie-informaczii-s-sajtov-kak-udalit-svoj-nomer-telefona-iz-interneta-kak-udalit-staryj-kanal-na-yutub": "udalenie-informaczii",
+  "udalenie-kommentariev-na-youtube": "foto-i-video-bez-soglasiya",
+  "udalenie-komparomata": "udalenie-informaczii",
+  "udalenie-kontenta-iz-wordpress": "udalenie-informaczii",
+  "udalenie-konfidenczialnyh-dokumentov": "informaczionnaya-bezopasnost",
+  "kak-udalit-sebya-iz-interneta-uluchshenie-reputaczii-v-internete-udalenie-lichnoj-informaczii": "udalit-dannye-o-sebe",
+  "udalenie-lozhnoj-informaczii": "udalenie-informaczii",
+  "udalenie-lozhnyh-svedenij": "udalenie-informaczii",
+  "udalenie-materialov": "udalenie-informaczii",
+  "udalenie-negativnoj-informaczii": "udalenie-otzyvov",
+  "udalenie-negativnyh-otzyvov": "udalenie-otzyvov",
+  "udalenie-negativnyh-statej": "udalenie-otzyvov",
+  "udalenie-novostej": "udalenie-statej",
+  "udalenie-novosti": "udalenie-statej",
+  "udalenie-o-golosovanii": "udalenie-informaczii",
+  "udalenie-otzyvov-o-kompanii": "udalenie-otzyvov",
+  "udalenie-otzyvov-s-sajtov-agregatorov": "udalenie-otzyvov",
+  "udalenie-personalnyh-dannyh-iz-interneta": "personalnye-dannye",
+  "udalenie-personalnyh-dannyh-2": "personalnye-dannye",
+  "udalenie-dannyh-iz-interneta-udalenie-personalnyh-dannyh-iz-interneta-zapros-na-udalenie-personalnyh-dannyh": "personalnye-dannye",
+  "udalenie-postov": "udalenie-informaczii",
+  "udalenie-s-torretov": "udalenie-informaczii",
+  "udalenie-s-forumov": "udalenie-informaczii",
+  "udalenie-svedenij-o-sudimosti": "yuridicheskaya-zashhita",
+  "udalenie-sledov-cms": "udalenie-informaczii",
+  "udalenie-slityh-perepisok": "udalenie-informaczii",
+  "udalenie-soobshhenij-telegram": "messendzhery",
+  "udalenie-soobshhenij-vruchnuyu": "udalenie-informaczii",
+  "udalenie-soobshhenij-po-date": "udalenie-informaczii",
+  "udalenie-ssylok-2": "deindeksacziya",
+  "udalenie-udannyh": "udalenie-informaczii",
+  "udalenie-unichtozhenie-personalnyh-dannyh": "personalnye-dannye",
+  "udalenie-fajlov-iz-oblaka": "udalenie-informaczii",
+  "udalenie-fejkov": "informaczionnye-ataki",
+  "udalenie-fejkovyh-akkauntov": "udalit-dannye-o-sebe",
+  "udalenie-foto-iz-gugl-foto-vorovstvo-kontenta-udalenie-personalnyh-dannyh-iz-interneta": "foto-i-video-bez-soglasiya",
+  "udalenie-foto-iz-gugl-foto": "foto-i-video-bez-soglasiya",
+  "udalenie-chernogo-pr": "informaczionnye-ataki",
+  "kak-udalit-chuzhoe-video-kak-udalit-chuzhoe-video-s-yutuba-udalit-foto-iz-gugl-foto": "foto-i-video-bez-soglasiya",
+  "kak-udalit-chuzhoe-video-s-yutuba-kak-udalit-chuzhoe-video-v-vk-kak-udalit-foto-iz-interneta-polnostyu": "foto-i-video-bez-soglasiya",
+  "udaleniya-informaczii": "udalenie-informaczii",
+  "udaleniya-straniczy-umershego": "udalenie-informaczii",
+  "udalit-dapps": "udalenie-informaczii",
+  "udalit-akkaunt": "udalit-dannye-o-sebe",
+  "udalit-akkaunt-mertvogo": "udalit-dannye-o-sebe",
+  "udalit-v-vr": "udalenie-informaczii",
+  "udalit-video": "foto-i-video-bez-soglasiya",
+  "udalit-video-youtube": "foto-i-video-bez-soglasiya",
+  "udalit-video-youtube-bystro": "foto-i-video-bez-soglasiya",
+  "udalit-video-bez-soglasiya": "foto-i-video-bez-soglasiya",
+  "удалить-видео-из-интернета": "foto-i-video-bez-soglasiya",
+  "udalit-vse-dannye": "udalit-dannye-o-sebe",
+  "udalit-vse-dannye-iz-interneta-o-sebe": "udalit-dannye-o-sebe",
+  "udalit-dannye-iz-crm": "udalit-dannye-o-sebe",
+  "udalit-dannye-iz-gugl": "udalit-dannye-o-sebe",
+  "udalit-dannye-iz-taksi": "udalit-dannye-o-sebe",
+  "udalit-dannye-yandeks": "udalit-dannye-o-sebe",
+  "udalit-iz-google": "deindeksacziya",
+  "udalit-iz-signal": "udalenie-informaczii",
+  "udalit-iz-telegram": "messendzhery",
+  "udalit-iz-whatsapp": "messendzhery",
+  "udalit-iz-bloga": "udalenie-informaczii",
+  "udalit-iz-gorodskih-servisov": "udalenie-informaczii",
+  "udalit-iz-darkneta": "informaczionnaya-bezopasnost",
+  "udalit-iz-zhurnala": "udalenie-informaczii",
+  "udalit-iz-instagramm": "messendzhery",
+  "udalit-iz-oblaka": "udalenie-informaczii",
+  "udalit-iz-oblasnyh-hranilishh": "udalenie-informaczii",
+  "udalit-iz-oblachnyh-servisov": "udalenie-informaczii",
+  "udalit-iz-podkasta": "udalenie-informaczii",
+  "udalit-iz-podkastov": "udalenie-informaczii",
+  "udalit-iz-poiska": "deindeksacziya",
+  "udalit-iz-poiska-google": "deindeksacziya",
+  "udalit-iz-publikaczij": "udalenie-statej",
+  "udalit-iz-soczialnyh-setej": "messendzhery",
+  "udalit-iz-tiktok": "messendzhery",
+  "udalit-iz-fejsbuk": "udalenie-informaczii",
+  "udalit-iz-edo": "udalenie-informaczii",
+  "удалить-интимное-видео": "foto-i-video-bez-soglasiya",
+  "удалить-интимное-фото": "foto-i-video-bez-soglasiya",
+  "udalit-informacziyu-iz-arhiva": "deindeksacziya",
+  "udalit-informacziyu-iz-vikipediya": "udalenie-statej",
+  "udalit-informacziyu-iz-gugl": "deindeksacziya",
+  "udalit-informacziyu-iz-interneta": "udalenie-informaczii",
+  "udalit-informacziyu-iz-poiskovika-yandeks-udalit-informacziyu-iz-poiskovika-yandeks-udalit-iz-poiska-yandeksa-informacziyu": "deindeksacziya",
+  "udalit-klevetu": "informaczionnye-ataki",
+  "udalit-klevetu-bystro": "informaczionnye-ataki",
+  "удалить-компромат-самостоятельно": "udalenie-kompromata",
+  "udalit-kesh": "deindeksacziya",
+  "udalit-kesh-straniczy": "deindeksacziya",
+  "udalit-kesh-straniczy-bystro": "deindeksacziya",
+  "udalit-lichnuyu-informacziyu": "udalenie-informaczii",
+  "udalit-lichnuyu-informaczyu": "udalenie-informaczii",
+  "udalit-lichnye-dannye": "personalnye-dannye",
+  "udalit-lichnye-dannye-iz-interneta": "personalnye-dannye",
+  "udalit-na-gosuslugah": "udalenie-informaczii",
+  "udalit-negativ": "udalenie-otzyvov",
+  "udalit-negativnuyu-informaczyu": "udalenie-otzyvov",
+  "udalit-negativnye-upominaniya": "udalenie-otzyvov",
+  "udalit-negativnye-upominaniya-iz-audio": "udalenie-otzyvov",
+  "udalit-negativnyj-otzyv": "udalenie-otzyvov",
+  "udalit-nomer-telefona": "udalenie-informaczii",
+  "udalit-nomer-telefona-bystro": "udalenie-informaczii",
+  "udalit-o-sebe-informacziyu-v-internete": "udalit-dannye-o-sebe",
+  "udalit-otzyv": "udalenie-otzyvov",
+  "udalit-otzyv-2gis": "udalenie-otzyvov",
+  "udalit-otzyv-hh": "hr-reputacziya",
+  "udalit-otzyv-o-kompanii": "udalenie-otzyvov",
+  "udalit-otzyvy-karty": "udalenie-otzyvov",
+  "udalit-otzyvy-yandeks": "udalenie-otzyvov",
+  "udalit-profil": "udalenie-informaczii",
+  "udalit-publikacziyu": "udalenie-statej",
+  "udalit-s-foruma": "udalenie-informaczii",
+  "udalit-soobshheniya-iz-signal": "udalenie-informaczii",
+  "udalit-statyu": "udalenie-statej",
+  "udalit-straniczu-iz-google": "deindeksacziya",
+  "удалить-фото": "foto-i-video-bez-soglasiya",
+  "udalit-foto-vk": "foto-i-video-bez-soglasiya",
+  "удалить-фото-из-интернета": "foto-i-video-bez-soglasiya",
+  "udalit-fotografii-iz-interneta-kak-udalit-statyu-v-dzene-kak-udalit-chuzhoe-video-v-vk": "foto-i-video-bez-soglasiya",
+  "ukradennye-lichnye-dannye": "personalnye-dannye",
+  "uluchshenie-reputaczii": "zashhita-reputaczii",
+  "uluchshenie-reputaczii-v-internete": "upravlenie-reputacziej",
+  "unichtozhenie-personalnyh-dannyh-s-1-marta-2023": "personalnye-dannye",
+  "uparvlenie-reputacziej": "zashhita-reputaczii",
+  "upravlenie-otzyvami": "udalenie-otzyvov",
+  "upravlenie-reputacziej-vrachej": "upravlenie-reputacziej",
+  "upravlenie-reputacziej-kompanii-zashhita-imidzha-upravlenie-reputacziej-v-seti": "delovaya-reputacziya",
+  "upravlenie-reputacziej-rossiya": "upravlenie-reputacziej",
+  "upravleniya-reputacziej-vracha": "upravlenie-reputacziej",
+  "upravleniya-reputacziej-uchrezhdenij": "upravlenie-reputacziej",
+  "uskorennaya-deindeksacziya": "deindeksacziya",
+  "udalenie-dannyh-iz-interneta-zapros-na-udalenie-personalnyh-dannyh-udalenie-informaczii-iz-interneta-uslugi": "udalit-dannye-o-sebe",
+  "ustarevshaya-informacziya": "udalenie-informaczii",
+  "uhudshenie-reputaczii": "zashhita-reputaczii",
+  "federalnyj-zakon-470-fz": "yuridicheskaya-zashhita",
+  "fejk-nyus": "informaczionnye-ataki",
+  "fejkovye-akkaunty": "udalit-dannye-o-sebe",
+  "fejkovye-profili": "informaczionnye-ataki",
+  "fiktivnye-otzyvy": "udalenie-otzyvov",
+  "finansovaya-informacziya": "delovaya-reputacziya",
+  "finansovyj-monitoring": "delovaya-reputacziya",
+  "formirovanie-reputaczii": "zashhita-reputaczii",
+  "formirovanie-reputaczii-v-smi": "udalenie-statej",
+  "foto-s-meropriyatij": "foto-i-video-bez-soglasiya",
+  "vylozheny-fotografii-bez-soglasiya-vylozhili-fotografiyu-v-internet-bez-soglasiya-publikacziya-v-internete-bez-soglasiya": "foto-i-video-bez-soglasiya",
+  "fotomest": "foto-i-video-bez-soglasiya",
+  "czentrobank": "delovaya-reputacziya",
+  "czifrovaya-bezopasnost": "informaczionnaya-bezopasnost",
+  "czifrovoe-pravosudie": "yuridicheskaya-zashhita",
+  "chastnaya-informacziya": "udalenie-informaczii",
+  "chernye-spiski-rabotodatelej": "hr-reputacziya",
+  "chyornyj-spisok-bankov": "delovaya-reputacziya",
+  "чистка-компромата": "udalenie-kompromata",
+  "что-такое-компромат": "udalenie-kompromata",
+  "shantazh": "informaczionnye-ataki",
+  "shantazh-i-vymogatelstvo": "informaczionnye-ataki",
+  "ekstremistskie-materialy-v-telegram": "messendzhery",
+  "eticheskie-aspekty-udaleniya-informaczii": "udalenie-informaczii",
+  "yuridichesakie-osnovaniya": "yuridicheskaya-zashhita",
+  "yuridicheskaya-gramotnost": "yuridicheskaya-zashhita",
+  "yuridicheskaya-otvetstvennost": "yuridicheskaya-zashhita",
+  "yuridicheskaya-praktika": "yuridicheskaya-zashhita",
+  "yuridicheskie-riski": "yuridicheskaya-zashhita",
+  "yuridicheskie-sposoby": "yuridicheskaya-zashhita",
+  "yuridicheskie-shagi": "yuridicheskaya-zashhita",
+  "yandeks": "deindeksacziya",
+  "yandeks-dzen": "deindeksacziya",
+  "yandeks-karty": "udalenie-otzyvov",
+  "yandeks-novosti": "udalenie-statej",
+  "yandeks-vebmaster": "deindeksacziya",
+  "yandeks-kartinok": "deindeksacziya",
+  "деловая-репутация": "delovaya-reputacziya"
+ }
+}

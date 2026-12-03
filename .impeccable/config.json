@@ -1,0 +1,43 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [
+      "public_html/wp-content/fonts/2abb663d62e405b32cd41e47a91055e9.css",
+      "prototypes/statue/index.html",
+      "prototypes/type/index.html",
+      "reports/heads-preview.html"
+    ],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "arial",
+        "createdAt": "2026-12-02T17:47:28.901Z"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "arial",
+        "createdAt": "2026-12-02T21:11:52.689Z"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "prototypes/home/site.css",
+          "public_html/wp-content/themes/primerep/assets/site.css"
+        ],
+        "createdAt": "2026-12-02T21:42:53.998Z",
+        "reason": "Подпись PRIMEREP в подвале: щель света, сигнатура дизайна"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "prototypes/home/site.css",
+          "public_html/wp-content/themes/primerep/assets/site.css"
+        ],
+        "createdAt": "2026-12-02T21:42:54.015Z",
+        "reason": "Нижнее подчёркивание активной вкладки в макете выдачи Google, не боковая полоса"
+      }
+    ]
+  }
+}
