@@ -16,7 +16,7 @@
 1. Резервная копия базы и файлов на Beget.
 2. Залить папку темы `wp-content/themes/primerep/`.
 3. `wp eval-file docker/theme-switch.php` — шаблон «Страница услуги» трём страницам услуг и включение темы. Откат: тема `inspiro`, шаблон страниц услуг `page-templates/full-width-transparent.php`.
-4. Проверить сайт, затем `docker/plugins-off.sh` (те же команды `wp plugin deactivate …` на проде): Elementor, WPZOOM ×5, Depicter, Popup Maker, OptinMonster, Carousel Block, Slider Feedback, One Click Demo Import. Плагины только отключаются.
+4. Проверить сайт, затем `docker/plugins-off.sh` (те же команды на проде): отключает и удаляет файлы 15 плагинов — Elementor, WPZOOM ×5, Depicter, Popup Maker, OptinMonster, Carousel Block, Slider Feedback, One Click Demo Import, Invisible reCAPTCHA, WP Fastest Cache, MonsterInsights. База не меняется. Integromat Connector (Make) и остальные рабочие плагины остаются. Если в `.htaccess` остался блок `# BEGIN WpFastestCache`, удалить его.
 5. Отправить тестовую заявку с обеих форм и убедиться, что письмо пришло (на локальной копии почта заглушена mu-плагином `local-no-mail.php` — на прод его не переносить).
 6. Сбросить кэш (W3 Total Cache / WP Fastest Cache, если включены) и проверить главную, услугу, статью, рубрику, кейс, поиск, 404.
 
@@ -47,8 +47,16 @@
 
 - Счётчик 98498523 теперь выводит тема (`inc/analytics.php`); в старой теме он был вшит в `inspiro/header.php`. Выводится только на primerep.ru, на копиях — заглушка.
 - После выкладки: Метрика → «Проверить счётчик» и режим реального времени; затем завести цели «JavaScript-событие» `lead_sent`, `tg_click`, `service_click`; старые цели 347310140 и 347310237 архивировать.
-- W3 Total Cache: если включена минификация JS, проверить, что код счётчика в `<head>` не перенесён и не склеен. WP Fastest Cache отключить — двух кэш-плагинов быть не должно.
+- W3 Total Cache на проде: кэш страниц, объектов и БД на диске, CDN `cdn.primerep.ru` (CORS для primerep.ru настроен, проверено), минификация и своя отложенная загрузка картинок. Для новой темы:
+  - Minify → JS: выключить или добавить в исключения `wp-content/themes/primerep/` — `main.js` подключается как модуль (`type="module"`) и сам грузит `statue.js`, `scroll.js`, `particles.js`; склейка его ломает. Счётчик Метрики помечен `data-no-minify`.
+  - Minify → CSS: можно оставить, после выкладки проверить вид главной, статьи и услуги.
+  - User Experience → Lazy Load Images: выключить — у картинок темы и статей уже `loading="lazy"`, а подмена `src` ломает слайдер скриншотов (как было со Smush).
+  - После выкладки: Performance → Purge All Caches, затем проверить главную в браузере без входа в админку (консоль без ошибок, статуя и формы работают).
 - robots.txt собирает AIOSEO, тема добавляет `Allow: /wp-content/themes/primerep/assets/` и `Clean-param` для utm. Проверить https://primerep.ru/robots.txt после выкладки. Если на сервере лежит физический `robots.txt`, фильтр не сработает — тогда дописать эти строки в файл.
+
+## Description страницы «Удаление информации с сайтов» (2026-12-03)
+
+На проде после темы: `wp eval-file docker/meta-update.php` — меняет description, og:description и twitter:description страницы 8536 в AIOSEO (прежний текст печатается для отката). Title, H1 и адрес не меняются. Затем в Вебмастере отправить страницу на переобход.
 
 ## Заметки
 
