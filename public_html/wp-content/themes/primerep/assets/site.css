@@ -72,16 +72,18 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.6; }
     linear-gradient(100deg, transparent 52%, rgba(214, 205, 190, 0.08) 63%, rgba(214, 205, 190, 0.16) 70%, rgba(214, 205, 190, 0.05) 78%, transparent 86%),
     var(--room);
 }
-.stage canvas { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 1.4s var(--ease); }
+.stage canvas { position: relative; z-index: 1; display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 1.4s var(--ease); }
 .stage--ready canvas { opacity: 1; }
-/* без WebGL — статичный кадр головы в той же композиции; в комнатах, где голова слева, кадр зеркалится */
-.stage--nogl { background: #020202; }
-.stage--nogl::before, .stage--nogl::after { content: ""; position: absolute; inset: 0; background: url(img/statue-poster.webp) 100% 50% / cover no-repeat; transition: opacity 0.9s var(--ease); }
-.stage--nogl::after { transform: scaleX(-1); opacity: 0; }
-.stage--nogl.stage--left::before { opacity: 0; }
-.stage--nogl.stage--left::after { opacity: 1; }
+/* статичный кадр головы в той же композиции: пока 3D не загружен (stage--poster) и без WebGL (stage--nogl);
+   в комнатах, где голова слева, кадр зеркалится; когда сцена готова — кадр растворяется под ней */
+.stage--poster, .stage--nogl { background: #020202; }
+.stage--poster::before, .stage--poster::after, .stage--nogl::before, .stage--nogl::after { content: ""; position: absolute; inset: 0; background: url(img/statue-poster.webp) 100% 50% / cover no-repeat; transition: opacity 0.9s var(--ease); }
+.stage--poster::after, .stage--nogl::after { transform: scaleX(-1); opacity: 0; }
+.stage--left::before { opacity: 0; }
+.stage--left::after { opacity: 1; }
+.stage--ready:not(.stage--nogl)::before, .stage--ready:not(.stage--nogl)::after { opacity: 0; transition-duration: 1.4s; }
 @media (max-width: 1020px) {
-  .stage--nogl::before, .stage--nogl::after { background-size: auto 58vh; background-position: 88% 0; }
+  .stage--poster::before, .stage--poster::after, .stage--nogl::before, .stage--nogl::after { background-size: auto 58vh; background-position: 88% 0; }
 }
 main, .site-head, .site-foot { position: relative; z-index: 1; }
 main > section { scroll-margin-top: var(--head-h, 0px); }

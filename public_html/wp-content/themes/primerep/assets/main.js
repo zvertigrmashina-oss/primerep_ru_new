@@ -42,24 +42,43 @@ document.fonts.ready.then(fitWords);
 document.fonts.addEventListener('loadingdone', fitWords);
 addEventListener('resize', () => { clearTimeout(fitTimer); fitTimer = setTimeout(fitWords, 120); });
 
-// ——— 3D-голова: подключаем отдельно, чтобы сбой CDN не ломал страницу ———
+// ——— 3D-голова: сначала статичный кадр, живая сцена — по первому действию посетителя ———
+// Сцена тяжёлая (three.js + модель + шейдеры: на слабом телефоне — секунды работы процессора),
+// поэтому первую загрузку она не занимает: кадр statue-poster.webp — тот же ракурс, что у сцены,
+// а при движении мыши, касании, прокрутке или клавише подгружается three.js и кадр плавно «оживает».
+// При экономии трафика и на 2G остаётся кадр. Сбой загрузки — тоже кадр (stage--nogl).
 const stage = $('#stage');
 if (stage) {
-  import(`./statue.js${VER}`)
-    // путь к модели — от файла скрипта, чтобы голова грузилась и на внутренних страницах
-    .then(({ createStatue }) => createStatue({ stage, modelBase: new URL('models/', import.meta.url).href }))
-    .catch(() => stage.classList.add('stage--nogl'));
-  // без WebGL: статичный кадр, который встаёт на сторону головы по комнатам (как в statue.js, конечная сторона)
+  stage.classList.add('stage--poster');
+  // кадр встаёт на сторону головы по комнатам (как в statue.js, конечная сторона)
   const LEFT = new Set(['what', 'process']);
-  const watchSides = () => {
-    const io = new IntersectionObserver((es) => es.forEach((e) => {
-      if (e.isIntersecting) stage.classList.toggle('stage--left', LEFT.has(e.target.dataset.room));
-    }), { rootMargin: '-50% 0px -50% 0px' });
-    $$('[data-room]').forEach((el) => io.observe(el));
-  };
-  new MutationObserver((_, mo) => {
-    if (stage.classList.contains('stage--nogl')) { mo.disconnect(); watchSides(); }
-  }).observe(stage, { attributes: true, attributeFilter: ['class'] });
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) stage.classList.toggle('stage--left', LEFT.has(e.target.dataset.room));
+  }), { rootMargin: '-50% 0px -50% 0px' });
+  $$('[data-room]').forEach((el) => io.observe(el));
+
+  const conn = navigator.connection;
+  const lite = conn && (conn.saveData || /(^|-)2g$/.test(conn.effectiveType || ''));
+  if (!lite) {
+    // только действия посетителя: на телефоне прокрутка начинается с касания, на компьютере — с колеса, клавиш или мыши;
+    // событие scroll не берём — его вызывают и сами скрипты страницы (ленты, якоря), и сцена стартовала бы без посетителя
+    const EVENTS = ['pointermove', 'pointerdown', 'touchstart', 'wheel', 'keydown'];
+    let started = false;
+    const start = (e) => {
+      // Chrome сам шлёт «движение мыши» с нулевым сдвигом, когда вёрстка меняется под неподвижным курсором, — это не посетитель
+      if (e && e.type === 'pointermove' && !e.movementX && !e.movementY) return;
+      if (started) return;
+      started = true;
+      EVENTS.forEach((ev) => removeEventListener(ev, start, { capture: true }));
+      const go = () => import(`./statue.js${VER}`)
+        // путь к модели — от файла скрипта, чтобы голова грузилась и на внутренних страницах
+        .then(({ createStatue }) => createStatue({ stage, modelBase: new URL('models/', import.meta.url).href }))
+        .catch(() => stage.classList.add('stage--nogl'));
+      // тяжёлую работу — в свободную минуту, чтобы первое касание и прокрутка не дёргались
+      'requestIdleCallback' in window ? requestIdleCallback(go, { timeout: 1200 }) : setTimeout(go, 200);
+    };
+    EVENTS.forEach((ev) => addEventListener(ev, start, { capture: true, passive: true }));
+  }
 }
 
 // ——— Пример выдачи: ссылка закрывается плашкой, на её месте остаётся след ———
@@ -384,7 +403,7 @@ if (reel) {
   let t;
   reel.addEventListener('scroll', () => { clearTimeout(t); t = setTimeout(sync, 60); }, { passive: true });
   addEventListener('resize', sync);
-  sync();
+  requestAnimationFrame(sync); // после первой отрисовки — без принудительного пересчёта вёрстки при загрузке
 }
 
 // ——— Попап «Оставить заявку» ———
