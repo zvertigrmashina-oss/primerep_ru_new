@@ -106,3 +106,39 @@ add_filter('robots_txt', function ($txt) {
 	if (!str_contains($txt, 'llms.txt')) $txt = rtrim($txt) . "\n\n# LLM: " . home_url('/llms.txt') . "\n";
 	return $txt;
 }, PHP_INT_MAX);
+
+// ——— Фавикон: буква «P» с синей полосой (assets/img/icons, собирается node prototypes/favicon/build-favicon.mjs) ———
+// Свои теги вместо «Иконки сайта» WordPress (там старые весы): SVG для современных браузеров, ICO и PNG для остальных,
+// иконка для iPhone и манифест для Android. /favicon.ico отдаём сами — без редиректа на картинку из медиатеки.
+remove_action('wp_head', 'wp_site_icon', 99);
+add_action('wp_head', function () {
+	$i = PR_URI . '/assets/img/icons/';
+	echo '<link rel="icon" href="' . esc_url(home_url('/favicon.ico')) . '" sizes="32x32">' . "\n";
+	echo '<link rel="icon" href="' . esc_url($i . 'favicon.svg') . '" type="image/svg+xml">' . "\n";
+	echo '<link rel="icon" href="' . esc_url($i . 'icon-192.png') . '" type="image/png" sizes="192x192">' . "\n";
+	echo '<link rel="apple-touch-icon" href="' . esc_url($i . 'apple-touch-icon.png') . '">' . "\n";
+	echo '<link rel="manifest" href="' . esc_url(home_url('/site.webmanifest')) . '">' . "\n";
+}, 2);
+add_action('do_favicon', function () {
+	header('Content-Type: image/x-icon');
+	header('Cache-Control: public, max-age=604800');
+	readfile(PR_DIR . '/assets/img/icons/favicon.ico');
+	exit;
+}, 0);
+add_action('parse_request', function () {
+	if (trim((string) wp_parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH), '/') !== 'site.webmanifest') return;
+	$i = PR_URI . '/assets/img/icons/';
+	status_header(200);
+	header('Content-Type: application/manifest+json; charset=utf-8');
+	header('Cache-Control: public, max-age=86400');
+	echo wp_json_encode([
+		'name' => 'Primerep — удаление информации из интернета', 'short_name' => 'Primerep', 'lang' => 'ru',
+		'start_url' => '/', 'display' => 'browser', 'background_color' => '#1a1917', 'theme_color' => '#1a1917',
+		'icons' => [
+			['src' => $i . 'icon-192.png', 'sizes' => '192x192', 'type' => 'image/png'],
+			['src' => $i . 'icon-512.png', 'sizes' => '512x512', 'type' => 'image/png'],
+			['src' => $i . 'icon-512.png', 'sizes' => '512x512', 'type' => 'image/png', 'purpose' => 'maskable'],
+		],
+	], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+	exit;
+}, 0);
