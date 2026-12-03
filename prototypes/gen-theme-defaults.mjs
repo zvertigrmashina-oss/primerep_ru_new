@@ -64,7 +64,7 @@ H.final_lede = inner(final.match(/<p class="lede">([\s\S]*?)<\/p>/)[1]);
 
 // ——— Общие блоки ———
 const C = {};
-C.tg_channel = 'https://t.me/PrimeRepru';
+C.tg_channel = 'https://t.me/Prime_rep';
 C.tg_person = 'https://t.me/Prime_rep';
 C.tg_person_name = 'Андрей';
 C.email = 'info@primerep.ru';

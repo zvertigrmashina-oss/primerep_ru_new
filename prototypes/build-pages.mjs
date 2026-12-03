@@ -98,7 +98,7 @@ function write(rel, html) {
 // ——— общие блоки страниц ———
 const heroActions = `<div class="actions">
         <a class="btn btn--solid" href="#contact" data-lead-open>Оставить заявку</a>
-        <a class="btn btn--line" href="https://t.me/PrimeRepru" rel="noopener">Написать в Telegram</a>
+        <a class="btn btn--line" href="https://t.me/Prime_rep" rel="noopener">Написать в Telegram</a>
       </div>`;
 
 function exhibit(order, heading = 'Как выглядит удаленный материал?') {
@@ -418,7 +418,7 @@ function servicePage(s) {
     <div class="wrap faq-wrap">
       <div class="faq-aside">
         <h2 class="h2 h2--quiet">Вопросы</h2>
-        <p class="faq-aside__ask">Не нашли ответ — <a href="https://t.me/PrimeRepru" rel="noopener">спросите в&nbsp;Telegram</a></p>
+        <p class="faq-aside__ask">Не нашли ответ — <a href="https://t.me/Prime_rep" rel="noopener">спросите в&nbsp;Telegram</a></p>
       </div>
       <div class="faq">
         ${s.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('\n        ')}
@@ -586,7 +586,7 @@ function hubPage() {
     <div class="wrap faq-wrap">
       <div class="faq-aside">
         <h2 class="h2 h2--quiet">Вопросы</h2>
-        <p class="faq-aside__ask">Не нашли ответ — <a href="https://t.me/PrimeRepru" rel="noopener">спросите в&nbsp;Telegram</a></p>
+        <p class="faq-aside__ask">Не нашли ответ — <a href="https://t.me/Prime_rep" rel="noopener">спросите в&nbsp;Telegram</a></p>
       </div>
       <div class="faq">
         ${FAQ_GENERAL.map((d) => d.replace('<a href="#example">Основания и примеры</a> — выше на странице.', 'Основания и примеры — <a href="/services/udalenie-ssylki-iz-yandeks-vydachi/#example">на странице услуги</a>.')).join('\n        ')}
@@ -760,7 +760,7 @@ function articlePage() {
         </div>
         <div class="cta-band__btns">
           <a class="btn btn--solid" href="#contact" data-lead-open>Оставить заявку</a>
-          <a class="btn btn--line" href="https://t.me/PrimeRepru" rel="noopener">Написать в Telegram</a>
+          <a class="btn btn--line" href="https://t.me/Prime_rep" rel="noopener">Написать в Telegram</a>
         </div>
       </div>
     </div>
@@ -820,7 +820,7 @@ const ctaBand = (title, text) => `<section class="room sec sec--cta-band">
         </div>
         <div class="cta-band__btns">
           <a class="btn btn--solid" href="#contact" data-lead-open>Оставить заявку</a>
-          <a class="btn btn--line" href="https://t.me/PrimeRepru" rel="noopener">Написать в Telegram</a>
+          <a class="btn btn--line" href="https://t.me/Prime_rep" rel="noopener">Написать в Telegram</a>
         </div>
       </div>
     </div>

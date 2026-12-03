@@ -6,7 +6,7 @@ function pr_common(): array {
 	static $c = null;
 	return $c ??= pr_fields('common');
 }
-function pr_tg(): string { return pr_common()['tg_channel'] ?: 'https://t.me/PrimeRepru'; }
+function pr_tg(): string { return pr_common()['tg_channel'] ?: 'https://t.me/Prime_rep'; }
 function pr_email(): string { return pr_common()['email'] ?: 'info@primerep.ru'; }
 
 // Страницы услуг (шаблон «Страница услуги»), в порядке: Яндекс, Google, сайты (порядок страниц в админке)
