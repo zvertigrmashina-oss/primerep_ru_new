@@ -32,7 +32,7 @@ add_action('wp_head', function () {
 		$ld[] = ['@context' => 'https://schema.org', '@type' => 'Service', '@id' => $url . '#service',
 			'name' => wp_strip_all_tags($s['name']), 'serviceType' => wp_strip_all_tags($s['service_type'] ?? $s['name']),
 			'description' => trim(preg_replace('/\s+/u', ' ', wp_strip_all_tags(str_replace('&nbsp;', ' ', $s['lead'])))),
-			'image' => pr_og_default(), 'provider' => ['@id' => pr_org_id()], 'areaServed' => pr_ld_country(),
+			'image' => pr_og_image(in_array($s['key'] ?? '', ['yandex', 'google', 'sites'], true) ? $s['key'] : 'default'), 'provider' => ['@id' => pr_org_id()], 'areaServed' => pr_ld_country(),
 			'url' => $url, 'mainEntityOfPage' => ['@id' => $url . '#webpage'], 'offers' => pr_ld_offer($s) + ['url' => $url]];
 		$ld[] = pr_ld_faq(array_merge($s['faq'], array_slice(pr_common()['faq'], 1, 4)));
 	} elseif (is_page() && pr_page_kind() === 'hub') {
@@ -51,7 +51,7 @@ add_action('wp_head', function () {
 function pr_ld_country(): array { return ['@type' => 'Country', 'name' => 'Россия']; }
 
 // Картинка для соцсетей и разметки, если у страницы своей нет
-function pr_og_default(): string { return PR_URI . '/assets/img/og-default.jpg'; }
+function pr_og_default(): string { return PR_URI . '/assets/img/og/default.jpg'; }
 
 // Вопросы-ответы из раздела «FAQ» статьи: h3 «…?» + абзацы после него, или <p><strong>…?</strong><br>ответ</p>
 function pr_content_faq(string $html): array {
@@ -107,12 +107,4 @@ add_filter('aioseo_schema_output', function (array $graph): array {
 	return $graph;
 });
 
-// og:image / twitter:image, если AIOSEO не нашёл картинку (страница без обложки)
-add_filter('aioseo_facebook_tags', function (array $m): array {
-	if (empty($m['og:image'])) { $m['og:image'] = pr_og_default(); $m['og:image:width'] = 1200; $m['og:image:height'] = 630; }
-	return $m;
-});
-add_filter('aioseo_twitter_tags', function (array $m): array {
-	if (empty($m['twitter:image'])) $m['twitter:image'] = pr_og_default();
-	return $m;
-});
+// og:image / twitter:image и тексты для соцсетей — inc/social.php

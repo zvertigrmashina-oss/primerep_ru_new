@@ -26,3 +26,4 @@ node_modules/
 /assets/3d/source/
 /assets/generated/
 *.stl
+prototypes/og/.tmp/
